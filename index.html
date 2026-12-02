@@ -385,6 +385,62 @@ gtag('config','G-DZWPXR1TV0');
     *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
     .reveal{opacity:1;transform:none}
   }
+
+  /* ---------- 2026-12: HEADER, FAN FUNNEL, WHAT YOU GET ---------- */
+  header .logo-img{height:13px;width:auto;aspect-ratio:13528/820}
+  @media(min-width:680px){header .logo-img{height:17px}}
+  .nav-links{display:none;gap:28px;font-size:.92rem;font-weight:500}
+  .nav-links a{color:var(--muted);transition:color .2s ease}
+  .nav-links a:hover{color:var(--text)}
+  @media(min-width:860px){.nav-links{display:flex}}
+  section[id]{scroll-margin-top:72px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .ff-grid{display:grid;gap:16px;grid-template-columns:1fr}
+  .ff-card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+  .ff-media{position:relative;height:372px;overflow:hidden;border-bottom:1px solid var(--border);
+    background:radial-gradient(120% 90% at 50% 0%, rgba(30,91,255,.22), transparent 60%),var(--surface-2)}
+  .ff-phone{position:absolute;left:50%;top:30px;width:216px;margin-left:-108px;aspect-ratio:286/604;border-radius:38px;padding:7px;background:#1b1b1f;
+    box-shadow:0 0 0 1.5px #3a3a42,0 0 0 4px #0c0c0e,0 40px 70px -20px #000}
+  .ff-screen{position:relative;height:100%;border-radius:31px;overflow:hidden;background:#0b0e14}
+  .ff-screen img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+  .ff-screen.bar img{margin-top:30px;height:calc(100% - 30px)}
+  .ff-island{position:absolute;top:8px;left:50%;width:64px;height:18px;margin-left:-32px;border-radius:14px;background:#000;z-index:2}
+  .ff-cmts{position:absolute;left:10px;top:47%;display:flex;flex-direction:column;gap:5px;z-index:2}
+  .ff-cmts span{display:flex;gap:6px;align-items:center;background:rgba(0,0,0,.62);color:#fff;border-radius:99px;padding:4px 10px 4px 4px;font-size:.72rem;font-weight:700;width:max-content}
+  .ff-cmts i{width:16px;height:16px;border-radius:99px;background:#52525b}
+  .ff-tap{position:absolute;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:99px;border:2px solid #fff;opacity:0;z-index:2}
+  .ff-chip{position:absolute;right:14px;bottom:14px;z-index:3;display:flex;gap:8px;align-items:center;background:rgba(9,9,11,.86);backdrop-filter:blur(8px);
+    border:1px solid var(--border-strong);border-radius:99px;padding:8px 14px 8px 10px;font-size:.8rem;font-weight:600}
+  .ff-chip i{width:8px;height:8px;border-radius:99px;background:var(--mint)}
+  .ff-body{padding:22px 24px 26px}
+  .ff-step{font-family:var(--display);font-size:.74rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--cobalt)}
+  .ff-body h3{font-size:1.5rem;margin:8px 0 8px}
+  .ff-body p{color:var(--muted);font-size:.95rem;line-height:1.5}
+  .ff-dash{display:grid;gap:28px;grid-template-columns:1fr;align-items:center;margin-top:16px;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:26px}
+  .ff-dash h3{font-size:1.5rem;line-height:1.2;margin:12px 0 16px}
+  .ff-dash ul{list-style:none;display:grid;gap:11px;margin:0 0 6px}
+  .ff-dash li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem;line-height:1.45}
+  .ff-dash li svg{width:18px;height:18px;flex:none;margin-top:2px;stroke:var(--mint);fill:none;stroke-width:2.4}
+  .ff-shot{border-radius:14px;overflow:hidden;border:1px solid var(--border-strong);box-shadow:0 30px 70px -30px rgba(30,91,255,.55);background:#f5f6f8;padding:10px}
+  .ff-shot img{display:block;width:100%;height:auto;border-radius:10px}
+  .ff-note{color:var(--faint);font-size:.78rem;margin-top:10px}
+  .wyg-grid{display:grid;gap:16px;grid-template-columns:1fr}
+  .wyg{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px}
+  .wyg h3{font-size:1.05rem;margin:14px 0 6px}
+  .wyg p{color:var(--muted);font-size:.93rem;line-height:1.45}
+  .wyg .ico{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:rgba(30,91,255,.14);border:1px solid rgba(30,91,255,.35)}
+  .wyg .ico svg{width:19px;height:19px;stroke:#7ca2ff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .wyg.lead-card{background:linear-gradient(180deg,rgba(30,91,255,.16),rgba(30,91,255,.04)),var(--surface);border-color:rgba(30,91,255,.4)}
+  @media(min-width:680px){.wyg-grid{grid-template-columns:repeat(2,1fr)}.wyg.lead-card{grid-column:span 2}}
+  @media(min-width:980px){.ff-grid{grid-template-columns:repeat(3,1fr)}.ff-dash{grid-template-columns:5fr 7fr;padding:34px 32px}
+    .wyg-grid{grid-template-columns:repeat(4,1fr)}
+    .ff-card:not(:last-child)::after{content:"";position:absolute;z-index:4;right:-27px;top:176px;width:36px;height:36px;border-radius:99px;background:var(--cobalt) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/18px no-repeat;box-shadow:0 0 0 5px var(--bg)}
+    .ff-card{overflow:visible}.ff-media{border-radius:18px 18px 0 0}}
+  @media(prefers-reduced-motion:no-preference){
+    .ff-cmts span{animation:ffpop 7s infinite both}.ff-cmts span:nth-child(2){animation-delay:.9s}.ff-cmts span:nth-child(3){animation-delay:1.8s}
+    @keyframes ffpop{0%,6%{opacity:0;transform:translateY(8px)}12%,92%{opacity:1;transform:none}100%{opacity:0}}
+    .ff-tap{animation:fftap 4s 1s infinite}@keyframes fftap{0%,55%{opacity:0;transform:scale(.4)}65%{opacity:.9;transform:scale(1)}85%,100%{opacity:0;transform:scale(1.5)}}
+  }
 </style>
 <script src="https://browser.sentry-cdn.com/9.6.1/bundle.min.js" crossorigin="anonymous" integrity="sha384-kbRmCeIl7Uxr+vT9YhSAdguCdd4L5QPRj7jzQTanorUVVlw/Y5X9vtzVyOEHLfpH"></script><style>@keyframes _spin_evhv6_1{0%{transform:rotate(0)}to{transform:rotate(360deg)}}@keyframes _wave_evhv6_1{0%{transform:rotate(0)}50%{transform:rotate(20deg)}to{transform:rotate(0)}}@keyframes _heartBeat_evhv6_1{0%{transform:scale(1)}50%{transform:scale(1.08)}to{transform:scale(1)}}@keyframes _flash_evhv6_1{0%,50%,to{opacity:1}25%,75%{opacity:.2}}@keyframes _bounce_evhv6_1{0%,20%,53%,to{transform:translate(0,0)}40%,43%{transform:translateY(-30px)scaleY(1.1)}70%{transform:translateY(-15px)scaleY(1.05)}80%{transform:translate(0,0)scaleY(.95)}90%{transform:translateY(-4px)scaleY(1.02)}}@keyframes _rubberBand_evhv6_1{0%{transform:scale(1)}30%{transform:scale(1.25,.75)}40%{transform:scale(.75,1.25)}50%{transform:scale(1.15,.85)}65%{transform:scale(.95,1.05)}75%{transform:scale(1.05,.95)}to{transform:scale(1)}}@keyframes _headShake_evhv6_1{0%{transform:translate(0)}6.5%{transform:translate(-6px)rotateY(-9deg)}18.5%{transform:translate(5px)rotateY(7deg)}31.5%{transform:translate(-3px)rotateY(-5deg)}43.5%{transform:translate(2px)rotateY(3deg)}50%{transform:translate(0)}}@keyframes _tada_evhv6_1{0%{transform:scale(1)}10%,20%{transform:scale3d(.9,.9,.9)rotate(-3deg)}30%,50%,70%,90%{transform:scale3d(1.1,1.1,1.1)rotate(3deg)}40%,60%,80%{transform:scale3d(1.1,1.1,1.1)rotate(-3deg)}to{transform:scale(1)}}._overlay_evhv6_157{z-index:1000000006;background-color:#0f0f0f99;justify-content:center;align-items:center;display:flex;position:fixed;inset:0}._layoutDefault_evhv6_170{z-index:2147483000;opacity:0;background-color:#0000;border-radius:5px;width:auto;max-width:95vw;height:auto;display:flex;position:fixed;bottom:20px;right:20px;box-shadow:0 0 0 1px #0f0f0f0d,0 3px 6px #0f0f0f1a,0 9px 24px #0f0f0f33}._layoutModal_evhv6_186{z-index:2147483000;opacity:0;background-color:#0000;border-radius:5px;width:700px;max-width:95vw;height:auto;display:flex;position:relative;box-shadow:0 0 0 1px #0f0f0f0d,0 3px 6px #0f0f0f1a,0 9px 24px #0f0f0f33}._popupContainer_evhv6_200{border-radius:5px;width:100%;display:flex;overflow-y:auto}._popupContainer_evhv6_200 iframe{border-radius:5px;max-height:95vh}._loadingIndicator_evhv6_212{z-index:2147483000;color:#444;background-color:#f5f5f5;border-radius:50%;justify-content:center;align-items:center;width:50px;height:50px;display:inline-flex;position:absolute}._loadingIndicatorNoOverlay_evhv6_225{position:fixed;bottom:10px;right:10px}._loadingIndicator_evhv6_212 svg{width:20px;height:20px;animation:1.618s linear infinite _spin_evhv6_1}._emoji_evhv6_237{font-size:42px;line-height:1;display:inline-block;position:absolute;top:-21px;left:-21px}._animate__wave_evhv6_246{animation:1s ease-in-out 20 _wave_evhv6_1}._animate__heart-beat_evhv6_250{animation:1.3s ease-in-out 20 _heartBeat_evhv6_1}._animate__flash_evhv6_254{animation:2.5s 20 _flash_evhv6_1}._animate__bounce_evhv6_258{transform-origin:bottom;animation:1.5s 20 _bounce_evhv6_1}._animate__rubber-band_evhv6_263{animation:1.5s 20 _rubberBand_evhv6_1}._animate__head-shake_evhv6_267{animation:1.5s ease-in-out 20 _headShake_evhv6_1}._animate__tada_evhv6_271{animation:1.5s 20 _tada_evhv6_1}._animate__spin_evhv6_275{animation:1.618s linear 20 _spin_evhv6_1}@media (height<=1000px){._popupContainer_evhv6_200 iframe{max-height:85vh}}@media (width<=576px){._popupContainer_evhv6_200 iframe{max-height:70vh}._layoutDefault_evhv6_170,._layoutModal_evhv6_186{max-width:calc(100% - 40px)}}
 /*$vite$:1*/</style><style>@keyframes _spin_evhv6_1{0%{transform:rotate(0)}to{transform:rotate(360deg)}}@keyframes _wave_evhv6_1{0%{transform:rotate(0)}50%{transform:rotate(20deg)}to{transform:rotate(0)}}@keyframes _heartBeat_evhv6_1{0%{transform:scale(1)}50%{transform:scale(1.08)}to{transform:scale(1)}}@keyframes _flash_evhv6_1{0%,50%,to{opacity:1}25%,75%{opacity:.2}}@keyframes _bounce_evhv6_1{0%,20%,53%,to{transform:translate(0,0)}40%,43%{transform:translateY(-30px)scaleY(1.1)}70%{transform:translateY(-15px)scaleY(1.05)}80%{transform:translate(0,0)scaleY(.95)}90%{transform:translateY(-4px)scaleY(1.02)}}@keyframes _rubberBand_evhv6_1{0%{transform:scale(1)}30%{transform:scale(1.25,.75)}40%{transform:scale(.75,1.25)}50%{transform:scale(1.15,.85)}65%{transform:scale(.95,1.05)}75%{transform:scale(1.05,.95)}to{transform:scale(1)}}@keyframes _headShake_evhv6_1{0%{transform:translate(0)}6.5%{transform:translate(-6px)rotateY(-9deg)}18.5%{transform:translate(5px)rotateY(7deg)}31.5%{transform:translate(-3px)rotateY(-5deg)}43.5%{transform:translate(2px)rotateY(3deg)}50%{transform:translate(0)}}@keyframes _tada_evhv6_1{0%{transform:scale(1)}10%,20%{transform:scale3d(.9,.9,.9)rotate(-3deg)}30%,50%,70%,90%{transform:scale3d(1.1,1.1,1.1)rotate(3deg)}40%,60%,80%{transform:scale3d(1.1,1.1,1.1)rotate(-3deg)}to{transform:scale(1)}}._overlay_evhv6_157{z-index:1000000006;background-color:#0f0f0f99;justify-content:center;align-items:center;display:flex;position:fixed;inset:0}._layoutDefault_evhv6_170{z-index:2147483000;opacity:0;background-color:#0000;border-radius:5px;width:auto;max-width:95vw;height:auto;display:flex;position:fixed;bottom:20px;right:20px;box-shadow:0 0 0 1px #0f0f0f0d,0 3px 6px #0f0f0f1a,0 9px 24px #0f0f0f33}._layoutModal_evhv6_186{z-index:2147483000;opacity:0;background-color:#0000;border-radius:5px;width:700px;max-width:95vw;height:auto;display:flex;position:relative;box-shadow:0 0 0 1px #0f0f0f0d,0 3px 6px #0f0f0f1a,0 9px 24px #0f0f0f33}._popupContainer_evhv6_200{border-radius:5px;width:100%;display:flex;overflow-y:auto}._popupContainer_evhv6_200 iframe{border-radius:5px;max-height:95vh}._loadingIndicator_evhv6_212{z-index:2147483000;color:#444;background-color:#f5f5f5;border-radius:50%;justify-content:center;align-items:center;width:50px;height:50px;display:inline-flex;position:absolute}._loadingIndicatorNoOverlay_evhv6_225{position:fixed;bottom:10px;right:10px}._loadingIndicator_evhv6_212 svg{width:20px;height:20px;animation:1.618s linear infinite _spin_evhv6_1}._emoji_evhv6_237{font-size:42px;line-height:1;display:inline-block;position:absolute;top:-21px;left:-21px}._animate__wave_evhv6_246{animation:1s ease-in-out 20 _wave_evhv6_1}._animate__heart-beat_evhv6_250{animation:1.3s ease-in-out 20 _heartBeat_evhv6_1}._animate__flash_evhv6_254{animation:2.5s 20 _flash_evhv6_1}._animate__bounce_evhv6_258{transform-origin:bottom;animation:1.5s 20 _bounce_evhv6_1}._animate__rubber-band_evhv6_263{animation:1.5s 20 _rubberBand_evhv6_1}._animate__head-shake_evhv6_267{animation:1.5s ease-in-out 20 _headShake_evhv6_1}._animate__tada_evhv6_271{animation:1.5s 20 _tada_evhv6_1}._animate__spin_evhv6_275{animation:1.618s linear 20 _spin_evhv6_1}@media (height<=1000px){._popupContainer_evhv6_200 iframe{max-height:85vh}}@media (width<=576px){._popupContainer_evhv6_200 iframe{max-height:70vh}._layoutDefault_evhv6_170,._layoutModal_evhv6_186{max-width:calc(100% - 40px)}}
@@ -434,6 +490,21 @@ gtag('config','G-DZWPXR1TV0');
 
 <a id="top"></a>
 
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><img class="logo-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMzUyOCA4MjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRWxpdGUgQXJ0aXN0IFNvY2lldHkiPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYwLDc2MCkgc2NhbGUoMSwtMSkiPgogICAgPHBhdGggZD0iTTY2IDBWNzAwSDUxNlY1ODBIMTk4VjQxM0g0ODhWMjkzSDE5OFYxMjBINTIyVjBaTTYyMCAwVjcwMEg3NTJWMTIwSDEwNzJWMFpNMTE2MiAwVjcwMEgxMjk0VjBaTTE1ODggMFY1ODBIMTM4NFY3MDBIMTkyNFY1ODBIMTcyMFYwWk0yMDE0IDBWNzAwSDI0NjRWNTgwSDIxNDZWNDEzSDI0MzZWMjkzSDIxNDZWMTIwSDI0NzBWMFoiIGZpbGw9IiNGRkZGRkYiLz4KICAgIDxwYXRoIGQ9Ik0yODgwLjAgMCAzMTA5LjAgNzAwSDMyMjMuMEwzNDUyLjAgMEgzMzg1LjBMMzMyNS4wIDE4NkgzMDA3LjBMMjk0Ny4wIDBaTTMwMjUuMCAyNDRIMzMwNy4wTDMxNzIuMCA2NjJIMzE2MC4wWk0zNjQzLjAgMFY3MDBIMzkxNy4wUTM5ODIuMCA3MDAgNDAzMS41IDY3OC4wUTQwODEuMCA2NTYgNDEwOS41IDYxNC41UTQxMzguMCA1NzMgNDEzOC4wIDUxNFY1MDRRNDEzOC4wIDQzMyA0MTA0LjAgMzkyLjVRNDA3MC4wIDM1MiA0MDI0LjAgMzM5VjMyN1E0MDU5LjAgMzI2IDQwODMuMCAzMDUuMFE0MTA3LjAgMjg0IDQxMDcuMCAyMzhWMEg0MDQzLjBWMjMxUTQwNDMuMCAyNjMgNDAyNS41IDI4MC4wUTQwMDguMCAyOTcgMzk3My4wIDI5N0gzNzA3LjBWMFpNMzcwNy4wIDM1NUgzOTExLjBRMzk4OS4wIDM1NSA0MDMxLjUgMzkxLjVRNDA3NC4wIDQyOCA0MDc0LjAgNDk2VjUwMVE0MDc0LjAgNTY5IDQwMzIuNSA2MDUuNVEzOTkxLjAgNjQyIDM5MTEuMCA2NDJIMzcwNy4wWk00NTI3LjAgMFY2NDJINDI5My4wVjcwMEg0ODI1LjBWNjQySDQ1OTEuMFYwWk01MDE2LjAgMFY3MDBINTA4MC4wVjBaTTU1NTguMCAtMTRRNTQ4My4wIC0xNCA1NDI0LjAgMTIuNVE1MzY1LjAgMzkgNTMzMS4wIDkzLjVRNTI5Ny4wIDE0OCA1Mjk3LjAgMjMyVjI1MUg1MzYxLjBWMjMyUTUzNjEuMCAxMzUgNTQxNi41IDg4LjVRNTQ3Mi4wIDQyIDU1NTguMCA0MlE1NjQ1LjAgNDIgNTY5Mi4wIDgyLjVRNTczOS4wIDEyMyA1NzM5LjAgMTg2UTU3MzkuMCAyMjggNTcxOC41IDI1My41UTU2OTguMCAyNzkgNTY2MS41IDI5NC41UTU2MjUuMCAzMTAgNTU3Ny4wIDMyMkw1NTEzLjAgMzM4UTU0NTYuMCAzNTMgNTQxMS4wIDM3NS41UTUzNjYuMCAzOTggNTM0MC4wIDQzNC41UTUzMTQuMCA0NzEgNTMxNC4wIDUyOFE1MzE0LjAgNTg1IDUzNDMuNSA2MjcuMFE1MzczLjAgNjY5IDU0MjUuMCA2OTEuNVE1NDc3LjAgNzE0IDU1NDYuMCA3MTRRNTYxNS4wIDcxNCA1NjcwLjUgNjkwLjBRNTcyNi4wIDY2NiA1NzU4LjUgNjE5LjVRNTc5MS4wIDU3MyA1NzkxLjAgNTAzVjQ1Nkg1NzI3LjBWNTAzUTU3MjcuMCA1NTggNTcwMy4wIDU5Mi4wUTU2NzkuMCA2MjYgNTYzOC4wIDY0Mi4wUTU1OTcuMCA2NTggNTU0Ni4wIDY1OFE1NDczLjAgNjU4IDU0MjUuNSA2MjQuNVE1Mzc4LjAgNTkxIDUzNzguMCA1MjhRNTM3OC4wIDQ4NiA1Mzk3LjUgNDYxLjBRNTQxNy4wIDQzNiA1NDUyLjUgNDIxLjBRNTQ4OC4wIDQwNiA1NTM2LjAgMzk0TDU2MDAuMCAzNzhRNTY1NS4wIDM2NSA1NzAxLjAgMzQzLjVRNTc0Ny4wIDMyMiA1Nzc1LjAgMjg0LjVRNTgwMy4wIDI0NyA1ODAzLjAgMTg2UTU4MDMuMCAxMjUgNTc3Mi41IDgwLjBRNTc0Mi4wIDM1IDU2ODcuMCAxMC41UTU2MzIuMCAtMTQgNTU1OC4wIC0xNFpNNjE5OC4wIDBWNjQySDU5NjQuMFY3MDBINjQ5Ni4wVjY0Mkg2MjYyLjBWMFpNNzMwMC4wIC0xNFE3MjI1LjAgLTE0IDcxNjYuMCAxMi41UTcxMDcuMCAzOSA3MDczLjAgOTMuNVE3MDM5LjAgMTQ4IDcwMzkuMCAyMzJWMjUxSDcxMDMuMFYyMzJRNzEwMy4wIDEzNSA3MTU4LjUgODguNVE3MjE0LjAgNDIgNzMwMC4wIDQyUTczODcuMCA0MiA3NDM0LjAgODIuNVE3NDgxLjAgMTIzIDc0ODEuMCAxODZRNzQ4MS4wIDIyOCA3NDYwLjUgMjUzLjVRNzQ0MC4wIDI3OSA3NDAzLjUgMjk0LjVRNzM2Ny4wIDMxMCA3MzE5LjAgMzIyTDcyNTUuMCAzMzhRNzE5OC4wIDM1MyA3MTUzLjAgMzc1LjVRNzEwOC4wIDM5OCA3MDgyLjAgNDM0LjVRNzA1Ni4wIDQ3MSA3MDU2LjAgNTI4UTcwNTYuMCA1ODUgNzA4NS41IDYyNy4wUTcxMTUuMCA2NjkgNzE2Ny4wIDY5MS41UTcyMTkuMCA3MTQgNzI4OC4wIDcxNFE3MzU3LjAgNzE0IDc0MTIuNSA2OTAuMFE3NDY4LjAgNjY2IDc1MDAuNSA2MTkuNVE3NTMzLjAgNTczIDc1MzMuMCA1MDNWNDU2SDc0NjkuMFY1MDNRNzQ2OS4wIDU1OCA3NDQ1LjAgNTkyLjBRNzQyMS4wIDYyNiA3MzgwLjAgNjQyLjBRNzMzOS4wIDY1OCA3Mjg4LjAgNjU4UTcyMTUuMCA2NTggNzE2Ny41IDYyNC41UTcxMjAuMCA1OTEgNzEyMC4wIDUyOFE3MTIwLjAgNDg2IDcxMzkuNSA0NjEuMFE3MTU5LjAgNDM2IDcxOTQuNSA0MjEuMFE3MjMwLjAgNDA2IDcyNzguMCAzOTRMNzM0Mi4wIDM3OFE3Mzk3LjAgMzY1IDc0NDMuMCAzNDMuNVE3NDg5LjAgMzIyIDc1MTcuMCAyODQuNVE3NTQ1LjAgMjQ3IDc1NDUuMCAxODZRNzU0NS4wIDEyNSA3NTE0LjUgODAuMFE3NDg0LjAgMzUgNzQyOS4wIDEwLjVRNzM3NC4wIC0xNCA3MzAwLjAgLTE0Wk04MDExLjAgLTE0UTc4ODguMCAtMTQgNzgxNS4wIDU4LjVRNzc0Mi4wIDEzMSA3NzQyLjAgMjcxVjQyOVE3NzQyLjAgNTY5IDc4MTUuMCA2NDEuNVE3ODg4LjAgNzE0IDgwMTEuMCA3MTRRODEzNC4wIDcxNCA4MjA3LjAgNjQxLjVRODI4MC4wIDU2OSA4MjgwLjAgNDI5VjI3MVE4MjgwLjAgMTMxIDgyMDcuMCA1OC41UTgxMzQuMCAtMTQgODAxMS4wIC0xNFpNODAxMS4wIDQ0UTgxMDkuMCA0NCA4MTYyLjUgMTAzLjBRODIxNi4wIDE2MiA4MjE2LjAgMjY5VjQzMVE4MjE2LjAgNTM4IDgxNjIuNSA1OTcuMFE4MTA5LjAgNjU2IDgwMTEuMCA2NTZRNzkxNC4wIDY1NiA3ODYwLjAgNTk3LjBRNzgwNi4wIDUzOCA3ODA2LjAgNDMxVjI2OVE3ODA2LjAgMTYyIDc4NjAuMCAxMDMuMFE3OTE0LjAgNDQgODAxMS4wIDQ0Wk04NzU1LjAgLTE0UTg2MzIuMCAtMTQgODU1OC41IDU4LjVRODQ4NS4wIDEzMSA4NDg1LjAgMjcxVjQyOVE4NDg1LjAgNTY5IDg1NTguNSA2NDEuNVE4NjMyLjAgNzE0IDg3NTUuMCA3MTRRODg3Ny4wIDcxNCA4OTQxLjUgNjQ1LjVROTAwNi4wIDU3NyA5MDA2LjAgNDU5VjQ1NEg4OTQyLjBWNDYxUTg5NDIuMCA1NDcgODg5Ni41IDYwMS41UTg4NTEuMCA2NTYgODc1NS4wIDY1NlE4NjU4LjAgNjU2IDg2MDMuNSA1OTcuMFE4NTQ5LjAgNTM4IDg1NDkuMCA0MzFWMjY5UTg1NDkuMCAxNjIgODYwMy41IDEwMy4wUTg2NTguMCA0NCA4NzU1LjAgNDRRODg1MS4wIDQ0IDg4OTYuNSA5OC41UTg5NDIuMCAxNTMgODk0Mi4wIDIzOVYyNTRIOTAwNi4wVjI0MVE5MDA2LjAgMTIzIDg5NDEuNSA1NC41UTg4NzcuMCAtMTQgODc1NS4wIC0xNFpNOTIyNS4wIDBWNzAwSDkyODkuMFYwWk05NTM4LjAgMFY3MDBIOTk2MS4wVjY0Mkg5NjAyLjBWMzgwSDk5MzMuMFYzMjJIOTYwMi4wVjU4SDk5NjUuMFYwWk0xMDM1OC4wIDBWNjQySDEwMTI0LjBWNzAwSDEwNjU2LjBWNjQySDEwNDIyLjBWMFpNMTEwMzEuMCAwVjI3N0wxMDc3Ny4wIDcwMEgxMDg1My4wTDExMDU3LjAgMzUwSDExMDY5LjBMMTEyNzMuMCA3MDBIMTEzNDkuMEwxMTA5NS4wIDI3N1YwWiIgZmlsbD0iI0ZGRkZGRiIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIxMTY1Mi4wLDcwMCAxMTY1Mi4wLDAgMTIxMDAuMCwzNTAuMCIgZmlsbD0iI0Y1OUUwQiIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIxMjMwNi4wOCw3MDAgMTIzMDYuMDgsMCAxMjc1NC4wOCwzNTAuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjU5RTBCIiBzdHJva2Utd2lkdGg9IjUyLjUiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTI5NjAuMTYsNzAwIDEyOTYwLjE2LDAgMTM0MDguMTYsMzUwLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y1OUUwQiIgc3Ryb2tlLXdpZHRoPSI1Mi41Ii8+CiAgPC9nPgo8L3N2Zz4=" alt="Elite Artist Society"></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#funnel">The Fan Funnel</a>
+      <a href="#included">What You Get</a>
+      <a href="#proof">Results</a>
+      <a href="#wins">Wins</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="/apply/" class="btn btn-primary">Apply</a>
+  </div>
+</header>
+
+
 <!-- ================= HERO ================= -->
 <section class="hero">
   <div class="wrap">
@@ -455,6 +526,67 @@ gtag('config','G-DZWPXR1TV0');
     </div>
   </div>
 </section>
+<!-- ================= FAN FUNNEL ================= -->
+<section id="funnel">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow" style="justify-content:center">The Fan Funnel</span>
+      <h2>Watch One Fan Go From a View to a Sale</h2>
+      <p class="lead">A fan funnel has three steps: attract, connect, convert. Here is what each one looks like on a fan's phone.</p>
+    </div>
+    <div class="ff-grid">
+      <div class="ff-card reveal">
+        <div class="ff-media"><div class="ff-phone"><div class="ff-screen"><div class="ff-island"></div><img src="/img/funnel/reel.jpg" alt="An EAS artist's reel asking fans to comment CD." loading="lazy"><div class="ff-cmts" aria-hidden="true"><span><i></i>CD</span><span><i style="background:#3f4c6b"></i>CD 🔥</span><span><i style="background:#6b5a3f"></i>CD</span></div></div></div><div class="ff-chip"><i></i>Link Sent in DMs</div></div>
+        <div class="ff-body"><div class="ff-step">Step 1</div><h3>Attract</h3><p>The artist posts a reel and tells people to comment CD. Everyone who comments gets the link in their DMs, sent automatically.</p></div>
+      </div>
+      <div class="ff-card reveal">
+        <div class="ff-media"><div class="ff-phone"><div class="ff-screen bar"><div class="ff-island"></div><img src="/img/funnel/hills.jpg" alt="An EAS artist's release page asking for an email to hear the full song." loading="lazy"></div></div><div class="ff-chip"><i></i>Joined the Email List</div></div>
+        <div class="ff-body"><div class="ff-step">Step 2</div><h3>Connect</h3><p>The link opens a release page. A fan leaves their email to hear the song first. Then a few emails tell them the artist's story.</p></div>
+      </div>
+      <div class="ff-card reveal">
+        <div class="ff-media"><div class="ff-phone"><div class="ff-screen bar"><div class="ff-island"></div><img src="/img/funnel/fps.jpg" alt="An EAS artist's offer page giving away free CDs for the cost of shipping." loading="lazy"><div class="ff-tap" style="top:53%" aria-hidden="true"></div></div></div><div class="ff-chip"><i></i>New Order</div></div>
+        <div class="ff-body"><div class="ff-step">Step 3</div><h3>Convert</h3><p>One email offers a free CD. The fan only pays shipping. They claim it, and a view has turned into a paying fan.</p></div>
+      </div>
+    </div>
+    <div class="ff-dash reveal">
+      <div>
+        <span class="eyebrow">The EAS Dashboard</span>
+        <h3>And You Can See Exactly Which Post Did It</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg>This reel got 318 people asking</li>
+          <li><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg>214 of them joined the email list</li>
+          <li><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg>It brought 37 orders and $551.30</li>
+        </ul>
+        <p class="ff-note">Numbers shown are an example.</p>
+      </div>
+      <div class="ff-shot"><img src="/img/funnel/dash.png" alt="The EAS Dashboard screen for one post, with example numbers." loading="lazy"></div>
+    </div>
+    <div class="cta-band reveal" style="margin-top:36px">
+      <a href="/apply/" class="btn btn-primary" style="width:auto">Apply to Join The EAS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHAT YOU GET ================= -->
+<section id="included">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow" style="justify-content:center">What You Get</span>
+      <h2>Everything Inside the Elite Artist Society</h2>
+      <p class="lead">Six months of mentorship, the system and the software to run it.</p>
+    </div>
+    <div class="wyg-grid">
+      <div class="wyg lead-card reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></span><h3>The EAS Dashboard</h3><p>Fan pages, offers and the numbers that show which post made each fan and each sale.</p></div>
+      <div class="wyg  reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 21V5"/></svg></span><h3>The Elite Playbook</h3><p>The system, step by step, in the order you need it.</p></div>
+      <div class="wyg  reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span><h3>Weekly Coaching Calls</h3><p>Live every week. Bring your content and your questions.</p></div>
+      <div class="wyg  reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><h3>1:1 Kickoff With Anthony</h3><p>We map your plan together in your first few days.</p></div>
+      <div class="wyg  reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><h3>Every Framework</h3><p>The frameworks behind the results on this page.</p></div>
+      <div class="wyg  reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5"/></svg></span><h3>All EAS Templates</h3><p>Emails, DMs and pages you can copy and make your own.</p></div>
+      <div class="wyg  reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-12 7l-5 1 1-4.500A8 8 0 1121 12z"/></svg></span><h3>The Community</h3><p>Direct feedback from Anthony and artists doing the same work.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= FOUNDER ================= -->
 
 
