@@ -8,7 +8,7 @@
 <meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#050814; --card:#0B1120; --border:#1C2740; --text:#F9FAFB;
@@ -22,7 +22,7 @@
     -webkit-font-smoothing:antialiased;
   }
   .wrap{max-width:760px;margin:0 auto;padding:0 20px}
-  header{padding:56px 0 32px;border-bottom:1px solid var(--border)}
+  .doc-head{padding:56px 0 32px;border-bottom:1px solid var(--border)}
   .eyebrow{
     font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:12px;
     letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin:0 0 14px
@@ -39,16 +39,16 @@
   }
   h3{
     font-family:'Space Grotesk',sans-serif;font-weight:500;
-    font-size:17px;margin:26px 0 8px;color:var(--cobalt-lt)
+    font-size:17px;margin:26px 0 8px;color:var(--text)
   }
-  p{margin:0 0 16px;color:#D7DCE8}
-  ul{margin:0 0 16px;padding-left:22px;color:#D7DCE8}
+  p{margin:0 0 16px;color:var(--read)}
+  ul{margin:0 0 16px;padding-left:22px;color:var(--read)}
   li{margin:0 0 8px}
   strong{color:var(--text);font-weight:600}
   a{color:var(--cobalt-lt);text-decoration:underline;text-underline-offset:3px}
   a:hover{color:var(--text)}
   .card{
-    background:var(--card);border:1px solid var(--border);border-radius:14px;
+    background:var(--card);border:1px solid var(--border);border-radius:16px;
     padding:22px 24px;margin:26px 0
   }
   .card p:last-child{margin-bottom:0}
@@ -57,8 +57,9 @@
     border-top:1px solid var(--border);padding:28px 0 60px;margin-top:48px;
     color:var(--muted);font-size:14px
   }
-  footer a{margin-right:18px}
+  footer a{margin:0 9px}
 </style>
+<link rel="stylesheet" href="/brand.css">
 <script>
 (function () {
   try {
@@ -88,9 +89,10 @@
 </script>
 </head>
 <body>
+<header class="site-head"><div class="site-head-in"><a class="site-logo" href="/" aria-label="Elite Artist Society"><img src="/img/logo.svg" alt="Elite Artist Society"></a><a class="site-btn" href="/apply/">Apply</a></div></header>
 <div class="wrap">
 
-<header>
+<header class="doc-head">
   <p class="eyebrow">Elite Artist Society</p>
   <h1>Terms of Service</h1>
   <p class="meta">Last updated November 5th 2026</p>
@@ -235,6 +237,7 @@ United States<br>
 </main>
 
 <footer>
+  <img class="site-foot-logo" src="/img/logo.svg" alt="Elite Artist Society">
   <a href="/">Home</a>
   <a href="/privacy/">Privacy Policy</a>
   <a href="/artist-pages/">Artist Pages</a>

@@ -62,6 +62,8 @@
   --subtle:var(--muted);
   --text-sub:var(--muted);
   --cobalt-bright:var(--sky);
+  --cobalt-lt:var(--sky);
+  --panel:var(--surface);
   --violet:var(--amber);
   --violet-soft:var(--amber);
 }
@@ -94,6 +96,8 @@ body::after{content:none}
 .site-links{display:none;gap:28px;font-family:var(--body);font-size:var(--t-small);font-weight:500}
 .site-links a{color:var(--muted);text-decoration:none;transition:color .2s ease}
 .site-links a:hover{color:var(--text);text-decoration:none}
+/* pages inside the application flow show the logo only */
+.site-head.is-funnel .site-head-in{justify-content:center}
 @media(min-width:680px){.site-logo img{height:17px}}
 @media(min-width:860px){.site-links{display:flex}}
 
