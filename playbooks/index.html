@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Playbooks for Artists | Elite Artist Society</title>
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#09090b;--surface:#111114;--surface-2:#16161b;--border:rgba(255,255,255,.08);--border-strong:rgba(255,255,255,.16);--text:#f4f4f5;--muted:#a1a1aa;--faint:#71717a;--cobalt:#1E5BFF;--sky:#7ca2ff;--violet:#7C3AED;--mint:#22C55E;--amber:#F59E0B;--display:"Space Grotesk",sans-serif;--body:"Inter",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{color-scheme:dark}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(60vw 60vw at 78% -8%,rgba(30,91,255,.16),transparent 60%),radial-gradient(55vw 55vw at 6% 8%,rgba(124,58,237,.13),transparent 60%)}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;text-wrap:balance}
+p{text-wrap:pretty}
+.wrap{position:relative;z-index:1;width:100%;max-width:1120px;margin:0 auto;padding:0 22px}
+.top{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(9,9,11,.72);border-bottom:1px solid var(--border)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.top .logo-img{height:13px;width:auto;aspect-ratio:13528/820;display:block}
+@media(min-width:680px){.top .logo-img{height:17px}}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;font-family:var(--display);font-weight:600;font-size:.98rem;color:#fff;text-decoration:none;padding:15px 26px;border-radius:13px;background:linear-gradient(180deg,#3b71ff,var(--cobalt));box-shadow:0 10px 30px -10px rgba(30,91,255,.7),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn.sm{padding:10px 18px;font-size:.9rem}
+.btn[disabled]{opacity:.6;cursor:default}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+.tag{display:inline-block;font-family:var(--display);font-size:.8rem;font-weight:700;color:#0b0b0e;background:var(--amber);padding:6px 14px;border-radius:8px;transform:rotate(-1.5deg)}
+footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:32px 0;color:var(--faint);font-size:.82rem;text-align:center;margin-top:80px}
+footer a{color:var(--faint)}
+.fl{display:block;margin-top:6px}
+
+.hero{padding:72px 0 28px;text-align:center}
+.hero h1{font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.04;font-weight:700;margin:22px auto 0;max-width:16ch}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:52ch;margin:18px auto 0}
+.search{display:block;width:100%;max-width:520px;margin:32px auto 0;background:var(--surface);border:1.5px solid var(--border-strong);border-radius:99px;padding:14px 22px;color:var(--text);font:inherit}
+.search::placeholder{color:var(--faint)}
+.grid{display:grid;gap:22px;grid-template-columns:1fr;padding:28px 0 0}
+@media(min-width:680px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+.pb{min-width:0;background:var(--surface);border:1.5px solid var(--border-strong);border-radius:18px;padding:24px;box-shadow:6px 6px 0 rgba(30,91,255,.28);display:flex;flex-direction:column;gap:12px;align-items:flex-start;transition:transform .2s ease,box-shadow .2s ease}
+.pb:not(.soon):hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 rgba(30,91,255,.5)}
+.pb .cat{font-family:var(--display);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+.pb h3{font-size:1.3rem;line-height:1.2}
+.pb p{color:var(--muted);font-size:.95rem;flex:1}
+.pb .act{display:flex;align-items:center;gap:12px;margin-top:4px}
+.pb .free{font-size:.8rem;color:var(--mint);font-weight:600}
+.pb.soon{box-shadow:none;border-style:dashed}
+.pb.soon h3{color:var(--muted)}
+.soonlab{font-family:var(--display);font-size:.8rem;font-weight:600;color:var(--amber);border:1px solid rgba(245,158,11,.5);border-radius:99px;padding:6px 14px}
+.none{text-align:center;color:var(--muted);padding:40px 0}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a href="/" aria-label="Elite Artist Society"><img class="logo-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMzUyOCA4MjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRWxpdGUgQXJ0aXN0IFNvY2lldHkiPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYwLDc2MCkgc2NhbGUoMSwtMSkiPgogICAgPHBhdGggZD0iTTY2IDBWNzAwSDUxNlY1ODBIMTk4VjQxM0g0ODhWMjkzSDE5OFYxMjBINTIyVjBaTTYyMCAwVjcwMEg3NTJWMTIwSDEwNzJWMFpNMTE2MiAwVjcwMEgxMjk0VjBaTTE1ODggMFY1ODBIMTM4NFY3MDBIMTkyNFY1ODBIMTcyMFYwWk0yMDE0IDBWNzAwSDI0NjRWNTgwSDIxNDZWNDEzSDI0MzZWMjkzSDIxNDZWMTIwSDI0NzBWMFoiIGZpbGw9IiNGRkZGRkYiLz4KICAgIDxwYXRoIGQ9Ik0yODgwLjAgMCAzMTA5LjAgNzAwSDMyMjMuMEwzNDUyLjAgMEgzMzg1LjBMMzMyNS4wIDE4NkgzMDA3LjBMMjk0Ny4wIDBaTTMwMjUuMCAyNDRIMzMwNy4wTDMxNzIuMCA2NjJIMzE2MC4wWk0zNjQzLjAgMFY3MDBIMzkxNy4wUTM5ODIuMCA3MDAgNDAzMS41IDY3OC4wUTQwODEuMCA2NTYgNDEwOS41IDYxNC41UTQxMzguMCA1NzMgNDEzOC4wIDUxNFY1MDRRNDEzOC4wIDQzMyA0MTA0LjAgMzkyLjVRNDA3MC4wIDM1MiA0MDI0LjAgMzM5VjMyN1E0MDU5LjAgMzI2IDQwODMuMCAzMDUuMFE0MTA3LjAgMjg0IDQxMDcuMCAyMzhWMEg0MDQzLjBWMjMxUTQwNDMuMCAyNjMgNDAyNS41IDI4MC4wUTQwMDguMCAyOTcgMzk3My4wIDI5N0gzNzA3LjBWMFpNMzcwNy4wIDM1NUgzOTExLjBRMzk4OS4wIDM1NSA0MDMxLjUgMzkxLjVRNDA3NC4wIDQyOCA0MDc0LjAgNDk2VjUwMVE0MDc0LjAgNTY5IDQwMzIuNSA2MDUuNVEzOTkxLjAgNjQyIDM5MTEuMCA2NDJIMzcwNy4wWk00NTI3LjAgMFY2NDJINDI5My4wVjcwMEg0ODI1LjBWNjQySDQ1OTEuMFYwWk01MDE2LjAgMFY3MDBINTA4MC4wVjBaTTU1NTguMCAtMTRRNTQ4My4wIC0xNCA1NDI0LjAgMTIuNVE1MzY1LjAgMzkgNTMzMS4wIDkzLjVRNTI5Ny4wIDE0OCA1Mjk3LjAgMjMyVjI1MUg1MzYxLjBWMjMyUTUzNjEuMCAxMzUgNTQxNi41IDg4LjVRNTQ3Mi4wIDQyIDU1NTguMCA0MlE1NjQ1LjAgNDIgNTY5Mi4wIDgyLjVRNTczOS4wIDEyMyA1NzM5LjAgMTg2UTU3MzkuMCAyMjggNTcxOC41IDI1My41UTU2OTguMCAyNzkgNTY2MS41IDI5NC41UTU2MjUuMCAzMTAgNTU3Ny4wIDMyMkw1NTEzLjAgMzM4UTU0NTYuMCAzNTMgNTQxMS4wIDM3NS41UTUzNjYuMCAzOTggNTM0MC4wIDQzNC41UTUzMTQuMCA0NzEgNTMxNC4wIDUyOFE1MzE0LjAgNTg1IDUzNDMuNSA2MjcuMFE1MzczLjAgNjY5IDU0MjUuMCA2OTEuNVE1NDc3LjAgNzE0IDU1NDYuMCA3MTRRNTYxNS4wIDcxNCA1NjcwLjUgNjkwLjBRNTcyNi4wIDY2NiA1NzU4LjUgNjE5LjVRNTc5MS4wIDU3MyA1NzkxLjAgNTAzVjQ1Nkg1NzI3LjBWNTAzUTU3MjcuMCA1NTggNTcwMy4wIDU5Mi4wUTU2NzkuMCA2MjYgNTYzOC4wIDY0Mi4wUTU1OTcuMCA2NTggNTU0Ni4wIDY1OFE1NDczLjAgNjU4IDU0MjUuNSA2MjQuNVE1Mzc4LjAgNTkxIDUzNzguMCA1MjhRNTM3OC4wIDQ4NiA1Mzk3LjUgNDYxLjBRNTQxNy4wIDQzNiA1NDUyLjUgNDIxLjBRNTQ4OC4wIDQwNiA1NTM2LjAgMzk0TDU2MDAuMCAzNzhRNTY1NS4wIDM2NSA1NzAxLjAgMzQzLjVRNTc0Ny4wIDMyMiA1Nzc1LjAgMjg0LjVRNTgwMy4wIDI0NyA1ODAzLjAgMTg2UTU4MDMuMCAxMjUgNTc3Mi41IDgwLjBRNTc0Mi4wIDM1IDU2ODcuMCAxMC41UTU2MzIuMCAtMTQgNTU1OC4wIC0xNFpNNjE5OC4wIDBWNjQySDU5NjQuMFY3MDBINjQ5Ni4wVjY0Mkg2MjYyLjBWMFpNNzMwMC4wIC0xNFE3MjI1LjAgLTE0IDcxNjYuMCAxMi41UTcxMDcuMCAzOSA3MDczLjAgOTMuNVE3MDM5LjAgMTQ4IDcwMzkuMCAyMzJWMjUxSDcxMDMuMFYyMzJRNzEwMy4wIDEzNSA3MTU4LjUgODguNVE3MjE0LjAgNDIgNzMwMC4wIDQyUTczODcuMCA0MiA3NDM0LjAgODIuNVE3NDgxLjAgMTIzIDc0ODEuMCAxODZRNzQ4MS4wIDIyOCA3NDYwLjUgMjUzLjVRNzQ0MC4wIDI3OSA3NDAzLjUgMjk0LjVRNzM2Ny4wIDMxMCA3MzE5LjAgMzIyTDcyNTUuMCAzMzhRNzE5OC4wIDM1MyA3MTUzLjAgMzc1LjVRNzEwOC4wIDM5OCA3MDgyLjAgNDM0LjVRNzA1Ni4wIDQ3MSA3MDU2LjAgNTI4UTcwNTYuMCA1ODUgNzA4NS41IDYyNy4wUTcxMTUuMCA2NjkgNzE2Ny4wIDY5MS41UTcyMTkuMCA3MTQgNzI4OC4wIDcxNFE3MzU3LjAgNzE0IDc0MTIuNSA2OTAuMFE3NDY4LjAgNjY2IDc1MDAuNSA2MTkuNVE3NTMzLjAgNTczIDc1MzMuMCA1MDNWNDU2SDc0NjkuMFY1MDNRNzQ2OS4wIDU1OCA3NDQ1LjAgNTkyLjBRNzQyMS4wIDYyNiA3MzgwLjAgNjQyLjBRNzMzOS4wIDY1OCA3Mjg4LjAgNjU4UTcyMTUuMCA2NTggNzE2Ny41IDYyNC41UTcxMjAuMCA1OTEgNzEyMC4wIDUyOFE3MTIwLjAgNDg2IDcxMzkuNSA0NjEuMFE3MTU5LjAgNDM2IDcxOTQuNSA0MjEuMFE3MjMwLjAgNDA2IDcyNzguMCAzOTRMNzM0Mi4wIDM3OFE3Mzk3LjAgMzY1IDc0NDMuMCAzNDMuNVE3NDg5LjAgMzIyIDc1MTcuMCAyODQuNVE3NTQ1LjAgMjQ3IDc1NDUuMCAxODZRNzU0NS4wIDEyNSA3NTE0LjUgODAuMFE3NDg0LjAgMzUgNzQyOS4wIDEwLjVRNzM3NC4wIC0xNCA3MzAwLjAgLTE0Wk04MDExLjAgLTE0UTc4ODguMCAtMTQgNzgxNS4wIDU4LjVRNzc0Mi4wIDEzMSA3NzQyLjAgMjcxVjQyOVE3NzQyLjAgNTY5IDc4MTUuMCA2NDEuNVE3ODg4LjAgNzE0IDgwMTEuMCA3MTRRODEzNC4wIDcxNCA4MjA3LjAgNjQxLjVRODI4MC4wIDU2OSA4MjgwLjAgNDI5VjI3MVE4MjgwLjAgMTMxIDgyMDcuMCA1OC41UTgxMzQuMCAtMTQgODAxMS4wIC0xNFpNODAxMS4wIDQ0UTgxMDkuMCA0NCA4MTYyLjUgMTAzLjBRODIxNi4wIDE2MiA4MjE2LjAgMjY5VjQzMVE4MjE2LjAgNTM4IDgxNjIuNSA1OTcuMFE4MTA5LjAgNjU2IDgwMTEuMCA2NTZRNzkxNC4wIDY1NiA3ODYwLjAgNTk3LjBRNzgwNi4wIDUzOCA3ODA2LjAgNDMxVjI2OVE3ODA2LjAgMTYyIDc4NjAuMCAxMDMuMFE3OTE0LjAgNDQgODAxMS4wIDQ0Wk04NzU1LjAgLTE0UTg2MzIuMCAtMTQgODU1OC41IDU4LjVRODQ4NS4wIDEzMSA4NDg1LjAgMjcxVjQyOVE4NDg1LjAgNTY5IDg1NTguNSA2NDEuNVE4NjMyLjAgNzE0IDg3NTUuMCA3MTRRODg3Ny4wIDcxNCA4OTQxLjUgNjQ1LjVROTAwNi4wIDU3NyA5MDA2LjAgNDU5VjQ1NEg4OTQyLjBWNDYxUTg5NDIuMCA1NDcgODg5Ni41IDYwMS41UTg4NTEuMCA2NTYgODc1NS4wIDY1NlE4NjU4LjAgNjU2IDg2MDMuNSA1OTcuMFE4NTQ5LjAgNTM4IDg1NDkuMCA0MzFWMjY5UTg1NDkuMCAxNjIgODYwMy41IDEwMy4wUTg2NTguMCA0NCA4NzU1LjAgNDRRODg1MS4wIDQ0IDg4OTYuNSA5OC41UTg5NDIuMCAxNTMgODk0Mi4wIDIzOVYyNTRIOTAwNi4wVjI0MVE5MDA2LjAgMTIzIDg5NDEuNSA1NC41UTg4NzcuMCAtMTQgODc1NS4wIC0xNFpNOTIyNS4wIDBWNzAwSDkyODkuMFYwWk05NTM4LjAgMFY3MDBIOTk2MS4wVjY0Mkg5NjAyLjBWMzgwSDk5MzMuMFYzMjJIOTYwMi4wVjU4SDk5NjUuMFYwWk0xMDM1OC4wIDBWNjQySDEwMTI0LjBWNzAwSDEwNjU2LjBWNjQySDEwNDIyLjBWMFpNMTEwMzEuMCAwVjI3N0wxMDc3Ny4wIDcwMEgxMDg1My4wTDExMDU3LjAgMzUwSDExMDY5LjBMMTEyNzMuMCA3MDBIMTEzNDkuMEwxMTA5NS4wIDI3N1YwWiIgZmlsbD0iI0ZGRkZGRiIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIxMTY1Mi4wLDcwMCAxMTY1Mi4wLDAgMTIxMDAuMCwzNTAuMCIgZmlsbD0iI0Y1OUUwQiIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIxMjMwNi4wOCw3MDAgMTIzMDYuMDgsMCAxMjc1NC4wOCwzNTAuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjU5RTBCIiBzdHJva2Utd2lkdGg9IjUyLjUiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTI5NjAuMTYsNzAwIDEyOTYwLjE2LDAgMTM0MDguMTYsMzUwLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y1OUUwQiIgc3Ryb2tlLXdpZHRoPSI1Mi41Ii8+CiAgPC9nPgo8L3N2Zz4=" alt="Elite Artist Society"></a><a class="btn sm" href="/apply/">Apply</a></div></div>
+<main>
+<section class="hero"><div class="wrap">
+  <span class="tag">The Playbook Library</span>
+  <h1>Free Playbooks for Artists</h1>
+  <p>The case studies and playbooks from inside the Elite Artist Society.</p>
+  <label for="q" style="position:absolute;left:-9999px">Search Playbooks</label>
+  <input class="search" id="q" type="search" placeholder="Search Playbooks" autocomplete="off">
+</div></section>
+<div class="wrap"><div class="grid" id="grid">
+<article class="pb" data-q="the album drop that broke his email case study">
+  <span class="cat">Case Study</span>
+  <h3>The Album Drop That Broke His Email</h3>
+  <p>I documented everything here including our mistakes from Multiszn&#x27;s seven day album launch last October.</p>
+  <div class="act"><a class="btn sm" href="/playbooks/get/?p=multiszn">Get the Playbook</a><span class="free">Free</span></div>
+</article>
+<article class="pb" data-q="how to connect with fans without feeling inauthentic fans">
+  <span class="cat">Fans</span>
+  <h3>How to Connect With Fans Without Feeling Inauthentic</h3>
+  <p>How to turn your song lyrics into moments that bring in new fans like a magnet.</p>
+  <div class="act"><a class="btn sm" href="/playbooks/get/?p=connect">Get the Playbook</a><span class="free">Free</span></div>
+</article>
+<article class="pb" data-q="the three types of music content content">
+  <span class="cat">Content</span>
+  <h3>The Three Types of Music Content</h3>
+  <p>Every post on your profile has a job. Here are the three types of content every artist should be posting, with real examples of each.</p>
+  <div class="act"><a class="btn sm" href="/playbooks/get/?p=types">Get the Playbook</a><span class="free">Free</span></div>
+</article>
+<article class="pb soon" data-q="finding your true fan audience">
+  <span class="cat">Audience</span>
+  <h3>Finding Your True Fan</h3>
+  <p></p>
+  <span class="soonlab">Coming Soon</span>
+</article>
+<article class="pb soon" data-q="storytelling masterclass storytelling">
+  <span class="cat">Storytelling</span>
+  <h3>Storytelling Masterclass</h3>
+  <p></p>
+  <span class="soonlab">Coming Soon</span>
+</article>
+<article class="pb soon" data-q="welcome new fans funnel funnels">
+  <span class="cat">Funnels</span>
+  <h3>Welcome New Fans Funnel</h3>
+  <p></p>
+  <span class="soonlab">Coming Soon</span>
+</article>
+<article class="pb soon" data-q="the free + shipping funnel offers">
+  <span class="cat">Offers</span>
+  <h3>The Free + Shipping Funnel</h3>
+  <p></p>
+  <span class="soonlab">Coming Soon</span>
+</article>
+<article class="pb soon" data-q="5 stages of an artist career career">
+  <span class="cat">Career</span>
+  <h3>5 Stages of an Artist Career</h3>
+  <p></p>
+  <span class="soonlab">Coming Soon</span>
+</article>
+<article class="pb soon" data-q="the storyselling email framework email">
+  <span class="cat">Email</span>
+  <h3>The StorySelling Email Framework</h3>
+  <p></p>
+  <span class="soonlab">Coming Soon</span>
+</article>
+</div><p class="none" id="none" hidden>Nothing matches that. Try another word.</p></div>
+</main>
+<footer><div class="wrap">© 2026 Elite Artist Society · UrmetzBeatz Coaching LLC <span class="fl"><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span></div></footer>
+<script>
+(function(){var q=document.getElementById('q'),cs=document.querySelectorAll('.pb'),none=document.getElementById('none');
+q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;cs.forEach(function(c){var ok=!v||c.dataset.q.indexOf(v)>-1;c.hidden=!ok;if(ok)n++});none.hidden=n>0})})();
+</script>
+</body>
+</html>
