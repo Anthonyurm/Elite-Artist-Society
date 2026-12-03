@@ -1,0 +1,140 @@
+/* ==========================================================================
+   Elite Artist Society: site brand file
+   One source for color, type and shape on every page of eliteartistsociety.com.
+   Each page loads this after its own styles, so the values here win.
+
+   THE RULES
+   Black is the stage.        One background, one card color, one raised color.
+   Blue means you can click.  Buttons, links, the tab you are on. Nothing else.
+   Amber means look here.     The logo arrows, section labels, numbers, proof.
+   Green is a check mark.     Check marks and live dots only. Never text.
+   Glow sits behind media.    Video, phones, screenshots, the main button.
+   Cards are flat.            One thin line, no offset shadow, no colored edge.
+   ========================================================================== */
+
+:root{
+  /* stage */
+  --bg:#09090b;
+  --surface:#111114;
+  --surface-2:#16161b;
+  --border:rgba(255,255,255,.08);
+  --border-strong:rgba(255,255,255,.16);
+
+  /* words */
+  --text:#f4f4f5;
+  --read:#d4d4d8;
+  --muted:#a1a1aa;
+  --faint:#8b8b95;
+
+  /* blue: action */
+  --cobalt:#1E5BFF;
+  --cobalt-top:#3b71ff;
+  --sky:#7ca2ff;
+
+  /* amber: signal */
+  --amber:#F59E0B;
+
+  /* green: check marks and live dots */
+  --mint:#22C55E;
+
+  /* type */
+  --display:"Space Grotesk",sans-serif;
+  --body:"Inter",sans-serif;
+  --t-label:.8125rem;  /* 13 */
+  --t-small:.9375rem;  /* 15 */
+  --t-body:1.0625rem;  /* 17 */
+  --t-lead:1.25rem;    /* 20 */
+  --t-title:1.5rem;    /* 24 */
+
+  /* shape */
+  --r-chip:8px;
+  --r-control:12px;
+  --r-card:16px;
+  --r-panel:24px;
+
+  /* older names still used inside page styles */
+  --elev:var(--surface);
+  --card:var(--surface);
+  --card-2:var(--surface-2);
+  --paper:var(--bg);
+  --ink:var(--bg);
+  --line:var(--border);
+  --subtle:var(--muted);
+  --text-sub:var(--muted);
+  --cobalt-bright:var(--sky);
+  --violet:var(--amber);
+  --violet-soft:var(--amber);
+}
+
+html{color-scheme:dark}
+body{background:var(--bg);color:var(--text);font-family:var(--body)}
+
+/* one soft blue glow at the top of every page, no grain */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(60vw 60vw at 78% -8%,rgba(30,91,255,.16),transparent 60%);
+}
+body::after{content:none}
+
+:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+
+/* ---------- header ---------- */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(9,9,11,.72);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
+}
+.site-head-in{
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  height:64px;width:100%;max-width:1120px;margin:0 auto;padding:0 22px;
+}
+.site-logo{display:block;flex:none}
+.site-logo img{display:block;height:13px;width:auto;aspect-ratio:13528/820}
+.site-links{display:none;gap:28px;font-family:var(--body);font-size:var(--t-small);font-weight:500}
+.site-links a{color:var(--muted);text-decoration:none;transition:color .2s ease}
+.site-links a:hover{color:var(--text);text-decoration:none}
+@media(min-width:680px){.site-logo img{height:17px}}
+@media(min-width:860px){.site-links{display:flex}}
+
+/* ---------- the one button ---------- */
+.site-btn,.btn-primary,.cta-btn,.btn:not(.btn-ghost){
+  font-family:var(--display);font-weight:600;letter-spacing:.01em;
+  color:#fff;text-decoration:none;
+  border:1px solid transparent;border-radius:var(--r-control);
+  background:linear-gradient(180deg,var(--cobalt-top),var(--cobalt));
+  box-shadow:0 10px 30px -10px rgba(30,91,255,.7),inset 0 1px 0 rgba(255,255,255,.25);
+  transition:transform .18s ease,box-shadow .25s ease;
+}
+.site-btn:hover,.btn-primary:hover,.cta-btn:hover,.btn:not(.btn-ghost):hover{
+  text-decoration:none;filter:none;transform:translateY(-2px);
+  background:linear-gradient(180deg,var(--cobalt-top),var(--cobalt));
+  box-shadow:0 16px 40px -12px rgba(30,91,255,.85),inset 0 1px 0 rgba(255,255,255,.25);
+}
+.site-btn{display:inline-flex;align-items:center;justify-content:center;flex:none;padding:10px 18px;font-size:var(--t-small)}
+.cta-btn,.cta .btn{font-size:var(--t-small);padding:15px 26px}
+
+/* ---------- section label: amber, led by the logo arrow ---------- */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--display);font-size:var(--t-label);font-weight:600;
+  letter-spacing:.16em;text-transform:uppercase;
+  color:var(--amber);background:none;padding:0;border-radius:0;transform:none;
+}
+.eyebrow::before{
+  content:"";flex:none;width:0;height:0;background:none;opacity:1;
+  border-left:7px solid var(--amber);
+  border-top:4.5px solid transparent;border-bottom:4.5px solid transparent;
+}
+
+/* ---------- footer ---------- */
+footer{
+  position:relative;border-top:1px solid var(--border);
+  padding:40px 0;text-align:center;color:var(--faint);font-size:var(--t-label);
+}
+footer a{color:var(--faint)}
+.site-foot-logo{display:block;height:20px;width:auto;aspect-ratio:13528/820;margin:0 auto 14px}
+
+@media(prefers-reduced-motion:reduce){
+  .site-btn,.btn-primary,.cta-btn,.btn{transition:none!important;transform:none!important}
+}

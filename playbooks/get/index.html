@@ -17,36 +17,32 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;text-wrap:balance}
 p{text-wrap:pretty}
 .wrap{position:relative;z-index:1;width:100%;max-width:1120px;margin:0 auto;padding:0 22px}
-.top{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(9,9,11,.72);border-bottom:1px solid var(--border)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.top .logo-img{height:13px;width:auto;aspect-ratio:13528/820;display:block}
-@media(min-width:680px){.top .logo-img{height:17px}}
-.btn{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;font-family:var(--display);font-weight:600;font-size:.98rem;color:#fff;text-decoration:none;padding:15px 26px;border-radius:13px;background:linear-gradient(180deg,#3b71ff,var(--cobalt));box-shadow:0 10px 30px -10px rgba(30,91,255,.7),inset 0 1px 0 rgba(255,255,255,.25)}
-.btn.sm{padding:10px 18px;font-size:.9rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;font-family:var(--display);font-weight:600;font-size:.9375rem;color:#fff;text-decoration:none;padding:15px 26px;border-radius:12px;background:linear-gradient(180deg,#3b71ff,var(--cobalt));box-shadow:0 10px 30px -10px rgba(30,91,255,.7),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn.sm{padding:10px 18px;font-size:.9375rem}
 .btn[disabled]{opacity:.6;cursor:default}
 .btn:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
-.tag{display:inline-block;font-family:var(--display);font-size:.8rem;font-weight:700;color:#0b0b0e;background:var(--amber);padding:6px 14px;border-radius:8px;transform:rotate(-1.5deg)}
-footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:32px 0;color:var(--faint);font-size:.82rem;text-align:center;margin-top:80px}
+footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:32px 0;color:var(--faint);font-size:.8125rem;text-align:center;margin-top:80px}
 footer a{color:var(--faint)}
 .fl{display:block;margin-top:6px}
 
 .box{max-width:520px;margin:56px auto 0;text-align:center}
 .box h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.08;font-weight:700;margin:22px 0 0}
 .box .sub{color:var(--muted);margin-top:14px}
-form{display:grid;gap:14px;margin-top:28px;text-align:left;background:var(--surface);border:1.5px solid var(--border-strong);border-radius:18px;padding:26px;box-shadow:6px 6px 0 rgba(30,91,255,.28)}
-label{font-size:.82rem;font-weight:600;color:var(--muted)}
-input{width:100%;background:var(--bg);border:1.5px solid var(--border-strong);border-radius:12px;padding:14px 16px;color:var(--text);font:inherit;margin-top:6px}
+form{display:grid;gap:14px;margin-top:28px;text-align:left;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:26px;}
+label{font-size:.8125rem;font-weight:600;color:var(--muted)}
+input{width:100%;background:var(--bg);border:1px solid var(--border-strong);border-radius:12px;padding:14px 16px;color:var(--text);font:inherit;margin-top:6px}
 input::placeholder{color:var(--faint)}
 form .btn{width:100%;margin-top:4px}
-.err{color:#f87171;font-size:.9rem}
+.err{color:#f87171;font-size:.9375rem}
 .err:empty{display:none}
-.back{display:inline-block;margin-top:22px;color:var(--muted);font-size:.9rem}
+.back{display:inline-block;margin-top:22px;color:var(--muted);font-size:.9375rem}
 </style>
+<link rel="stylesheet" href="/brand.css">
 </head>
 <body>
-<div class="top"><div class="wrap"><a href="/" aria-label="Elite Artist Society"><img class="logo-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMzUyOCA4MjAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRWxpdGUgQXJ0aXN0IFNvY2lldHkiPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYwLDc2MCkgc2NhbGUoMSwtMSkiPgogICAgPHBhdGggZD0iTTY2IDBWNzAwSDUxNlY1ODBIMTk4VjQxM0g0ODhWMjkzSDE5OFYxMjBINTIyVjBaTTYyMCAwVjcwMEg3NTJWMTIwSDEwNzJWMFpNMTE2MiAwVjcwMEgxMjk0VjBaTTE1ODggMFY1ODBIMTM4NFY3MDBIMTkyNFY1ODBIMTcyMFYwWk0yMDE0IDBWNzAwSDI0NjRWNTgwSDIxNDZWNDEzSDI0MzZWMjkzSDIxNDZWMTIwSDI0NzBWMFoiIGZpbGw9IiNGRkZGRkYiLz4KICAgIDxwYXRoIGQ9Ik0yODgwLjAgMCAzMTA5LjAgNzAwSDMyMjMuMEwzNDUyLjAgMEgzMzg1LjBMMzMyNS4wIDE4NkgzMDA3LjBMMjk0Ny4wIDBaTTMwMjUuMCAyNDRIMzMwNy4wTDMxNzIuMCA2NjJIMzE2MC4wWk0zNjQzLjAgMFY3MDBIMzkxNy4wUTM5ODIuMCA3MDAgNDAzMS41IDY3OC4wUTQwODEuMCA2NTYgNDEwOS41IDYxNC41UTQxMzguMCA1NzMgNDEzOC4wIDUxNFY1MDRRNDEzOC4wIDQzMyA0MTA0LjAgMzkyLjVRNDA3MC4wIDM1MiA0MDI0LjAgMzM5VjMyN1E0MDU5LjAgMzI2IDQwODMuMCAzMDUuMFE0MTA3LjAgMjg0IDQxMDcuMCAyMzhWMEg0MDQzLjBWMjMxUTQwNDMuMCAyNjMgNDAyNS41IDI4MC4wUTQwMDguMCAyOTcgMzk3My4wIDI5N0gzNzA3LjBWMFpNMzcwNy4wIDM1NUgzOTExLjBRMzk4OS4wIDM1NSA0MDMxLjUgMzkxLjVRNDA3NC4wIDQyOCA0MDc0LjAgNDk2VjUwMVE0MDc0LjAgNTY5IDQwMzIuNSA2MDUuNVEzOTkxLjAgNjQyIDM5MTEuMCA2NDJIMzcwNy4wWk00NTI3LjAgMFY2NDJINDI5My4wVjcwMEg0ODI1LjBWNjQySDQ1OTEuMFYwWk01MDE2LjAgMFY3MDBINTA4MC4wVjBaTTU1NTguMCAtMTRRNTQ4My4wIC0xNCA1NDI0LjAgMTIuNVE1MzY1LjAgMzkgNTMzMS4wIDkzLjVRNTI5Ny4wIDE0OCA1Mjk3LjAgMjMyVjI1MUg1MzYxLjBWMjMyUTUzNjEuMCAxMzUgNTQxNi41IDg4LjVRNTQ3Mi4wIDQyIDU1NTguMCA0MlE1NjQ1LjAgNDIgNTY5Mi4wIDgyLjVRNTczOS4wIDEyMyA1NzM5LjAgMTg2UTU3MzkuMCAyMjggNTcxOC41IDI1My41UTU2OTguMCAyNzkgNTY2MS41IDI5NC41UTU2MjUuMCAzMTAgNTU3Ny4wIDMyMkw1NTEzLjAgMzM4UTU0NTYuMCAzNTMgNTQxMS4wIDM3NS41UTUzNjYuMCAzOTggNTM0MC4wIDQzNC41UTUzMTQuMCA0NzEgNTMxNC4wIDUyOFE1MzE0LjAgNTg1IDUzNDMuNSA2MjcuMFE1MzczLjAgNjY5IDU0MjUuMCA2OTEuNVE1NDc3LjAgNzE0IDU1NDYuMCA3MTRRNTYxNS4wIDcxNCA1NjcwLjUgNjkwLjBRNTcyNi4wIDY2NiA1NzU4LjUgNjE5LjVRNTc5MS4wIDU3MyA1NzkxLjAgNTAzVjQ1Nkg1NzI3LjBWNTAzUTU3MjcuMCA1NTggNTcwMy4wIDU5Mi4wUTU2NzkuMCA2MjYgNTYzOC4wIDY0Mi4wUTU1OTcuMCA2NTggNTU0Ni4wIDY1OFE1NDczLjAgNjU4IDU0MjUuNSA2MjQuNVE1Mzc4LjAgNTkxIDUzNzguMCA1MjhRNTM3OC4wIDQ4NiA1Mzk3LjUgNDYxLjBRNTQxNy4wIDQzNiA1NDUyLjUgNDIxLjBRNTQ4OC4wIDQwNiA1NTM2LjAgMzk0TDU2MDAuMCAzNzhRNTY1NS4wIDM2NSA1NzAxLjAgMzQzLjVRNTc0Ny4wIDMyMiA1Nzc1LjAgMjg0LjVRNTgwMy4wIDI0NyA1ODAzLjAgMTg2UTU4MDMuMCAxMjUgNTc3Mi41IDgwLjBRNTc0Mi4wIDM1IDU2ODcuMCAxMC41UTU2MzIuMCAtMTQgNTU1OC4wIC0xNFpNNjE5OC4wIDBWNjQySDU5NjQuMFY3MDBINjQ5Ni4wVjY0Mkg2MjYyLjBWMFpNNzMwMC4wIC0xNFE3MjI1LjAgLTE0IDcxNjYuMCAxMi41UTcxMDcuMCAzOSA3MDczLjAgOTMuNVE3MDM5LjAgMTQ4IDcwMzkuMCAyMzJWMjUxSDcxMDMuMFYyMzJRNzEwMy4wIDEzNSA3MTU4LjUgODguNVE3MjE0LjAgNDIgNzMwMC4wIDQyUTczODcuMCA0MiA3NDM0LjAgODIuNVE3NDgxLjAgMTIzIDc0ODEuMCAxODZRNzQ4MS4wIDIyOCA3NDYwLjUgMjUzLjVRNzQ0MC4wIDI3OSA3NDAzLjUgMjk0LjVRNzM2Ny4wIDMxMCA3MzE5LjAgMzIyTDcyNTUuMCAzMzhRNzE5OC4wIDM1MyA3MTUzLjAgMzc1LjVRNzEwOC4wIDM5OCA3MDgyLjAgNDM0LjVRNzA1Ni4wIDQ3MSA3MDU2LjAgNTI4UTcwNTYuMCA1ODUgNzA4NS41IDYyNy4wUTcxMTUuMCA2NjkgNzE2Ny4wIDY5MS41UTcyMTkuMCA3MTQgNzI4OC4wIDcxNFE3MzU3LjAgNzE0IDc0MTIuNSA2OTAuMFE3NDY4LjAgNjY2IDc1MDAuNSA2MTkuNVE3NTMzLjAgNTczIDc1MzMuMCA1MDNWNDU2SDc0NjkuMFY1MDNRNzQ2OS4wIDU1OCA3NDQ1LjAgNTkyLjBRNzQyMS4wIDYyNiA3MzgwLjAgNjQyLjBRNzMzOS4wIDY1OCA3Mjg4LjAgNjU4UTcyMTUuMCA2NTggNzE2Ny41IDYyNC41UTcxMjAuMCA1OTEgNzEyMC4wIDUyOFE3MTIwLjAgNDg2IDcxMzkuNSA0NjEuMFE3MTU5LjAgNDM2IDcxOTQuNSA0MjEuMFE3MjMwLjAgNDA2IDcyNzguMCAzOTRMNzM0Mi4wIDM3OFE3Mzk3LjAgMzY1IDc0NDMuMCAzNDMuNVE3NDg5LjAgMzIyIDc1MTcuMCAyODQuNVE3NTQ1LjAgMjQ3IDc1NDUuMCAxODZRNzU0NS4wIDEyNSA3NTE0LjUgODAuMFE3NDg0LjAgMzUgNzQyOS4wIDEwLjVRNzM3NC4wIC0xNCA3MzAwLjAgLTE0Wk04MDExLjAgLTE0UTc4ODguMCAtMTQgNzgxNS4wIDU4LjVRNzc0Mi4wIDEzMSA3NzQyLjAgMjcxVjQyOVE3NzQyLjAgNTY5IDc4MTUuMCA2NDEuNVE3ODg4LjAgNzE0IDgwMTEuMCA3MTRRODEzNC4wIDcxNCA4MjA3LjAgNjQxLjVRODI4MC4wIDU2OSA4MjgwLjAgNDI5VjI3MVE4MjgwLjAgMTMxIDgyMDcuMCA1OC41UTgxMzQuMCAtMTQgODAxMS4wIC0xNFpNODAxMS4wIDQ0UTgxMDkuMCA0NCA4MTYyLjUgMTAzLjBRODIxNi4wIDE2MiA4MjE2LjAgMjY5VjQzMVE4MjE2LjAgNTM4IDgxNjIuNSA1OTcuMFE4MTA5LjAgNjU2IDgwMTEuMCA2NTZRNzkxNC4wIDY1NiA3ODYwLjAgNTk3LjBRNzgwNi4wIDUzOCA3ODA2LjAgNDMxVjI2OVE3ODA2LjAgMTYyIDc4NjAuMCAxMDMuMFE3OTE0LjAgNDQgODAxMS4wIDQ0Wk04NzU1LjAgLTE0UTg2MzIuMCAtMTQgODU1OC41IDU4LjVRODQ4NS4wIDEzMSA4NDg1LjAgMjcxVjQyOVE4NDg1LjAgNTY5IDg1NTguNSA2NDEuNVE4NjMyLjAgNzE0IDg3NTUuMCA3MTRRODg3Ny4wIDcxNCA4OTQxLjUgNjQ1LjVROTAwNi4wIDU3NyA5MDA2LjAgNDU5VjQ1NEg4OTQyLjBWNDYxUTg5NDIuMCA1NDcgODg5Ni41IDYwMS41UTg4NTEuMCA2NTYgODc1NS4wIDY1NlE4NjU4LjAgNjU2IDg2MDMuNSA1OTcuMFE4NTQ5LjAgNTM4IDg1NDkuMCA0MzFWMjY5UTg1NDkuMCAxNjIgODYwMy41IDEwMy4wUTg2NTguMCA0NCA4NzU1LjAgNDRRODg1MS4wIDQ0IDg4OTYuNSA5OC41UTg5NDIuMCAxNTMgODk0Mi4wIDIzOVYyNTRIOTAwNi4wVjI0MVE5MDA2LjAgMTIzIDg5NDEuNSA1NC41UTg4NzcuMCAtMTQgODc1NS4wIC0xNFpNOTIyNS4wIDBWNzAwSDkyODkuMFYwWk05NTM4LjAgMFY3MDBIOTk2MS4wVjY0Mkg5NjAyLjBWMzgwSDk5MzMuMFYzMjJIOTYwMi4wVjU4SDk5NjUuMFYwWk0xMDM1OC4wIDBWNjQySDEwMTI0LjBWNzAwSDEwNjU2LjBWNjQySDEwNDIyLjBWMFpNMTEwMzEuMCAwVjI3N0wxMDc3Ny4wIDcwMEgxMDg1My4wTDExMDU3LjAgMzUwSDExMDY5LjBMMTEyNzMuMCA3MDBIMTEzNDkuMEwxMTA5NS4wIDI3N1YwWiIgZmlsbD0iI0ZGRkZGRiIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIxMTY1Mi4wLDcwMCAxMTY1Mi4wLDAgMTIxMDAuMCwzNTAuMCIgZmlsbD0iI0Y1OUUwQiIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIxMjMwNi4wOCw3MDAgMTIzMDYuMDgsMCAxMjc1NC4wOCwzNTAuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjU5RTBCIiBzdHJva2Utd2lkdGg9IjUyLjUiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTI5NjAuMTYsNzAwIDEyOTYwLjE2LDAgMTM0MDguMTYsMzUwLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y1OUUwQiIgc3Ryb2tlLXdpZHRoPSI1Mi41Ii8+CiAgPC9nPgo8L3N2Zz4=" alt="Elite Artist Society"></a><a class="btn sm" href="/apply/">Apply</a></div></div>
+<header class="site-head"><div class="site-head-in"><a class="site-logo" href="/" aria-label="Elite Artist Society"><img src="/img/logo.svg" alt="Elite Artist Society"></a><a class="site-btn" href="/apply/">Apply</a></div></header>
 <main><div class="wrap"><div class="box">
-  <span class="tag">Free Playbook</span>
+  <span class="eyebrow">Free Playbook</span>
   <h1 id="t">Get the Playbook</h1>
   <p class="sub">Enter your details and it opens right away.</p>
   <form id="f" novalidate>
@@ -58,7 +54,7 @@ form .btn{width:100%;margin-top:4px}
   </form>
   <a class="back" href="/playbooks/">Back to the Playbook Library</a>
 </div></div></main>
-<footer><div class="wrap">© 2026 Elite Artist Society · UrmetzBeatz Coaching LLC <span class="fl"><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span></div></footer>
+<footer><div class="wrap"><img class="site-foot-logo" src="/img/logo.svg" alt="Elite Artist Society">© 2026 Elite Artist Society · UrmetzBeatz Coaching LLC <span class="fl"><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span></div></footer>
 <script>
 (function(){
 var MAP={"multiszn": {"t": "The Album Drop That Broke His Email", "u": "/multiszn-case-study/"}, "connect": {"t": "How to Connect With Fans Without Feeling Inauthentic", "u": "/connect/"}, "types": {"t": "The Three Types of Music Content", "u": "/types/"}};

@@ -60,7 +60,7 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
     background:var(--bg);
     color:var(--text);
     font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-    font-size:clamp(16px,1.5vw,18px);
+    font-size:17px;
     line-height:1.65;
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
@@ -95,37 +95,8 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
     mask-image:linear-gradient(to bottom, rgba(0,0,0,0.8), transparent 60%);
     -webkit-mask-image:linear-gradient(to bottom, rgba(0,0,0,0.8), transparent 60%);
   }
-  main,nav,footer{position:relative;z-index:1;}
-
-  /* ---------- NAV ---------- */
-  nav{
-    position:sticky;top:0;z-index:50;
-    background:rgba(5,8,20,0.82);
-    backdrop-filter:blur(12px);
-    -webkit-backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--border);
-  }
-  .nav-inner{
-    display:flex;align-items:center;justify-content:space-between;
-    height:64px;
-  }
-  .wordmark{
-    display:flex;align-items:center;
-    text-decoration:none;
-  }
-  .logo-img{
-    height:26px;width:auto;display:block;
-  }
-  .logo-foot{height:34px;}
-  @media (max-width:480px){.logo-img{height:22px;}.logo-foot{height:28px;}}
-  .nav-links{display:flex;gap:26px;}
-  .nav-links a{
-    color:var(--subtle);text-decoration:none;
-    font-size:13px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;
-    transition:color .15s ease;
-  }
-  .nav-links a:hover{color:var(--text);}
-  @media (max-width:720px){.nav-links{display:none;}}
+  main,footer{position:relative;z-index:1;}
+  .ambient{display:none;}
 
   /* ---------- HERO ---------- */
   .hero{padding-top:clamp(56px,9vw,104px);padding-bottom:clamp(48px,8vw,88px);}
@@ -142,7 +113,7 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
     letter-spacing:-0.015em;
     margin-bottom:clamp(18px,3vw,24px);
   }
-  .hero h1 em{font-style:normal;color:var(--cobalt-bright);}
+  .hero h1 em{font-style:normal;color:var(--cobalt);}
   .hero p{max-width:560px;}
   .hero .lede{margin-bottom:14px;font-size:clamp(17px,1.8vw,20px);}
   .hero .sub{color:var(--subtle);}
@@ -166,14 +137,14 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
     font-size:clamp(14px,1.6vw,16px);
   }
   .fstage .frole{
-    font-size:12px;letter-spacing:0.1em;text-transform:uppercase;
+    font-size:13px;letter-spacing:0.1em;text-transform:uppercase;
     color:var(--subtle);margin-top:2px;
   }
-  .fstage.f1{width:100%;border-color:rgba(30,91,255,0.55);box-shadow:0 0 26px rgba(30,91,255,0.14);}
-  .fstage.f1 .fword{color:var(--cobalt-bright);}
-  .fstage.f2{width:82%;margin:0 auto;border-color:rgba(124,58,237,0.55);box-shadow:0 0 26px rgba(124,58,237,0.12);}
-  .fstage.f2 .fword{color:var(--violet-soft);}
-  .fstage.f3{width:64%;margin:0 auto;border-color:rgba(249,250,251,0.3);}
+  .fstage.f1{width:100%;}
+  .fstage .fword{color:var(--text);}
+  .fstage.f2{width:82%;margin:0 auto;}
+  
+  .fstage.f3{width:64%;margin:0 auto;border-color:var(--amber);}
   .fstage.f3 .fword{color:var(--text);}
   .farrow{
     text-align:center;color:var(--subtle);
@@ -228,18 +199,17 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
     flex-shrink:0;
     width:clamp(52px,7vw,68px);height:clamp(52px,7vw,68px);
     display:flex;align-items:center;justify-content:center;
-    border-radius:14px;
+    border-radius:16px;
     background:var(--card);
-    border:1px solid rgba(30,91,255,0.5);
-    box-shadow:0 0 28px rgba(30,91,255,0.22);
+    border:1px solid var(--border-strong);
     font-family:'Space Grotesk',sans-serif;
     font-weight:700;font-size:clamp(18px,2.4vw,22px);
-    color:var(--cobalt-bright);
+    color:var(--amber);
   }
   .sec-head-text .eyebrow{
     font-family:'Space Grotesk',sans-serif;
-    font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;
-    color:var(--cobalt-bright);
+    font-size:13px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;
+    color:var(--amber);
     margin-bottom:6px;
   }
   .sec-head-text h2{
@@ -251,11 +221,11 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
     margin-bottom:clamp(28px,4vw,40px);
     font-size:clamp(17px,1.8vw,20px);
   }
-  .definition strong{color:var(--cobalt-bright);font-weight:600;}
+  .definition strong{color:var(--amber);font-weight:600;}
 
   .examples-label{
     display:flex;align-items:center;gap:14px;
-    font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;
+    font-size:13px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;
     color:var(--subtle);
     margin-bottom:20px;
   }
@@ -273,14 +243,13 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
   .clip{
     background:var(--card);
     border:1px solid var(--border);
-    border-radius:14px;
+    border-radius:16px;
     overflow:hidden;
     transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease;
   }
   .clip:hover{
     transform:translateY(-4px);
-    border-color:rgba(30,91,255,0.5);
-    box-shadow:0 12px 32px rgba(0,0,0,0.4), 0 0 24px rgba(30,91,255,0.1);
+    border-color:var(--border-strong);
   }
   .clip-label{
     padding:13px 15px;
@@ -327,18 +296,17 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
   /* ---------- MIX SECTION ---------- */
   .mix-card{
     background:var(--card);
-    border:1px solid rgba(124,58,237,0.4);
+    border:1px solid var(--border);
     border-radius:16px;
     padding:clamp(26px,4.5vw,42px);
     margin-top:clamp(20px,3vw,28px);
-    box-shadow:0 0 44px rgba(124,58,237,0.1);
   }
   .mix-tag{
     display:inline-block;
     font-family:'Space Grotesk',sans-serif;
-    font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;
-    color:var(--violet-soft);
-    border:1px solid rgba(124,58,237,0.55);
+    font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;
+    color:var(--muted);
+    border:1px solid var(--border-strong);
     border-radius:100px;
     padding:6px 14px;
     margin-bottom:24px;
@@ -349,19 +317,19 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
     border:1px solid var(--border);
   }
   .mix-bar .b1{width:60%;background:var(--cobalt);}
-  .mix-bar .b2{width:30%;background:var(--violet);}
-  .mix-bar .b3{width:10%;background:#F9FAFB;}
+  .mix-bar .b2{width:30%;background:var(--sky);}
+  .mix-bar .b3{width:10%;background:var(--amber);}
   .mix-rows{display:flex;flex-direction:column;gap:18px;margin-bottom:24px;}
-  .mix-row{display:flex;align-items:baseline;gap:18px;}
+  .mix-row{display:flex;align-items:baseline;gap:18px;border-left:3px solid var(--cobalt);padding-left:16px;}
   .mix-row .pct{
     font-family:'Space Grotesk',sans-serif;
     font-size:clamp(28px,4.5vw,40px);
     font-weight:700;
     min-width:96px;
   }
-  .mix-row.r1 .pct{color:var(--cobalt-bright);}
-  .mix-row.r2 .pct{color:var(--violet-soft);}
-  .mix-row.r3 .pct{color:var(--text);}
+  .mix-row.r2{border-left-color:var(--sky);}
+  .mix-row.r3{border-left-color:var(--amber);}
+  
   .mix-row .what{font-weight:600;font-family:'Space Grotesk',sans-serif;}
   .mix-row .why{color:var(--subtle);font-size:0.94em;}
   .mix-card .note{color:var(--subtle);max-width:620px;}
@@ -375,11 +343,11 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
   .cta-card{
     position:relative;
     background:var(--card);
-    border:1px solid rgba(30,91,255,0.45);
-    border-radius:20px;
+    border:1px solid var(--border-strong);
+    border-radius:16px;
     padding:clamp(40px,7vw,72px) clamp(24px,5vw,60px);
     text-align:center;
-    box-shadow:0 0 60px rgba(30,91,255,0.14);
+    box-shadow:0 50px 120px -60px rgba(30,91,255,.5);
     overflow:hidden;
   }
   .cta-card::before{
@@ -442,6 +410,7 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
     .clip,.cta-btn,.play-btn svg,.contents-card a{transition:none;}
   }
 </style>
+<link rel="stylesheet" href="/brand.css">
 <script>
 (function () {
   try {
@@ -474,19 +443,7 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
 
 <div class="ambient" aria-hidden="true"></div>
 
-<nav>
-  <div class="wrap nav-inner">
-    <a class="wordmark" href="https://eliteartistsociety.com/">
-      <img class="logo-img" src="logo.png" alt="Elite Artist Society" width="1200" height="300">
-    </a>
-    <div class="nav-links">
-      <a href="#top-funnel" data-ed>Attract</a>
-      <a href="#middle-funnel" data-ed>Nurture</a>
-      <a href="#bottom-funnel" data-ed>Convert</a>
-      <a href="#mix" data-ed>The Mix</a>
-    </div>
-  </div>
-</nav>
+<header class="site-head"><div class="site-head-in"><a class="site-logo" href="/" aria-label="Elite Artist Society"><img src="/img/logo.svg" alt="Elite Artist Society"></a><nav class="site-links" aria-label="On This Page"><a href="#top-funnel" data-ed>Attract</a><a href="#middle-funnel" data-ed>Nurture</a><a href="#bottom-funnel" data-ed>Convert</a><a href="#mix" data-ed>The Mix</a></nav><a class="site-btn" href="/apply/">Apply</a></div></header>
 
 <main>
 
@@ -786,7 +743,7 @@ if (location.hostname === 'eliteartistsociety.com' || location.hostname === 'www
 <footer>
   <div class="wrap foot-inner">
     <a class="wordmark" href="https://eliteartistsociety.com/">
-      <img class="logo-img logo-foot" src="logo.png" alt="Elite Artist Society" width="1200" height="300">
+      <img class="site-foot-logo" src="/img/logo.svg" alt="Elite Artist Society">
     </a>
     <div class="copyright" data-ed>&copy; 2026 Elite Artist Society &middot; UrmetzBeatz Coaching LLC &middot; All rights reserved</div>
   </div>
