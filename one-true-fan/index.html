@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){try{var q=new URLSearchParams(location.search);if(q.get("k")==="1"){localStorage.setItem("eas_pb_otf","1")}if(localStorage.getItem("eas_pb_otf")!=="1"){location.replace("/playbooks/get/?p=otf")}}catch(e){}})();</script>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The One True Fan Playbook</title>
+<meta name="description" content="Figure out exactly who your music is for, then build your One True Fan step by step with the worksheet.">
+<link rel="canonical" href="https://eliteartistsociety.com/one-true-fan/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The One True Fan Playbook">
+<meta property="og:description" content="Figure out exactly who your music is for, then build your One True Fan step by step with the worksheet.">
+<meta property="og:url" content="https://eliteartistsociety.com/one-true-fan/">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Gochi+Hand&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#09090b;--surface:#111114;--surface-2:#16161b;--border:rgba(255,255,255,.08);--border-strong:rgba(255,255,255,.16);--text:#f4f4f5;--muted:#a1a1aa;--faint:#71717a;
+--cobalt:#1E5BFF;--sky:#7ca2ff;--violet:#7C3AED;--mint:#22C55E;--amber:#F59E0B;--display:"Space Grotesk",sans-serif;--body:"Inter",sans-serif;--col:760px;--wide:1040px;
+--text-sub:#a1a1aa;--line:rgba(255,255,255,.1);--card:#111114;--paper:#09090b;--ink:#050814}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(60vw 60vw at 78% -8%,rgba(30,91,255,.16),transparent 60%),radial-gradient(55vw 55vw at 6% 8%,rgba(124,58,237,.13),transparent 60%)}
+a{color:var(--sky)}
+h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.02em;text-wrap:balance}
+p{text-wrap:pretty}
+.wrap{position:relative;z-index:1;width:100%;max-width:var(--col);margin:0 auto;padding:0 22px}
+.wrap.wide{max-width:var(--wide)}
+#prog{position:fixed;top:0;left:0;height:3px;background:var(--cobalt);z-index:60;width:0}
+.cover{padding:64px 0 40px;text-align:center}
+.eyebrow{margin-bottom:22px}
+.cover h1{font-size:var(--h1);line-height:1.07;font-weight:700;max-width:19ch;margin:0 auto}
+.lede{color:var(--muted);font-size:1.0625rem;max-width:56ch;margin:20px auto 0}
+.rule{display:none}
+.cover-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:40px;text-align:left}
+.cs,.stat{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.cs .num,.stat .n{font-family:var(--display);font-weight:700;font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.05;color:#fff!important}
+.cs .lab,.stat .l{color:var(--muted);font-size:.9375rem;line-height:1.4}
+.toc{padding:24px 0 56px}
+.toc .k{font-family:var(--display);font-size:.8125rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-bottom:14px}
+.toc ol{list-style:none;display:grid;gap:8px;grid-template-columns:1fr}
+.toc a{display:flex;gap:12px;align-items:baseline;color:var(--text);text-decoration:none;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 16px;font-size:.9375rem}
+.toc a:hover{border-color:var(--border-strong)}
+.toc .n{font-family:var(--display);color:var(--sky);font-weight:600;font-size:.8125rem}
+section.anchor{background:transparent!important;scroll-margin-top:64px}
+.chapter{position:relative;z-index:1;border-top:1px solid var(--border);padding:72px 0 0;text-align:center}
+.chapter .chno{display:block;font-family:var(--display);font-weight:700;font-size:1.25rem;letter-spacing:.04em;color:var(--amber);margin-bottom:10px}
+.chapter h2{font-size:var(--h2);line-height:1.08;font-weight:700}
+.chapter .sub{color:var(--muted);margin-top:12px;font-size:1.0625rem}
+.hbar{display:none}
+.chbody{padding:36px 0 80px}
+.chbody>.wrap{display:flex;flex-direction:column;gap:18px}
+.pcard,.prob,.email,.note,.gloss .row,.segbox,.story{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:26px;}
+.pcard>*+*,.prob>*+*{margin-top:14px}
+.pcard p,.prob p{color:var(--read)}
+.pcard h3,.chbody h3{font-size:1.25rem;line-height:1.2}
+.gloss{display:grid;gap:14px}
+.gloss .row{display:grid;gap:6px}
+.term{font-family:var(--display);font-weight:700;font-size:1.0625rem;color:#fff}
+.def{color:var(--read);font-size:.9375rem}
+.results{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.links{display:grid;gap:14px;grid-template-columns:1fr;margin-top:16px}
+.linkcard{display:flex;gap:16px;align-items:center;background:var(--surface-2);border:1px solid var(--border-strong);border-radius:16px;padding:14px;color:var(--text);text-decoration:none;font-family:var(--display);font-weight:600;line-height:1.3}
+.linkcard img{width:84px;aspect-ratio:9/16;object-fit:cover;border-radius:12px;flex:none}
+.linkcard .go{display:block;margin-top:8px;font-family:var(--body);font-size:.8125rem;font-weight:600;color:var(--sky)}
+.marks{list-style:none;display:grid;gap:10px}
+.marks li{position:relative;padding-left:26px;color:var(--read)}
+.marks li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:2px;background:var(--amber)}
+.marks li::after{content:"";position:absolute;left:8px;top:calc(.55em - 3px);width:6px;height:6px;border-top:2px solid var(--amber);border-right:2px solid var(--amber);transform:rotate(45deg)}
+.chip{display:inline-block;font-family:var(--display);font-size:.8125rem;font-weight:700;border-radius:8px;padding:4px 12px;color:var(--text);background:var(--surface-2);border:1px solid var(--border-strong)}
+.campaign-head{margin-top:26px}
+.campaign-head h3{margin:12px 0 0;font-size:1.5rem}
+.campaign-head h4,.chbody h4{font-size:1.0625rem;margin-top:10px}
+.campaign-head p{color:var(--muted)!important}
+.note{margin-top:16px;box-shadow:none;border-style:dashed;padding:18px 20px;font-size:.9375rem;color:var(--read)}
+.note .nlab{font-family:var(--display);font-weight:700;color:var(--amber);margin-bottom:6px}
+.email{padding:0;overflow:hidden}
+.ehead{display:flex;justify-content:space-between;gap:16px;padding:16px 22px;background:var(--surface-2);border-bottom:1px solid var(--border)}
+.ehead .t{font-family:var(--display);font-weight:700}
+.ehead .m{color:var(--muted);font-size:.8125rem;text-align:right;line-height:1.4}
+.esub{padding:14px 22px;border-bottom:1px solid var(--border);display:flex;gap:12px;align-items:baseline}
+.esub .k,.met .k{font-size:.8125rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.esub .v{font-family:var(--display);font-weight:600;font-size:1.0625rem;background:rgba(245,158,11,.22);padding:1px 8px;border-radius:8px}
+.ebody{padding:20px 22px;color:var(--read);font-size:.9375rem}
+.ebody>*+*{margin-top:12px}
+.ebody ul{padding-left:20px}
+.emetrics{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border-top:1px solid var(--border)}
+.met{background:var(--surface-2);padding:14px 22px}
+.met .v{font-family:var(--display);font-weight:700;font-size:1.5rem}
+.met .v.na{color:var(--faint)}
+.met .bar{height:6px;border-radius:8px;background:rgba(255,255,255,.08);margin-top:8px;overflow:hidden}
+.met .bar span{display:block;height:100%;background:var(--amber);border-radius:8px}
+.story{font-size:.9375rem;color:var(--read)}
+.story>*+*{margin-top:10px}
+.seg{margin-top:22px}
+.segments{display:grid;gap:14px}
+.segbox{color:var(--read)}
+.cta{position:relative;z-index:1;text-align:center;padding:80px 0;border-top:1px solid var(--border)}
+.cta h2{font-size:var(--h2);line-height:1.08}
+.cta p{color:var(--muted);margin:16px auto 28px;max-width:52ch}
+.btn{display:inline-flex;font-family:var(--display);font-weight:600;color:#fff;text-decoration:none;padding:15px 26px;border-radius:12px;background:linear-gradient(180deg,#3b71ff,var(--cobalt));box-shadow:0 10px 30px -10px rgba(30,91,255,.7),inset 0 1px 0 rgba(255,255,255,.25)}
+footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:32px 0;color:var(--faint);font-size:.8125rem;text-align:center}
+.dcard{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:26px;text-align:left}
+.dcard h3{font-size:clamp(1.25rem,3.4vw,1.5rem);line-height:1.2;text-wrap:balance}
+.dcard .cap{color:var(--read);margin-top:12px}
+.dcard .draw{display:block;width:100%;max-width:760px;height:auto;margin:16px auto 0;overflow:visible}
+.dcard .draw .lab{font-family:"Gochi Hand","Comic Sans MS",cursive;fill:var(--text);letter-spacing:.05em}
+/* diagrams */
+.flow{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}
+@media(min-width:680px){.flow{grid-template-columns:repeat(5,1fr)}}
+.flow span{min-height:64px;background:var(--surface-2);border:1px solid var(--border-strong);border-radius:12px;padding:12px 10px;font-family:var(--display);font-weight:600;font-size:.8125rem;line-height:1.25;text-align:center;display:flex;align-items:center;justify-content:center;position:relative}
+.flow span:last-child{border-color:var(--amber);color:var(--amber)}
+.flow i{display:none}
+.linkcard:not(:has(img)){flex-direction:column;align-items:flex-start;justify-content:center;gap:0}
+.xp{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px;}
+.xp-tabs,.camp-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.xp-tabs button,.camp-tabs button{font:600 .88rem var(--display);color:var(--text);background:var(--surface-2);border:1px solid var(--border-strong);border-radius:99px;padding:9px 16px;cursor:pointer}
+.xp-tabs button[aria-pressed=true],.camp-tabs button[aria-pressed=true]{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.xp-tabs button:focus-visible,.camp-tabs button:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.xp-num{font-family:var(--display);font-weight:700;font-size:clamp(2.4rem,8vw,4rem);line-height:1;margin-top:22px}
+.xp-lab{color:var(--muted);margin-top:8px;min-height:3.2em}
+.xp-bars{display:grid;gap:8px;margin-top:10px}
+.xp-bars div{height:14px;border-radius:8px;background:rgba(255,255,255,.07);overflow:hidden}
+.xp-bars i{display:block;height:100%;border-radius:8px;background:rgba(124,162,255,.35);transition:width .4s ease}
+.xp-bars div.on i{background:var(--cobalt)}
+.orc{display:grid;gap:10px}
+.orc .r{display:grid;grid-template-columns:minmax(0,1fr) 54px;gap:4px 12px;align-items:center;font-size:.8125rem}
+.orc .r b{font-family:var(--display);text-align:right}
+.orc .r span{color:var(--read);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.orc .r div{grid-column:1/-1;height:8px;border-radius:8px;background:rgba(255,255,255,.07);overflow:hidden}
+.orc .r div i{display:block;height:100%;background:var(--amber);border-radius:8px}
+.camp[hidden]{display:none}
+.camp{display:flex;flex-direction:column;gap:18px}
+.camp .campaign-head{margin-top:0}
+.dots{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:40;display:none;flex-direction:column;gap:12px}
+.dots a{width:10px;height:10px;border-radius:99px;border:2px solid var(--muted);display:block}
+.dots a.on{background:var(--cobalt);border-color:var(--cobalt)}
+@media(min-width:680px){.cover-stats{grid-template-columns:repeat(4,1fr)}.toc ol{grid-template-columns:1fr 1fr}.results{grid-template-columns:repeat(3,1fr)}.links{grid-template-columns:1fr 1fr}.segments{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1100px){.dots{display:flex}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* playbook parts shared by Connect and Types */
+.cover .lede+.lede{margin-top:12px}
+.cover .player{position:relative;width:100%;max-width:820px;aspect-ratio:16/9;margin:36px auto 0;background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.cover .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.chbody>.wrap.wide>.dcard,.chbody>.wrap.wide>.pcard,.chbody>.wrap.wide>.mixcard,.chbody>.wrap.wide>.tool{width:100%;max-width:var(--col);margin-left:auto;margin-right:auto}
+.klabel{display:flex;align-items:center;gap:14px;font-family:var(--display);font-size:.8125rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.klabel::after{content:"";flex:1;height:1px;background:var(--border)}
+/* Connect: examples */
+.example{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:26px}
+.example .tag{display:inline-block;font-family:var(--display);font-size:.8125rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin-bottom:16px}
+.embed{width:100%;max-width:380px;border-radius:12px;overflow:hidden;background:#000;border:1px solid var(--border)}
+.embed iframe{display:block;width:100%;height:700px;border:0}
+.embed-fallback{margin-top:12px;font-size:.8125rem}
+.why h3{font-size:1.25rem;line-height:1.2;margin-bottom:16px}
+.why ul{list-style:none;display:grid;gap:12px}
+.why li{position:relative;padding-left:26px;color:var(--read)}
+.why li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:2px;background:var(--amber)}
+.why li::after{content:"";position:absolute;left:8px;top:calc(.55em - 3px);width:6px;height:6px;border-top:2px solid var(--amber);border-right:2px solid var(--amber);transform:rotate(45deg)}
+/* Connect: steps and checklist */
+.stepcard{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:26px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px}
+.stepcard .sn{font-family:var(--display);font-weight:700;font-size:1.25rem;color:var(--amber);letter-spacing:.04em}
+.stepcard .step-label{display:block;font-family:var(--display);font-size:.8125rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.stepcard .step-q{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.3;color:var(--text)}
+.stepcard .substeps{list-style:none;margin-top:16px;padding-left:18px;border-left:1px solid var(--border-strong);display:grid;gap:10px}
+.stepcard .substeps li{color:var(--read);font-size:.9375rem;line-height:1.6}
+.pcard .pnote{border-left:2px solid var(--amber);padding-left:18px;color:var(--read)}
+.check{list-style:none}
+.check li{position:relative;padding:16px 0 16px 36px;border-top:1px solid var(--border);color:var(--text)}
+.check li::before{content:"";position:absolute;left:2px;top:calc(16px + .42em);width:12px;height:12px;border-radius:3px;border:1.5px solid var(--border-strong)}
+/* Types: cover diagram, clips */
+.funnel{display:flex;flex-direction:column;gap:12px;max-width:400px;margin:40px auto 0;width:100%}
+.fstage{border-radius:12px;padding:16px 20px;background:var(--surface);border:1px solid var(--border-strong);text-align:center}
+.fstage .fword{font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:1rem;color:var(--text)}
+.fstage .frole{font-size:.8125rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.fstage.f2{width:82%;margin:0 auto}
+.fstage.f3{width:64%;margin:0 auto;border-color:var(--amber)}
+.farrow{text-align:center;color:var(--muted);font-size:.9375rem;line-height:1}
+.funnel-caption{text-align:center;color:var(--muted);font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;margin-top:16px}
+.pcard .definition{font-size:1.1875rem;line-height:1.5;color:var(--text)}
+.pcard .definition strong{color:var(--amber);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.5vw,22px)}
+.clip{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;min-width:0}
+.clip-label{padding:13px 15px;font-family:var(--display);font-size:.9375rem;font-weight:600;line-height:1.3}
+.clip-media{position:relative;aspect-ratio:9/16;background:#000;cursor:pointer}
+.clip-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.clip.playing .play-btn{display:none}
+.play-btn{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(5,8,20,.25);border:none;cursor:pointer;z-index:2}
+.play-btn:focus-visible{outline:2px solid var(--sky);outline-offset:-2px}
+.play-btn svg{width:54px;height:54px}
+/* Types: 60/30/10 card and the weekly mix tool */
+.mixcard,.tool{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:26px;min-width:0}
+.mix-tag{display:inline-block;font-family:var(--display);font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--border-strong);border-radius:100px;padding:6px 14px;margin-bottom:22px}
+.mix-bar{display:flex;width:100%;height:14px;border-radius:100px;overflow:hidden;margin-bottom:24px;border:1px solid var(--border)}
+.mix-bar span{display:block;height:100%;transition:width .3s ease}
+.mix-bar .b1{background:var(--cobalt)}.mix-bar .b2{background:var(--sky)}.mix-bar .b3{background:var(--amber)}
+.mix-rows{display:flex;flex-direction:column;gap:18px}
+.mix-row{display:flex;align-items:baseline;gap:18px;border-left:3px solid var(--cobalt);padding-left:16px}
+.mix-row.r2{border-left-color:var(--sky)}.mix-row.r3{border-left-color:var(--amber)}
+.mix-row .pct{font-family:var(--display);font-weight:700;font-size:clamp(1.75rem,4.5vw,2.5rem);line-height:1;min-width:96px;font-variant-numeric:tabular-nums}
+.mix-row .what{font-family:var(--display);font-weight:600;font-size:1.0625rem}
+.mix-row .sub{color:var(--muted);font-size:.9375rem}
+.mixcard .cardnote{margin-top:22px;color:var(--read)}
+.mixcard .cardnote strong{color:var(--text);font-weight:600}
+.tool h3{font-size:clamp(1.25rem,3.4vw,1.5rem);line-height:1.2}
+.tool .ask{color:var(--read);margin-top:10px}
+.tool .pick{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}
+.tool .step{width:48px;height:48px;border-radius:12px;border:1px solid var(--cobalt);background:var(--cobalt);color:#fff;font:600 1.5rem/1 var(--display);cursor:pointer}
+.tool .step:disabled{opacity:.35;cursor:default}
+.tool .step:focus-visible,.tool input:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.tool .big{font-family:var(--display);font-weight:700;font-size:clamp(2.4rem,8vw,3.5rem);line-height:1;min-width:2ch;text-align:center;font-variant-numeric:tabular-nums}
+.tool .unit{color:var(--muted);font-family:var(--display);font-weight:600}
+.tool input[type=range]{flex:1 1 180px;min-width:0;accent-color:var(--cobalt);height:28px}
+.tool .mix-bar{margin:22px 0}
+.tool .row-note{display:block;color:var(--amber);font-size:.9375rem;margin-top:2px}
+.tool .row-note[hidden]{display:none}
+.tool .foot{margin-top:22px;color:var(--muted);font-size:.9375rem}
+footer .fineprint{margin-top:12px}
+@media(max-width:820px){.example{grid-template-columns:1fr}}
+/* round 2: contents column, intro line, example cards */
+.toc.one ol{grid-template-columns:1fr}
+.chbody .intro-line{color:var(--read);font-size:1.0625rem;width:100%;max-width:var(--col);margin:6px auto 0}
+.chbody>.wrap.wide>.example{width:100%;max-width:var(--col);margin-left:auto;margin-right:auto}
+.example{grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:8px 28px}
+.example .tag{grid-column:1/-1;margin-bottom:8px}
+.example .embed{max-width:340px}
+.why h3{margin-bottom:14px}
+@media(max-width:820px){.example{grid-template-columns:1fr}.example .embed{max-width:380px;margin:0 auto}.embed-fallback{text-align:center}}
+
+@media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.mix-row{gap:12px}.mix-row .pct{min-width:72px}.stepcard{grid-template-columns:1fr}}
+</style>
+<style>
+/* One True Fan: worksheet and exercise */
+.otf{color:var(--amber);font-weight:700}
+.pcard .marks{margin-top:14px}
+.pp{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--border-strong);border-radius:12px;overflow:hidden}
+.pp th{font-family:var(--display);font-size:.8125rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:left;padding:12px 16px;background:var(--surface-2);border-bottom:1px solid var(--border-strong)}
+.pp td{padding:14px 16px;color:var(--read);vertical-align:top;border-top:1px solid var(--border);width:50%}
+.pp tr:nth-child(1) td{border-top:0}
+.pp td+td,.pp th+th{border-left:1px solid var(--border)}
+.exlab{display:inline-block;font-family:var(--display);font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);border:1px solid rgba(245,158,11,.45);border-radius:100px;padding:5px 12px}
+.ans{display:block;width:100%;min-height:96px;margin-top:10px;background:var(--surface-2);color:var(--text);border:1px solid var(--border-strong);border-radius:12px;padding:12px 14px;font:inherit;font-size:1rem;line-height:1.55;resize:vertical}
+.ans.tall{min-height:180px}
+.ans::placeholder{color:var(--faint)}
+.ans:focus-visible,.age button:focus-visible,.save button:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+.wcard{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:26px;min-width:0;width:100%;max-width:var(--col);margin:0 auto}
+.wcard h3{font-size:1.25rem;line-height:1.2}
+.wcard .blab{display:block;margin-top:14px;font-family:var(--display);font-size:.8125rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.wcard .wm{margin-top:22px;font-family:var(--display);font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.wcard ul{list-style:none;display:grid;gap:10px;margin-top:12px}
+.wcard li{position:relative;padding-left:20px;color:var(--read);font-size:.9375rem;line-height:1.6}
+.wcard li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:99px;background:var(--amber)}
+.wcard li b{color:var(--text);font-weight:600}
+.wcard li ul{margin-top:8px;padding-left:4px;border-left:1px solid var(--border-strong);gap:8px}
+.wcard li li{padding-left:16px}
+.wcard li li::before{background:transparent;border:1.5px solid var(--muted);width:5px;height:5px}
+.age{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.age button{font:600 .9375rem var(--display);color:var(--read);background:var(--surface-2);border:1px solid var(--border-strong);border-radius:100px;padding:10px 18px;cursor:pointer}
+.age button[aria-pressed=true]{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.save{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.save .btn{border:0;cursor:pointer;font-size:1rem}
+.save .ghost{font:600 1rem var(--display);color:var(--read);background:transparent;border:1px solid var(--border-strong);border-radius:12px;padding:14px 22px;cursor:pointer}
+.save-note{color:var(--muted);font-size:.9375rem;margin-top:14px}
+.save-msg{color:var(--amber);font-size:.9375rem;margin-top:8px;min-height:1.5em}
+@media(max-width:520px){.pp th,.pp td{padding:12px}.wcard{padding:20px}}
+</style>
+<link rel="stylesheet" href="/brand.css">
+<script>
+(function () {
+  try {
+    var KEY = "eas_ig", DAYS = 30, ENDPOINT = "https://app.eliteartistsociety.com/api/owner/ingest/visit";
+    var now = Date.now();
+    var fromLink = new URLSearchParams(location.search).get("ig");
+    var stored = null;
+    try { stored = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) {}
+    if (fromLink && /^@?[A-Za-z0-9._]{1,60}$/.test(fromLink)) {
+      stored = { ig: fromLink.replace(/^@/, "").toLowerCase(), at: now, sent: {} };
+    }
+    if (!stored || !stored.ig || now - stored.at > DAYS * 86400000) return;
+    var path = location.pathname || "/";
+    var day = new Date().toISOString().slice(0, 10);
+    stored.sent = stored.sent || {};
+    if (stored.sent[path] === day) { localStorage.setItem(KEY, JSON.stringify(stored)); return; }
+    stored.sent[path] = day;
+    localStorage.setItem(KEY, JSON.stringify(stored));
+    var body = JSON.stringify({ ig: stored.ig, path: path, ref: document.referrer || null });
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(ENDPOINT, new Blob([body], { type: "text/plain" }));
+    } else {
+      fetch(ENDPOINT, { method: "POST", body: body, headers: { "content-type": "text/plain" }, keepalive: true, mode: "cors" }).catch(function () {});
+    }
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<div id="prog"></div><header class="site-head"><div class="site-head-in"><a class="site-logo" href="/" aria-label="Elite Artist Society"><img src="/img/logo.svg" alt="Elite Artist Society"></a><a class="site-btn" href="/apply/">Apply</a></div></header>
+<nav class="dots" aria-label="Chapters"></nav>
+<header class="cover">
+  <div class="wrap wide">
+    <p class="eyebrow">By The Elite Artist Society</p>
+    <h1>The One True Fan Playbook</h1>
+    <p class="lede"><i>“Each business needs to understand their dream customer avatars better than the customers know themselves” - Russell Brunson</i></p>
+  </div>
+</header>
+<!-- Survey source: Ditto Music, The Independent Music Report 2026 (dittomusic.com/en/independent-music-report-2026) -->
+<aside class="eas-disc" style="width:calc(100% - 44px);max-width:716px;margin:8px auto 36px;padding:18px 22px;font-size:.9375rem;line-height:1.6;color:#d4d4d8;background:#111114;border:1px solid rgba(255,255,255,.16);border-radius:12px;text-align:left"><strong style="color:#F59E0B">Results Disclaimer:</strong> 74% of independent artists earned less than $1,000 from their music last year and only 4% earned $15,000 or more. The results below are not typical. Any figures, case studies, screenshots or results shown by us or by other members are examples of what specific people achieved. They are not a promise, projection or guarantee of what you will achieve. We do not guarantee any income, growth, streams, sales or other result.</aside>
+<nav class="toc one">
+  <div class="wrap">
+    <div class="k">Contents</div>
+    <ol>
+      <li><a href="#who"><span class="n">01</span> Your Mess Becomes Your Message</a></li>
+      <li><a href="#want"><span class="n">02</span> Know What They Want</a></li>
+      <li><a href="#worksheet"><span class="n">03</span> Build Your One True Fan</a></li>
+    </ol>
+  </div>
+</nav>
+<section id="who" class="anchor">
+<div class="chapter"><div class="wrap wide"><span class="chno">01</span><h2>Your Mess Becomes Your Message</h2><p class="sub">Who You Are Speaking To</p></div></div>
+<div class="chbody"><div class="wrap">
+<div class="dcard"><h3>Your One True Fan Is Often a Past Version of Yourself</h3><p class="cap">Oftentimes, we are speaking to a past version of ourselves, not just in terms of age, but in terms of knowledge, skills, mindset, experiences, beliefs, etc. You likely have songs you wrote that were inspired by experiences you went through that made you feel some type of emotion right? Well guess what, there are others out there who can relate and get value by hearing your perspectives on life through your content, music, and stories.</p></div>
+<div class="pcard">
+  <p>Your <span class="otf">ONE TRUE FAN</span> is <i>who</i> you speak to.</p>
+  <p>Oftentimes, we are speaking to a past version of ourselves, not just in terms of age, but in terms of…</p>
+  <ul class="marks"><li>Knowledge</li><li>Skills</li><li>Mindset</li><li>Beliefs</li><li>Access to resources and people</li></ul>
+  <p>This allows you to be relatable without trying and craft hooks that speak directly to your past self and the problems they faced.</p>
+</div>
+<div class="pcard">
+  <p>Most artists look to their Spotify or Instagram analytics to decide who their audience is.</p>
+  <p>That’s why most artists struggle to build a cult following.</p>
+  <p>Instead, think of it this way…</p>
+  <p>When you face a problem in life, you look for a solution.</p>
+  <p>And if you’re not able to find a solution, then you go on a journey to create your own solution.</p>
+  <p>In a way, your mess becomes your message.</p>
+  <p class="pnote">I was scammed by the music industry, and so were all my artist friends. I created a solution, and you are now experiencing it.</p>
+  <p><strong>My mess became my message.</strong></p>
+</div>
+</div></div>
+</section>
+<section id="want" class="anchor">
+<div class="chapter"><div class="wrap wide"><span class="chno">02</span><h2>Know What They Want</h2><p class="sub">Pain and Pleasure</p></div></div>
+<div class="chbody"><div class="wrap">
+<div class="dcard"><h3>Every Desire Either Runs Away From Pain or Toward Pleasure</h3><p class="cap">Most artists only think about their target audience as demographics like age, gender and location but rarely go deeper than that. IF you really want to build a community of fans you must understand their psychographics too. And it starts with their desires.</p><svg class="draw" viewBox="0 0 760 420" role="img" aria-label="A stick figure runs away from flames toward an island with a palm tree under an orange sun."><g class="ink"><path d="M40.0 372.0 Q48.5 371.5 53.1 371.5 Q57.7 371.4 62.0 371.6 Q66.3 371.8 70.3 371.9 Q74.4 372.0 78.7 372.0 Q83.1 371.9 87.5 371.7 Q91.9 371.4 96.5 371.9 Q101.1 372.5 105.3 372.0 Q109.5 371.6 113.3 370.6 Q117.2 369.6 120.6 367.7 Q124.1 365.9 128.4 367.1 Q132.7 368.4 136.6 370.0 Q140.5 371.7 144.6 371.6 Q148.7 371.5 153.4 372.0 Q158.1 372.4 162.6 372.3 Q167.1 372.1 172.0 372.0 Q176.9 371.8 181.4 371.6 Q185.9 371.4 190.1 371.5 Q194.4 371.6 199.4 371.7 Q204.4 371.9 208.7 372.0 Q213.1 372.1 217.8 371.9 Q222.4 371.7 227.3 372.0 Q232.1 372.3 236.3 372.2 Q240.5 372.1 245.2 372.1 L250.0 372.0" fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"></path><path d="M78.0 372.0 Q84.0 379.2 87.1 382.5 Q90.1 385.9 87.1 391.9 L84.0 398.0" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"></path><path d="M176.0 372.0 Q173.2 379.8 171.6 384.0 Q170.0 388.1 172.9 391.1 Q175.8 394.0 178.9 397.0 L182.0 400.0" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"></path><path d="M48.0 372.0 Q46.7 363.2 46.9 358.7 Q47.0 354.1 46.8 349.4 Q46.5 344.7 46.1 340.4 Q45.6 336.1 45.2 331.5 Q44.8 326.9 44.6 322.8 Q44.5 318.6 45.7 314.7 Q47.0 310.7 48.2 307.0 Q49.4 303.3 51.3 299.7 Q53.2 296.2 54.8 291.9 Q56.5 287.7 56.5 293.0 Q56.5 298.2 56.6 303.1 Q56.7 307.9 57.1 312.7 Q57.5 317.5 58.0 313.2 Q58.5 308.9 59.1 303.9 Q59.8 298.8 60.5 294.5 Q61.3 290.2 61.6 285.2 Q62.0 280.2 62.9 275.8 Q63.8 271.4 64.5 266.7 Q65.3 261.9 65.5 256.9 Q65.7 251.9 66.3 256.5 Q66.9 261.1 67.9 264.9 Q68.9 268.7 69.0 273.0 Q69.0 277.3 69.6 281.8 Q70.2 286.3 71.0 290.4 Q71.8 294.5 72.0 298.9 Q72.2 303.3 73.0 307.7 Q73.8 312.1 75.7 308.6 Q77.6 305.1 78.8 301.4 Q80.0 297.8 80.6 302.2 Q81.2 306.6 81.9 311.9 Q82.6 317.2 83.0 322.0 Q83.5 326.8 83.7 331.3 Q83.8 335.9 83.1 340.5 Q82.4 345.2 81.9 349.3 Q81.4 353.4 81.0 358.0 Q80.6 362.5 80.2 367.0 Q79.8 371.4 75.5 371.4 Q71.3 371.5 67.4 371.7 Q63.4 371.8 59.4 372.2 Q55.3 372.5 51.7 372.3 L48.0 372.0 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"></path><path d="M102.0 372.0 Q101.7 362.7 101.2 358.4 Q100.8 354.2 100.6 349.6 Q100.5 345.1 100.6 341.3 Q100.7 337.5 100.2 332.7 Q99.7 328.0 99.2 323.3 Q98.8 318.6 98.7 314.4 Q98.7 310.1 98.8 305.6 Q98.9 301.1 98.1 297.3 Q97.3 293.4 98.9 288.5 Q100.4 283.5 101.7 279.0 Q102.9 274.5 104.0 270.8 Q105.2 267.1 106.7 262.5 Q108.1 257.9 108.9 253.2 Q109.7 248.6 109.8 253.3 Q109.9 258.0 110.4 262.4 Q110.8 266.8 110.9 270.8 Q111.0 274.8 111.5 279.7 Q112.0 284.7 112.3 289.0 Q112.5 293.2 112.8 288.8 Q113.2 284.3 113.1 279.8 Q113.1 275.2 113.5 270.5 Q114.0 265.7 114.1 261.5 Q114.2 257.3 114.8 253.2 Q115.3 249.1 116.2 244.5 Q117.0 239.9 117.4 235.9 Q117.7 231.9 118.1 227.0 Q118.5 222.2 118.3 217.7 Q118.2 213.2 118.5 208.8 Q118.8 204.4 119.5 200.5 Q120.2 196.6 120.7 200.7 Q121.3 204.8 121.5 209.4 Q121.8 214.0 121.8 218.3 Q121.8 222.6 122.8 227.1 Q123.8 231.6 124.1 235.8 Q124.4 240.0 124.4 244.6 Q124.3 249.2 124.9 253.6 Q125.4 258.0 126.2 262.1 Q127.1 266.3 127.1 271.0 Q127.1 275.8 127.7 279.7 Q128.3 283.5 129.4 278.2 Q130.5 273.0 132.5 268.1 Q134.6 263.3 134.4 268.0 Q134.2 272.7 135.1 277.3 Q136.0 281.9 135.9 286.5 Q135.8 291.1 136.0 295.4 Q136.2 299.7 137.1 304.9 Q138.0 310.0 138.0 314.9 Q138.0 319.8 137.6 324.2 Q137.2 328.5 137.2 332.5 Q137.1 336.4 136.4 340.9 Q135.7 345.3 135.3 349.9 Q135.0 354.5 134.6 358.8 Q134.3 363.1 133.9 367.8 Q133.5 372.6 129.6 372.3 Q125.8 371.9 122.0 372.3 Q118.1 372.6 114.0 372.6 Q109.9 372.6 105.9 372.3 L102.0 372.0 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"></path><path d="M160.0 372.0 Q159.4 363.6 159.2 359.0 Q158.9 354.4 158.5 350.2 Q158.2 346.1 157.6 342.3 Q157.0 338.5 156.9 334.0 Q156.7 329.5 156.8 325.3 Q156.9 321.2 156.3 316.9 Q155.8 312.6 157.4 308.7 Q159.1 304.7 160.3 300.5 Q161.4 296.2 163.0 291.9 Q164.6 287.5 166.5 283.6 Q168.4 279.6 168.5 283.9 Q168.6 288.2 169.1 292.1 Q169.6 296.0 169.6 300.2 Q169.7 304.4 169.8 308.6 Q170.0 312.9 170.5 308.2 Q170.9 303.6 171.5 299.3 Q172.0 295.1 172.6 290.5 Q173.3 285.9 173.9 280.9 Q174.6 276.0 174.9 271.9 Q175.1 267.8 175.8 262.7 Q176.5 257.6 176.5 253.3 Q176.5 249.0 176.9 244.3 Q177.4 239.6 178.0 244.7 Q178.5 249.7 179.6 254.5 Q180.7 259.4 180.8 264.0 Q180.9 268.6 181.9 272.9 Q182.8 277.2 183.5 282.5 Q184.3 287.8 184.4 292.5 Q184.5 297.2 185.2 301.6 Q185.9 306.0 187.8 302.3 Q189.7 298.5 190.6 294.3 Q191.5 290.1 192.2 294.2 Q192.8 298.4 193.0 302.6 Q193.2 306.8 193.9 310.8 Q194.7 314.8 195.0 319.3 Q195.3 323.9 195.3 328.0 Q195.3 332.2 195.2 337.2 Q195.2 342.3 194.3 347.6 Q193.4 352.9 193.4 357.8 Q193.4 362.8 192.4 367.2 Q191.4 371.7 187.4 372.0 Q183.4 372.4 179.5 371.9 Q175.7 371.5 171.8 372.0 Q167.9 372.6 163.9 372.3 L160.0 372.0 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"></path><path d="M210.0 372.0 Q209.4 362.0 208.5 357.6 Q207.5 353.2 207.3 348.2 Q207.1 343.3 206.3 338.0 Q205.4 332.7 207.8 329.4 Q210.3 326.0 211.8 322.8 Q213.4 319.6 215.8 315.9 Q218.2 312.2 218.3 317.6 Q218.4 323.0 218.9 328.4 Q219.4 333.8 220.5 328.7 Q221.5 323.6 222.4 319.3 Q223.3 315.0 223.9 309.7 Q224.5 304.4 225.5 299.7 Q226.4 295.1 226.9 290.3 Q227.5 285.5 228.2 289.9 Q229.0 294.2 230.0 298.6 Q230.9 302.9 232.1 307.2 Q233.2 311.5 233.8 315.7 Q234.4 319.9 235.1 324.1 Q235.8 328.3 238.7 323.2 Q241.7 318.0 242.7 323.0 Q243.7 327.9 243.9 332.5 Q244.2 337.0 245.4 341.3 Q246.6 345.6 245.9 350.2 Q245.1 354.7 244.2 359.3 Q243.3 363.9 242.6 367.9 Q241.9 372.0 238.1 372.3 Q234.3 372.7 230.0 372.6 Q225.8 372.5 222.0 372.3 Q218.3 372.2 214.1 372.1 L210.0 372.0 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"></path><g transform="translate(372 372) rotate(10) scale(1.2)"><path d="M0.0 -106.0 Q-0.0 -96.5 -0.1 -91.7 Q-0.2 -87.0 -0.2 -82.0 Q-0.2 -77.1 -0.2 -72.4 Q-0.1 -67.8 -0.1 -62.9 L0.0 -58.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M0.0 -58.0 Q-4.7 -50.8 -6.8 -47.4 Q-8.8 -43.9 -11.2 -40.5 Q-13.6 -37.1 -15.9 -33.6 Q-18.1 -30.0 -21.8 -27.4 Q-25.5 -24.7 -29.1 -21.9 Q-32.8 -19.1 -36.4 -16.6 L-40.0 -14.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M0.0 -58.0 Q4.7 -50.9 6.2 -47.1 Q7.6 -43.3 9.7 -40.3 Q11.7 -37.2 13.5 -33.7 Q15.3 -30.2 15.3 -25.1 Q15.3 -20.0 14.8 -15.0 Q14.2 -10.0 13.8 -5.2 Q13.3 -0.3 19.7 -0.2 L26.0 0.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M0.0 -98.0 Q5.8 -93.4 8.8 -91.1 Q11.8 -88.9 14.8 -86.5 Q17.9 -84.1 20.0 -79.6 Q22.0 -75.0 24.0 -70.5 L26.0 -66.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M0.0 -98.0 Q-7.9 -90.9 -11.9 -87.4 Q-15.9 -83.8 -19.5 -86.9 Q-23.1 -90.1 -26.5 -93.0 L-30.0 -96.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M22.0 -128.0 Q22.0 -123.2 20.9 -120.4 Q19.8 -117.6 17.8 -115.3 Q15.8 -112.9 14.4 -111.3 Q13.0 -109.7 10.6 -108.4 Q8.1 -107.0 5.1 -106.6 Q2.1 -106.1 -0.2 -105.9 Q-2.6 -105.7 -5.0 -106.3 Q-7.4 -107.0 -9.9 -108.2 Q-12.4 -109.3 -14.3 -111.2 Q-16.2 -113.1 -18.0 -115.8 Q-19.9 -118.4 -20.9 -120.7 Q-21.9 -122.9 -22.2 -125.2 Q-22.6 -127.5 -21.9 -130.3 Q-21.3 -133.1 -20.3 -135.5 Q-19.3 -138.0 -17.9 -140.6 Q-16.5 -143.3 -14.3 -144.5 Q-12.1 -145.8 -9.9 -147.1 Q-7.8 -148.5 -5.1 -149.5 Q-2.4 -150.4 0.3 -150.3 Q3.0 -150.2 5.1 -149.5 Q7.2 -148.9 10.0 -147.7 Q12.8 -146.5 14.8 -144.2 Q16.8 -141.9 18.1 -140.2 Q19.5 -138.4 20.4 -135.7 Q21.3 -133.0 21.7 -130.5 L22.0 -128.0 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"></path><circle cx="-4.0" cy="-131.0" r="2.6" fill="var(--text)"></circle><circle cx="12.0" cy="-131.0" r="2.6" fill="var(--text)"></circle><path d="M14.0 -123.0 Q13.4 -119.5 12.3 -118.2 Q11.1 -116.8 9.4 -115.8 Q7.7 -114.8 5.9 -114.5 Q4.1 -114.1 2.2 -114.5 Q0.2 -114.9 -1.5 -115.8 Q-3.3 -116.8 -4.2 -118.1 Q-5.2 -119.5 -5.5 -121.3 Q-5.9 -123.1 -1.0 -123.1 Q4.0 -123.0 9.0 -123.0 L14.0 -123.0 Z" fill="var(--text)" stroke="var(--text)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></path></g><path d="M286.0 254.0 Q296.0 253.8 301.1 253.8 Q306.2 253.8 311.1 253.9 L316.0 254.0" fill="none" stroke="var(--text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"></path><path d="M286.0 280.0 Q296.2 280.2 301.0 280.1 Q305.8 280.0 310.9 280.0 L316.0 280.0" fill="none" stroke="var(--text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"></path><path d="M286.0 306.0 Q296.2 306.2 301.1 306.1 Q306.0 305.9 311.0 305.9 L316.0 306.0" fill="none" stroke="var(--text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"></path><path d="M440.0 372.0 Q448.6 372.6 453.1 372.4 Q457.7 372.1 462.1 372.1 Q466.6 372.0 471.7 371.8 Q476.8 371.5 481.2 371.7 Q485.6 372.0 490.2 372.1 Q494.7 372.3 498.8 372.4 Q502.8 372.6 507.5 371.9 Q512.2 371.3 516.4 371.7 Q520.6 372.0 525.4 371.9 Q530.3 371.7 534.6 371.8 Q538.9 371.8 543.5 372.1 Q548.1 372.5 552.4 372.4 Q556.7 372.4 561.8 371.9 Q566.9 371.5 571.5 371.9 Q576.1 372.3 580.6 372.0 Q585.1 371.7 589.2 371.8 Q593.4 371.9 598.3 372.0 Q603.3 372.1 607.3 372.0 Q611.4 371.9 615.9 371.6 Q620.3 371.4 624.7 371.9 Q629.1 372.5 633.8 372.5 Q638.4 372.6 642.9 372.1 Q647.4 371.7 652.1 371.6 Q656.8 371.6 661.2 372.1 Q665.6 372.6 670.5 372.5 Q675.4 372.4 679.7 372.5 Q684.1 372.6 688.8 372.3 Q693.5 372.1 697.9 371.7 Q702.2 371.4 706.8 371.7 Q711.3 371.9 715.6 372.0 L720.0 372.0" fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"></path><path d="M520.0 378.0 Q522.2 370.4 524.6 366.2 Q527.0 362.1 531.9 358.7 Q536.8 355.3 542.4 352.4 Q548.1 349.5 551.6 348.5 Q555.1 347.6 559.2 346.0 Q563.3 344.4 567.3 343.5 Q571.2 342.6 575.3 341.8 Q579.3 340.9 583.6 340.2 Q587.8 339.4 592.3 339.4 Q596.9 339.3 601.7 338.7 Q606.6 338.0 611.6 338.3 Q616.6 338.7 620.9 338.3 Q625.3 337.9 629.8 338.0 Q634.3 338.2 638.9 338.8 Q643.5 339.3 647.9 340.0 Q652.4 340.7 656.8 342.1 Q661.1 343.4 665.4 344.0 Q669.7 344.6 673.1 345.9 Q676.5 347.3 680.1 348.4 Q683.7 349.5 689.5 352.5 Q695.2 355.5 700.3 358.8 Q705.3 362.2 707.8 366.3 Q710.2 370.4 711.1 374.2 L712.0 378.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M620.0 338.0 Q621.5 329.3 621.6 325.1 Q621.7 321.0 622.3 317.0 Q622.9 312.9 623.7 309.0 Q624.6 305.2 625.1 300.4 Q625.5 295.7 625.4 292.0 Q625.3 288.3 626.9 283.3 Q628.6 278.4 629.3 273.2 Q630.1 268.1 631.0 263.9 Q631.8 259.8 633.2 254.9 Q634.5 250.1 635.6 244.9 Q636.7 239.6 637.5 235.6 Q638.3 231.5 639.9 227.9 Q641.6 224.3 643.3 220.3 Q645.0 216.3 646.2 212.3 Q647.4 208.4 648.7 204.2 L650.0 200.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M651.2 199.3 Q655.3 190.1 658.5 186.1 Q661.6 182.2 666.4 178.8 Q671.1 175.5 677.0 172.5 Q682.8 169.6 688.7 168.0 Q694.5 166.5 701.3 166.4 Q708.1 166.3 714.2 166.6 Q720.3 166.9 726.6 169.1 Q732.9 171.3 738.1 173.8 Q743.3 176.4 747.8 179.9 Q752.2 183.4 755.0 188.0 Q757.9 192.7 759.7 197.4 L761.5 202.2" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M671.5 174.9 Q673.3 182.0 673.9 185.4 L674.5 188.9" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M695.0 166.8 Q696.7 173.8 697.3 177.3 L698.0 180.8" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M720.8 167.5 Q722.2 174.4 723.0 177.9 L723.8 181.5" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M743.5 176.8 Q745.2 183.9 745.8 187.3 L746.5 190.8" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M758.2 192.7 Q759.6 199.5 760.4 203.1 L761.2 206.7" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M648.8 199.3 Q644.6 190.3 641.1 185.8 Q637.6 181.4 633.2 178.5 Q628.7 175.5 622.8 172.3 Q617.0 169.2 610.9 167.9 Q604.8 166.7 598.5 166.2 Q592.3 165.6 586.0 166.7 Q579.6 167.8 573.4 169.3 Q567.1 170.7 562.2 173.6 Q557.2 176.5 552.8 180.1 Q548.4 183.7 544.9 188.4 Q541.4 193.1 540.0 197.6 L538.5 202.2" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M628.5 174.9 Q626.9 182.1 626.2 185.5 L625.5 188.9" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M605.0 166.8 Q603.5 173.7 602.8 177.2 L602.0 180.8" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M579.2 167.5 Q577.6 174.5 576.9 178.0 L576.2 181.5" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M556.5 176.8 Q555.1 184.0 554.3 187.4 L553.5 190.8" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M541.8 192.7 Q540.2 199.7 539.5 203.2 L538.8 206.7" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M656.5 200.9 Q660.1 194.8 662.5 191.2 Q664.8 187.7 667.5 185.6 Q670.1 183.5 673.7 182.2 Q677.2 180.9 680.2 180.0 Q683.3 179.2 686.6 178.5 Q689.9 177.8 692.6 178.7 Q695.2 179.7 698.7 180.3 Q702.2 180.9 705.0 183.1 Q707.8 185.3 710.2 187.8 Q712.6 190.3 714.7 193.2 Q716.8 196.1 718.8 200.1 L720.9 204.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M670.7 183.7 Q672.1 190.6 672.9 194.1 L673.7 197.7" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M682.9 178.5 Q684.7 185.3 685.3 188.9 L685.9 192.5" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M695.7 179.1 Q697.4 185.9 698.1 189.5 L698.7 193.1" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M707.6 185.4 Q709.0 192.6 709.8 196.0 L710.6 199.4" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M717.3 196.8 Q718.9 203.8 719.6 207.3 L720.3 210.8" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M643.5 200.9 Q638.9 194.1 636.7 191.5 Q634.5 188.9 631.7 186.2 Q628.8 183.5 626.3 181.6 Q623.9 179.7 620.4 179.3 Q616.9 178.9 614.0 178.1 Q611.0 177.4 607.4 177.9 Q603.7 178.5 601.2 179.8 Q598.8 181.2 595.8 183.6 Q592.8 186.0 589.9 188.1 Q587.0 190.2 585.2 193.6 Q583.4 197.0 581.2 200.5 L579.1 204.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M629.3 183.7 Q627.6 190.8 626.9 194.2 L626.3 197.7" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M617.1 178.5 Q615.5 185.4 614.8 188.9 L614.1 192.5" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M604.3 179.1 Q602.6 186.2 601.9 189.6 L601.3 193.1" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M592.4 185.4 Q591.1 192.5 590.3 196.0 L589.4 199.4" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M582.7 196.8 Q581.5 203.6 580.6 207.2 L579.7 210.8" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="646.0" cy="210.0" r="5" fill="var(--text)"></circle><circle cx="656.0" cy="212.0" r="5" fill="var(--text)"></circle><path d="M470.0 390.0 Q481.9 384.0 488.0 387.1 Q494.2 390.2 500.1 387.1 L506.0 384.0" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"></path><path d="M716.0 390.0 Q727.9 383.9 734.0 386.9 L740.0 390.0" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"></path><path d="M594.0 126.0 Q593.5 131.3 593.2 133.7 Q592.9 136.1 591.8 138.9 Q590.7 141.8 589.3 144.1 Q588.0 146.4 586.1 148.1 Q584.2 149.8 582.0 151.6 Q579.7 153.3 577.8 154.5 Q575.8 155.7 573.0 157.2 Q570.1 158.7 567.5 158.8 Q565.0 159.0 562.2 159.5 Q559.3 160.1 556.9 160.2 Q554.4 160.3 552.2 159.6 Q550.0 159.0 547.1 157.4 Q544.2 155.7 541.8 154.6 Q539.5 153.5 537.9 151.7 Q536.3 150.0 534.2 147.9 Q532.1 145.9 531.0 143.8 Q529.9 141.7 528.9 139.3 Q528.0 137.0 527.3 133.9 Q526.6 130.8 526.6 128.2 Q526.5 125.7 526.5 123.1 Q526.5 120.5 527.3 117.8 Q528.0 115.1 528.7 112.6 Q529.4 110.2 530.7 108.4 Q532.0 106.6 534.0 104.1 Q536.1 101.7 538.0 100.4 Q539.9 99.2 542.2 97.3 Q544.6 95.3 547.2 94.6 Q549.9 93.9 552.6 92.9 Q555.4 91.9 557.7 92.2 Q560.0 92.4 562.9 92.7 Q565.8 93.0 567.8 93.2 Q569.9 93.4 572.4 94.3 Q574.9 95.3 577.8 96.9 Q580.6 98.6 582.6 100.2 Q584.6 101.8 586.3 103.9 Q588.0 105.9 589.0 108.4 Q590.0 111.0 591.5 112.9 Q593.0 114.9 593.3 117.9 Q593.7 120.8 593.9 123.4 L594.0 126.0 Z" fill="var(--amber)" stroke="var(--text)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"></path><path d="M605.3 134.0 Q613.0 135.3 617.0 136.0 L621.1 136.8" fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M586.4 163.7 Q590.8 170.1 593.2 173.4 L595.6 176.8" fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M552.0 171.3 Q550.5 179.2 549.9 183.1 L549.2 187.1" fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M522.3 152.4 Q515.8 156.8 512.5 159.2 L509.2 161.6" fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M514.7 118.0 Q506.6 116.5 502.8 115.9 L498.9 115.2" fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M533.6 88.3 Q529.1 81.6 526.8 78.4 L524.4 75.2" fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M568.0 80.7 Q569.3 72.7 570.0 68.8 L570.8 64.9" fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M597.7 99.6 Q604.4 95.1 607.6 92.7 L610.8 90.4" fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></g><text x="140" y="110.0" text-anchor="middle" font-size="24" class="lab">PAIN</text><text x="680" y="110.0" text-anchor="middle" font-size="24" class="lab">PLEASURE</text></svg></div>
+<div class="pcard">
+  <p>IF you really want to understand who your cult followers are and how to attract them, you need to be able to understand them better than they know themselves.</p>
+  <p>This starts by knowing their desires.</p>
+  <p><strong>All human desires are either to move away from pain or toward pleasure.</strong></p>
+  <table class="pp">
+    <thead><tr><th>Pain</th><th>Pleasure</th></tr></thead>
+    <tbody>
+      <tr><td>I hate my job and want to fire my boss.</td><td>I want to buy my mom her dream car.</td></tr>
+      <tr><td>I feel tired after work and have no time for music</td><td>I want to make music all day and get paid well to do it.</td></tr>
+      <tr><td>I feel alone and want to feel what love looks like</td><td>I want to spend more time with friends and family</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="pcard">
+  <span class="exlab">Exercise</span>
+  <p>Set a 5-minute timer and write down as many phrases that your cult followers constantly say to themselves in their heads.</p>
+  <label class="sr" for="a-phrases" style="position:absolute;left:-9999px">Exercise answers</label>
+  <textarea class="ans tall" id="a-phrases" data-k="Phrases" placeholder="Write every phrase you can think of. One per line."></textarea>
+</div>
+</div></div>
+</section>
+<section id="worksheet" class="anchor">
+<div class="chapter"><div class="wrap wide"><span class="chno">03</span><h2>Build Your One True Fan</h2><p class="sub">The Worksheet</p></div></div>
+<div class="chbody"><div class="wrap">
+<div class="dcard"><h3>Know Them Better Than They Know Themselves</h3><p class="cap">You will now break down every single piece of information about your OTF to give yourself absolute clarity on who you are speaking to. Notice how a lot of your answers can be easily reverse engineered into text hooks or email stories.</p><svg class="draw" viewBox="0 0 760 420" role="img" aria-label="A stick figure with a magnifying glass studies a pinboard where every clue is strung to one orange photo."><g class="ink"><path d="M70.0 372.0 Q78.4 371.4 83.1 371.8 Q87.9 372.1 92.5 371.7 Q97.2 371.4 101.4 371.9 Q105.5 372.3 110.2 372.0 Q114.9 371.7 119.3 372.2 Q123.7 372.6 128.2 372.4 Q132.7 372.1 137.3 372.0 Q141.8 371.9 146.7 372.3 Q151.5 372.7 155.7 372.1 Q159.8 371.6 164.6 371.6 Q169.3 371.6 173.3 372.1 Q177.3 372.6 182.1 372.5 Q186.9 372.4 191.4 372.5 Q195.9 372.5 200.4 372.0 Q204.9 371.5 209.1 371.8 Q213.3 372.1 218.3 372.3 Q223.2 372.6 227.3 372.4 Q231.4 372.2 236.1 372.1 Q240.8 372.0 245.2 371.9 Q249.5 371.7 254.3 372.1 Q259.0 372.6 263.2 372.3 Q267.5 372.0 272.4 372.3 Q277.4 372.7 281.5 372.1 Q285.6 371.5 290.6 372.1 Q295.6 372.7 299.8 372.0 Q304.0 371.4 308.8 371.6 Q313.6 371.8 318.1 372.0 Q322.6 372.2 327.0 371.8 Q331.5 371.5 335.9 371.6 Q340.4 371.6 344.6 372.0 Q348.9 372.5 353.7 372.0 Q358.5 371.6 362.5 371.7 Q366.6 371.9 371.3 371.8 Q376.0 371.8 380.2 371.7 Q384.5 371.6 389.4 372.1 Q394.3 372.6 398.3 372.3 Q402.4 372.1 407.4 371.7 Q412.4 371.4 416.9 371.4 Q421.5 371.5 425.8 371.8 Q430.1 372.1 434.7 371.9 Q439.2 371.7 443.5 371.9 Q447.9 372.1 452.4 372.2 Q456.9 372.2 461.4 372.1 Q465.9 371.9 470.1 372.0 Q474.3 372.2 479.2 371.9 Q484.0 371.6 488.7 372.0 Q493.4 372.4 497.7 372.0 Q501.9 371.6 506.5 371.5 Q511.0 371.4 515.2 371.7 Q519.5 371.9 524.0 371.9 Q528.4 371.9 533.2 371.6 Q538.0 371.4 542.6 371.4 Q547.2 371.4 551.8 371.9 Q556.3 372.4 560.7 371.9 Q565.0 371.4 569.5 371.6 Q574.0 371.8 578.8 371.7 Q583.6 371.5 588.1 372.1 Q592.5 372.7 596.9 372.6 Q601.3 372.4 605.4 372.6 Q609.6 372.7 614.3 372.7 Q619.0 372.6 623.8 372.1 Q628.6 371.5 633.0 372.1 Q637.4 372.6 641.4 372.2 Q645.4 371.8 650.4 371.7 Q655.4 371.5 660.0 371.6 Q664.6 371.7 669.0 371.6 Q673.4 371.5 677.7 372.0 Q682.0 372.6 686.3 372.1 Q690.6 371.7 695.3 371.8 L700.0 372.0" fill="none" stroke="var(--text)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"></path><path d="M330.0 72.0 Q339.0 71.7 343.2 71.7 Q347.4 71.6 352.0 72.1 Q356.6 72.6 361.5 72.6 Q366.3 72.6 370.5 72.5 Q374.7 72.4 379.1 72.2 Q383.6 72.0 388.5 71.9 Q393.4 71.8 398.0 71.9 Q402.7 72.1 407.0 72.3 Q411.3 72.5 415.5 72.6 Q419.7 72.7 424.6 72.3 Q429.4 71.9 434.1 71.8 Q438.7 71.7 443.4 71.9 Q448.0 72.1 452.1 72.2 Q456.1 72.4 460.7 72.0 Q465.3 71.5 470.0 71.5 Q474.7 71.4 479.3 71.5 Q483.9 71.7 488.2 72.2 Q492.6 72.7 497.1 72.5 Q501.6 72.2 505.9 71.8 Q510.2 71.3 514.5 71.4 Q518.9 71.5 523.8 71.7 Q528.7 71.9 533.1 72.2 Q537.6 72.6 541.8 72.1 Q546.1 71.6 550.9 71.5 Q555.8 71.3 559.9 71.6 Q563.9 71.8 568.5 71.8 Q573.1 71.8 577.7 72.0 Q582.3 72.1 587.1 71.9 Q591.8 71.6 596.4 71.8 Q600.9 72.0 605.1 72.3 Q609.2 72.6 613.8 72.1 Q618.4 71.5 622.8 71.9 Q627.2 72.2 632.3 72.3 Q637.3 72.4 641.5 72.0 Q645.7 71.7 650.0 71.9 Q654.2 72.2 659.1 72.0 Q664.0 71.8 668.6 71.9 Q673.1 71.9 677.8 72.1 Q682.6 72.3 686.6 72.4 Q690.6 72.6 695.0 72.3 Q699.4 72.0 699.6 76.4 Q699.9 80.8 699.6 85.7 Q699.4 90.7 699.3 95.1 Q699.3 99.5 700.0 103.7 Q700.6 108.0 700.1 112.9 Q699.6 117.8 699.8 122.4 Q700.0 127.0 700.2 131.2 Q700.4 135.5 700.1 140.1 Q699.7 144.8 699.6 149.7 Q699.4 154.7 699.9 159.2 Q700.4 163.6 699.9 168.3 Q699.3 172.9 699.8 177.2 Q700.3 181.5 700.3 186.1 Q700.3 190.6 700.0 195.0 Q699.6 199.3 699.6 203.8 Q699.6 208.3 699.7 213.4 Q699.8 218.4 700.0 223.1 Q700.3 227.7 700.3 231.9 Q700.3 236.0 700.2 240.7 Q700.1 245.4 700.2 250.0 Q700.4 254.6 700.0 259.3 Q699.7 263.9 700.2 268.2 Q700.7 272.5 700.6 276.9 Q700.5 281.3 695.6 281.5 Q690.6 281.6 686.5 282.1 Q682.3 282.6 677.8 282.2 Q673.3 281.8 668.9 281.8 Q664.4 281.8 659.5 282.2 Q654.5 282.6 650.3 282.4 Q646.0 282.3 641.5 282.5 Q637.1 282.7 632.4 282.6 Q627.8 282.5 623.4 282.5 Q619.1 282.5 614.4 282.4 Q609.7 282.3 605.2 282.0 Q600.8 281.7 596.1 282.0 Q591.3 282.2 586.7 282.4 Q582.1 282.6 577.6 282.0 Q573.2 281.3 568.6 282.0 Q564.1 282.6 559.7 282.0 Q555.4 281.5 550.7 281.4 Q545.9 281.4 541.9 281.8 Q537.8 282.2 533.3 282.3 Q528.8 282.3 523.9 282.2 Q518.9 282.1 514.6 282.3 Q510.3 282.4 506.1 282.5 Q501.9 282.5 496.9 282.5 Q491.8 282.5 487.9 282.6 Q484.0 282.6 478.9 282.1 Q473.8 281.6 469.3 281.5 Q464.8 281.3 460.8 281.9 Q456.8 282.4 452.2 282.4 Q447.5 282.5 443.0 282.1 Q438.5 281.7 433.6 281.6 Q428.7 281.4 424.7 281.5 Q420.6 281.6 415.8 281.7 Q411.0 281.9 406.2 281.8 Q401.5 281.7 397.2 282.0 Q392.9 282.3 388.4 282.0 Q384.0 281.7 379.9 281.9 Q375.8 282.0 371.2 282.1 Q366.6 282.2 361.5 282.0 Q356.4 281.9 352.2 282.1 Q348.0 282.4 343.4 282.3 Q338.8 282.3 334.4 281.9 Q330.1 281.6 330.3 277.0 Q330.5 272.3 330.5 267.8 Q330.4 263.3 329.9 258.7 Q329.3 254.2 329.8 250.2 Q330.4 246.1 329.8 241.2 Q329.3 236.3 329.6 232.0 Q330.0 227.6 329.8 222.9 Q329.6 218.1 329.7 213.8 Q329.8 209.4 329.7 204.9 Q329.7 200.4 329.7 195.4 Q329.7 190.3 330.0 185.9 Q330.3 181.6 329.9 177.1 Q329.5 172.6 329.4 168.2 Q329.4 163.7 329.8 159.1 Q330.3 154.6 330.2 149.7 Q330.2 144.8 330.0 140.3 Q329.9 135.8 330.2 131.0 Q330.5 126.2 330.5 121.6 Q330.5 117.0 330.1 112.6 Q329.6 108.2 330.1 103.8 Q330.6 99.4 330.2 95.1 Q329.8 90.8 329.7 85.9 Q329.6 81.1 329.8 76.5 L330.0 72.0 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"></path><path d="M370.0 282.0 Q368.6 291.4 368.1 295.8 Q367.6 300.2 366.6 304.5 Q365.6 308.8 364.8 313.6 Q363.9 318.5 363.6 322.9 Q363.2 327.3 362.2 331.6 Q361.1 335.9 360.9 340.5 Q360.6 345.1 359.4 349.5 Q358.3 353.9 358.1 358.3 Q357.9 362.6 357.0 367.3 L356.0 372.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M660.0 282.0 Q661.0 290.7 662.0 295.6 Q663.1 300.5 663.4 304.5 Q663.7 308.5 664.5 313.1 Q665.2 317.8 666.1 322.1 Q667.0 326.5 667.6 331.0 Q668.2 335.6 669.3 340.4 Q670.5 345.3 670.6 350.0 Q670.6 354.6 671.3 358.7 Q672.0 362.8 673.0 367.4 L674.0 372.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M481.1 141.7 Q490.9 141.7 495.3 141.2 Q499.7 140.7 503.9 140.6 Q508.1 140.5 512.6 139.9 Q517.1 139.4 521.8 139.0 Q526.6 138.7 531.2 139.0 Q535.7 139.3 540.5 138.8 Q545.3 138.4 545.5 143.0 Q545.7 147.6 545.6 152.3 Q545.5 157.0 545.9 161.7 Q546.3 166.4 546.9 170.8 Q547.5 175.2 547.5 180.1 Q547.5 184.9 547.7 189.2 Q547.8 193.4 548.3 198.5 Q548.7 203.6 549.0 208.1 Q549.3 212.6 544.8 212.8 Q540.3 213.0 535.5 213.1 Q530.8 213.2 526.0 213.5 Q521.2 213.9 516.5 214.0 Q511.8 214.1 507.7 214.5 Q503.6 215.0 499.0 214.9 Q494.3 214.8 489.6 215.2 Q484.9 215.6 484.8 210.9 Q484.7 206.3 484.5 202.0 Q484.3 197.8 483.7 192.9 Q483.1 188.1 483.3 183.3 Q483.4 178.5 483.0 174.3 Q482.5 170.1 482.0 165.2 Q481.4 160.3 481.3 155.8 Q481.1 151.4 481.1 146.5 L481.1 141.7 Z" fill="var(--amber)" stroke="var(--text)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"></path><path d="M528.0 165.0 Q527.5 170.3 525.3 172.5 Q523.1 174.8 521.1 176.2 Q519.1 177.7 516.4 177.9 Q513.7 178.1 511.3 177.2 Q509.0 176.3 506.7 174.8 Q504.4 173.3 503.1 170.6 Q501.9 168.0 502.0 165.3 Q502.1 162.7 503.0 160.4 Q504.0 158.0 506.1 155.6 Q508.3 153.1 510.8 152.5 Q513.3 151.9 515.8 152.2 Q518.3 152.5 521.0 154.1 Q523.6 155.6 525.1 157.5 Q526.7 159.4 527.3 162.2 L528.0 165.0 Z" fill="var(--amber)" stroke="var(--bg)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"></path><path d="M497.0 205.0 Q499.9 196.1 501.5 191.6 Q503.2 187.0 507.0 187.1 Q510.9 187.2 514.9 187.0 Q518.9 186.9 522.9 187.0 Q526.8 187.1 528.5 191.6 Q530.2 196.1 531.6 200.5 L533.0 205.0" fill="none" stroke="var(--bg)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M361.2 93.1 Q370.8 94.2 375.5 95.0 Q380.1 95.7 385.0 96.0 Q389.9 96.3 395.0 96.9 Q400.2 97.6 404.7 97.7 Q409.3 97.8 414.1 98.2 Q419.0 98.6 418.7 103.7 Q418.4 108.9 417.8 113.8 Q417.3 118.7 416.5 123.7 Q415.6 128.6 415.1 133.6 Q414.6 138.5 409.5 138.4 Q404.4 138.2 399.8 137.4 Q395.2 136.5 390.4 136.2 Q385.6 135.9 380.9 135.5 Q376.2 135.1 371.6 134.4 Q366.9 133.7 362.3 133.5 Q357.7 133.4 357.6 128.4 Q357.5 123.4 358.6 118.4 Q359.7 113.4 359.7 108.4 Q359.7 103.5 360.5 98.3 L361.2 93.1 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"></path><path d="M370.7 108.2 Q379.7 108.8 384.1 109.6 Q388.4 110.3 393.0 110.6 Q397.7 110.8 402.1 111.4 L406.5 111.9" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"></path><path d="M369.5 120.1 Q378.6 120.9 383.2 121.5 Q387.9 122.2 392.6 122.6 L397.3 123.0" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"></path><circle cx="388.0" cy="96.0" r="4" fill="var(--text)"></circle><path d="M388.0 96.0 Q396.3 98.2 400.9 100.1 Q405.5 101.9 409.2 103.3 Q412.9 104.7 417.5 106.0 Q422.0 107.3 426.3 108.8 Q430.6 110.2 434.9 111.5 Q439.2 112.9 443.0 114.1 Q446.8 115.4 451.3 116.8 Q455.8 118.2 459.9 119.7 Q464.1 121.1 468.4 122.1 Q472.7 123.0 476.8 124.3 Q480.8 125.6 485.2 126.9 Q489.6 128.2 493.8 129.6 Q498.0 131.0 502.3 132.6 Q506.5 134.3 510.8 135.6 L515.0 137.0" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"></path><path d="M611.4 96.6 Q621.1 96.3 625.5 95.8 Q629.9 95.4 635.1 94.8 Q640.2 94.2 645.2 93.9 Q650.1 93.7 654.7 93.0 Q659.3 92.3 664.6 91.6 Q669.8 91.0 670.0 96.3 Q670.2 101.7 670.2 106.7 Q670.2 111.6 671.1 116.8 Q672.0 122.0 672.2 127.1 Q672.4 132.1 667.7 132.1 Q663.0 132.2 658.5 132.3 Q653.9 132.4 649.0 133.3 Q644.0 134.1 639.0 134.7 Q633.9 135.3 629.1 135.4 Q624.3 135.6 619.6 136.2 Q614.9 136.8 614.2 131.6 Q613.6 126.4 613.3 121.5 Q613.0 116.6 612.8 111.4 Q612.7 106.3 612.0 101.4 L611.4 96.6 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"></path><path d="M623.5 109.6 Q632.7 108.8 637.1 108.3 Q641.5 107.9 646.0 107.7 Q650.4 107.5 654.9 107.0 L659.4 106.5" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"></path><path d="M624.6 121.5 Q634.0 120.9 638.5 120.4 Q643.1 119.8 647.8 119.5 L652.5 119.1" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"></path><circle cx="642.0" cy="94.0" r="4" fill="var(--text)"></circle><path d="M642.0 94.0 Q633.3 97.0 629.3 98.6 Q625.3 100.1 620.6 101.5 Q616.0 102.9 612.3 104.2 Q608.7 105.5 603.9 106.8 Q599.0 108.1 594.8 109.4 Q590.5 110.8 586.9 112.5 Q583.3 114.2 578.9 115.8 Q574.5 117.3 570.4 118.6 Q566.4 120.0 561.9 121.4 Q557.5 122.8 553.3 124.3 Q549.1 125.7 544.9 126.8 Q540.7 128.0 536.4 129.6 Q532.2 131.2 528.0 132.4 Q523.8 133.6 519.4 135.3 L515.0 137.0" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"></path><path d="M361.7 222.1 Q370.9 220.7 376.1 221.0 Q381.3 221.3 386.1 220.6 Q390.8 219.9 395.8 219.8 Q400.7 219.8 405.3 219.1 Q410.0 218.4 414.6 218.1 Q419.3 217.9 419.6 222.9 Q420.0 227.9 420.6 233.2 Q421.1 238.6 421.1 243.3 Q421.0 248.0 421.3 252.7 Q421.7 257.4 417.4 258.1 Q413.1 258.7 408.4 259.0 Q403.6 259.2 398.2 259.5 Q392.7 259.8 388.3 260.5 Q383.9 261.2 379.3 261.3 Q374.8 261.3 369.6 261.3 Q364.3 261.4 364.2 256.5 Q364.0 251.6 363.3 246.5 Q362.6 241.3 362.1 236.8 Q361.7 232.3 361.7 227.2 L361.7 222.1 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"></path><path d="M373.6 235.3 Q382.4 234.9 386.9 234.5 Q391.4 234.2 395.9 233.7 Q400.4 233.1 405.0 233.0 L409.5 232.8" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"></path><path d="M374.5 247.2 Q383.9 246.5 388.5 246.1 Q393.2 245.8 397.8 245.5 L402.4 245.3" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"></path><circle cx="392.0" cy="220.0" r="4" fill="var(--text)"></circle><path d="M392.0 220.0 Q399.1 215.2 403.4 212.7 Q407.7 210.1 411.5 207.0 Q415.4 203.9 419.2 201.7 Q422.9 199.5 426.7 197.1 Q430.4 194.7 434.1 192.1 Q437.8 189.5 441.9 186.3 Q446.1 183.0 449.5 180.9 Q452.8 178.7 457.2 175.7 Q461.6 172.7 465.1 170.6 Q468.6 168.4 472.4 165.9 Q476.1 163.4 480.2 160.3 Q484.2 157.1 488.0 154.9 Q491.8 152.7 495.6 150.1 Q499.5 147.6 503.2 145.1 Q506.8 142.6 510.9 139.8 L515.0 137.0" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"></path><path d="M616.9 219.5 Q626.3 220.6 631.3 220.9 Q636.3 221.1 640.9 221.8 Q645.6 222.5 650.8 222.9 Q656.0 223.3 660.5 223.4 Q665.1 223.5 669.6 224.4 Q674.0 225.3 674.0 230.1 Q674.0 235.0 673.4 239.8 Q672.7 244.7 672.7 249.8 Q672.7 255.0 672.0 259.6 Q671.3 264.2 666.4 264.2 Q661.4 264.2 656.6 263.6 Q651.7 263.0 647.1 262.8 Q642.4 262.5 637.7 261.6 Q633.1 260.8 627.7 260.3 Q622.3 259.9 617.8 259.7 Q613.3 259.5 614.0 254.7 Q614.7 250.0 614.6 245.0 Q614.5 239.9 615.4 235.0 Q616.4 230.0 616.6 224.8 L616.9 219.5 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"></path><path d="M626.6 234.5 Q635.6 235.1 640.1 235.7 Q644.7 236.2 649.1 236.6 Q653.6 237.0 658.0 237.3 L662.5 237.6" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"></path><path d="M625.5 246.4 Q634.8 247.0 639.5 247.6 Q644.2 248.2 648.8 248.5 L653.4 248.8" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"></path><circle cx="644.0" cy="222.0" r="4" fill="var(--text)"></circle><path d="M644.0 222.0 Q636.0 217.4 632.7 214.5 Q629.4 211.6 625.4 209.4 Q621.4 207.2 617.5 204.4 Q613.6 201.6 609.7 199.5 Q605.7 197.4 602.3 194.6 Q598.9 191.9 594.6 189.7 Q590.3 187.4 587.0 184.5 Q583.7 181.6 579.7 179.6 Q575.8 177.6 572.2 174.8 Q568.7 172.0 564.6 169.6 Q560.5 167.1 556.5 164.3 Q552.5 161.6 548.7 159.4 Q544.9 157.3 541.2 154.7 Q537.6 152.1 533.8 149.6 Q530.0 147.0 526.1 144.2 Q522.1 141.4 518.5 139.2 L515.0 137.0" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"></path><circle cx="515.0" cy="137.0" r="4" fill="var(--text)"></circle><g transform="translate(226 372) rotate(6) scale(1.2)"><path d="M0.0 -106.0 Q0.2 -96.5 0.0 -91.6 Q-0.2 -86.7 -0.0 -82.1 Q0.1 -77.4 0.1 -72.5 Q0.0 -67.7 0.0 -62.8 L0.0 -58.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M0.0 -58.0 Q-2.5 -50.7 -3.9 -46.7 Q-5.2 -42.8 -6.3 -39.1 Q-7.3 -35.5 -8.6 -31.8 Q-10.0 -28.1 -10.6 -23.4 Q-11.2 -18.7 -11.8 -14.0 Q-12.4 -9.2 -13.2 -4.6 L-14.0 0.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M-14.0 0.0 L-3.0 0.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M0.0 -58.0 Q2.7 -50.3 3.8 -46.7 Q4.9 -43.2 6.1 -39.4 Q7.4 -35.7 8.6 -31.9 Q9.8 -28.2 10.6 -23.4 Q11.4 -18.5 12.0 -13.8 Q12.6 -9.1 13.3 -4.6 L14.0 0.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M14.0 0.0 L25.0 0.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M0.0 -98.0 Q7.5 -102.9 11.1 -105.1 Q14.7 -107.4 18.3 -109.6 Q21.8 -111.8 24.8 -115.4 Q27.9 -119.0 30.9 -122.5 L34.0 -126.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M0.0 -98.0 Q-3.9 -91.1 -5.9 -87.9 Q-7.9 -84.7 -10.0 -81.4 Q-12.0 -78.2 -12.6 -72.5 Q-13.3 -66.8 -14.1 -61.4 L-15.0 -56.0" fill="none" stroke="var(--text)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M22.0 -128.0 Q21.0 -123.4 20.1 -120.7 Q19.1 -118.0 18.1 -115.4 Q17.0 -112.8 15.0 -111.7 Q13.0 -110.5 10.6 -108.8 Q8.2 -107.1 5.5 -106.3 Q2.9 -105.5 -0.2 -106.1 Q-3.3 -106.7 -5.4 -106.7 Q-7.4 -106.8 -9.8 -108.5 Q-12.2 -110.2 -14.3 -111.6 Q-16.3 -113.1 -18.2 -115.5 Q-20.0 -118.0 -20.9 -120.6 Q-21.7 -123.3 -21.9 -125.9 Q-22.0 -128.5 -21.9 -131.1 Q-21.7 -133.8 -20.5 -136.3 Q-19.2 -138.9 -17.7 -141.0 Q-16.2 -143.0 -14.7 -144.3 Q-13.1 -145.5 -10.7 -146.7 Q-8.2 -148.0 -5.2 -148.6 Q-2.1 -149.3 0.0 -149.6 Q2.1 -149.9 4.7 -148.9 Q7.2 -148.0 10.1 -146.9 Q13.0 -145.9 14.7 -144.4 Q16.4 -142.8 18.2 -140.5 Q19.9 -138.3 20.7 -136.0 Q21.5 -133.8 21.8 -130.9 L22.0 -128.0 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"></path><circle cx="-4.0" cy="-131.0" r="2.6" fill="var(--text)"></circle><circle cx="12.0" cy="-131.0" r="2.6" fill="var(--text)"></circle><path d="M8.0 -119.0 Q7.5 -117.5 7.0 -116.7 Q6.6 -115.8 5.7 -115.4 Q4.7 -114.9 3.9 -115.0 Q3.0 -115.1 2.2 -115.6 Q1.3 -116.0 0.9 -116.7 Q0.6 -117.3 0.2 -118.2 Q-0.2 -119.0 0.1 -119.8 Q0.3 -120.5 0.8 -121.2 Q1.3 -121.9 2.1 -122.3 Q2.9 -122.7 3.9 -122.9 Q5.0 -123.0 5.7 -122.6 Q6.5 -122.2 7.0 -121.6 Q7.5 -120.9 7.7 -119.9 L8.0 -119.0 Z" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"></path></g><path d="M276.8 220.8 Q284.7 214.0 288.8 210.4 L292.8 206.8" fill="none" stroke="var(--text)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M334.8 192.8 Q334.9 198.7 333.4 200.8 Q331.9 202.9 331.0 205.0 Q330.1 207.1 328.1 209.2 Q326.1 211.3 324.0 212.5 Q321.9 213.7 319.2 214.9 Q316.6 216.0 313.4 216.0 Q310.3 216.1 308.1 216.2 Q305.9 216.2 302.9 215.3 Q299.9 214.3 298.2 212.8 Q296.4 211.2 294.3 209.2 Q292.1 207.3 290.4 205.4 Q288.7 203.6 288.2 200.7 Q287.7 197.7 287.0 195.0 Q286.2 192.2 286.9 189.8 Q287.6 187.5 288.2 184.7 Q288.9 182.0 290.5 180.1 Q292.2 178.1 294.2 176.1 Q296.3 174.2 298.1 172.4 Q300.0 170.6 302.9 169.9 Q305.8 169.3 308.4 168.7 Q311.1 168.2 313.8 168.7 Q316.6 169.2 319.1 170.4 Q321.7 171.7 323.7 172.5 Q325.8 173.4 327.9 175.6 Q330.1 177.8 331.5 179.9 Q332.9 182.1 333.4 185.0 Q333.8 187.9 334.3 190.4 L334.8 192.8 Z" fill="var(--surface)" stroke="var(--text)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"></path><path d="M296.7 187.7 Q297.5 185.5 298.1 184.7 Q298.7 183.9 299.3 183.0 Q299.9 182.2 300.9 181.5 Q301.8 180.8 302.7 180.2 Q303.5 179.7 304.6 179.2 L305.7 178.7" fill="none" stroke="var(--text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"></path><path d="M340.8 184.8 Q349.0 183.0 352.9 181.9 L356.8 180.8" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"></path><path d="M338.8 200.8 Q346.7 202.9 350.8 203.9 L354.8 204.8" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"></path><path d="M604.0 50.0 Q598.6 56.8 595.8 60.0 Q593.0 63.3 591.0 66.3 Q589.0 69.2 586.1 72.4 Q583.2 75.6 580.6 78.5 Q578.1 81.3 575.9 85.0 Q573.7 88.6 570.6 92.0 Q567.6 95.4 565.1 99.4 Q562.7 103.4 560.0 106.4 Q557.3 109.4 555.3 113.0 Q553.3 116.6 550.6 120.3 L548.0 124.0" fill="none" stroke="var(--text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"></path><path d="M549.6 111.1 Q547.8 124.0 553.7 121.2 L559.7 118.3" fill="none" stroke="var(--text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"></path><path d="M400.0 36.0 Q399.0 45.0 398.6 49.4 Q398.1 53.8 397.4 58.2 Q396.7 62.6 395.7 66.7 Q394.8 70.8 394.1 75.2 Q393.5 79.5 392.7 83.8 L392.0 88.0" fill="none" stroke="var(--text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"></path><path d="M387.8 75.7 Q391.9 87.8 396.0 82.8 L400.1 77.8" fill="none" stroke="var(--text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"></path></g><text x="330" y="36.0" text-anchor="middle" font-size="24" class="lab">CLUES</text><text x="600" y="38.0" text-anchor="middle" font-size="24" class="lab">YOUR FAN</text></svg></div>
+<div class="pcard">
+  <p><strong>High-converting Instagram videos</strong> communicate <i>flawlessly</i> with their audience. They make them feel so <i>understood</i> that they can’t <i>help</i> but watch the whole video, and even share it with their friends…</p>
+  <p>On the other hand, the <strong>worst-performing videos</strong> come off as cringy, salesy, and boring. You might not even remember these videos because you probably swiped past them in the first 2 seconds…</p>
+  <p>If your videos are flopping, <strong>this is probably you</strong>. That’s okay.</p>
+  <p>We’re here to solve that in the next 15 minutes with this worksheet.</p>
+</div>
+<div class="wcard" data-age><h3>Age Range</h3><span class="blab">Pick One</span><div class="age" role="group" aria-label="Age Range"><button type="button" aria-pressed="false" data-v="18 to 24">18 to 24</button><button type="button" aria-pressed="false" data-v="25 to 30">25 to 30</button><button type="button" aria-pressed="false" data-v="31 to 40">31 to 40</button><button type="button" aria-pressed="false" data-v="Over 40">Over 40</button></div><div class="wm">Why This Matters</div><ul><li>This affects language, slang, and pain points.</li><li>Jokes, pop culture, and fast editing styles work better with younger audiences.</li><li>Less edited, more “raw” and “authentic” videos work better with older audiences.</li></ul></div>
+<div class="wcard"><h3>Location</h3><label class="blab" for="a-location">Your One True Fan Is…</label><textarea class="ans" id="a-location" data-k="Location" placeholder="Type your answer here"></textarea><div class="wm">Why This Matters</div><ul><li>Tells you where to set up shows and events</li><li>Impacts the type of visuals you will use to relate<ul><li>Ex) An OTF living in DTLA will not relate to a song about farm life and struggles.</li></ul></li></ul></div>
+<div class="wcard"><h3>BIGGEST pain points</h3><label class="blab" for="a-pain">Your One True Fan Is…</label><textarea class="ans" id="a-pain" data-k="BIGGEST pain points" placeholder="Type your answer here"></textarea><div class="wm">Why This Matters</div><ul><li>List as many problems as possible that your OTF is going through.<ul><li>BE SPECIFIC. Being broad/general gives viewers the EASIEST reason to scroll away: “This doesn’t apply to me idc”</li></ul></li><li>These are literally what your videos will be about.<ul><li>When {insert emotion/experience}</li><li>Example: <a href="https://www.instagram.com/reel/CzCowxHLhoJ/" target="_blank" rel="noopener">click here</a></li></ul></li><li>Example pains for an independent artist:<ul><li>Feels stuck in a creative slump. Anxious about building a fanbase and doubts they’ll ever reach the level of success they dream of. Compares themselves to other artists. Frustrated with low engagement, wondering why they’re not growing like other artists. Avoids networking or promoting because it feels “cringe” or overly self-promotional. Overwhelmed by everything they should be doing: posting, creating, marketing. Feels guilty for taking breaks or enjoying themselves. Inconsistent with posting and content creation, struggles with perfectionism.</li></ul></li></ul></div>
+<div class="wcard"><h3>Education</h3><label class="blab" for="a-education">Your One True Fan Is…</label><textarea class="ans" id="a-education" data-k="Education" placeholder="Type your answer here"></textarea><div class="wm">Why This Matters</div><ul><li><b>Academic Pressure:</b> If they feel stressed by school, content about anxiety, pressure to succeed, or finding balance resonates.</li><li><b>Uncertainty About the Future:</b> For those unsure of their path, music about self-discovery, purpose, or finding one’s way connects.</li><li><b>Social Dynamics in School:</b> If they struggle with fitting in, content about belonging, individuality, or friendship appeals.</li><li><b>Passion vs. Obligation:</b> For students feeling trapped in subjects they don’t love, music about breaking free, following passions, or questioning norms feels relatable.</li></ul></div>
+<div class="wcard"><h3>Work Life</h3><label class="blab" for="a-work">Your One True Fan Is…</label><textarea class="ans" id="a-work" data-k="Work Life" placeholder="Type your answer here"></textarea><div class="wm">Why This Matters</div><ul><li><b>Job Dissatisfaction:</b> If they’re unhappy at work, content about escaping the grind, following dreams, or feeling trapped resonates.</li><li><b>Work-Life Balance Struggles:</b> For those overwhelmed by work, music about burnout, stress relief, or seeking freedom hits home.</li><li><b>Ambitious Career Goals:</b> If they’re career-focused, content about hustle, success, and achieving goals aligns with their drive.</li><li><b>Feeling Underappreciated:</b> If they feel overlooked, music about wanting recognition, self-worth, or proving oneself can resonate deeply.</li></ul></div>
+<div class="wcard"><h3>Family Life</h3><label class="blab" for="a-family">Your One True Fan Is…</label><textarea class="ans" id="a-family" data-k="Family Life" placeholder="Type your answer here"></textarea><div class="wm">Why This Matters</div><ul><li><b>Parental Expectations:</b> If they feel pressured to meet family standards, make content about breaking free or proving yourself.</li><li><b>Sibling Relationships:</b> For those close to siblings, music about family bonds or childhood memories can be relatable.</li><li><b>Strained Family Dynamics:</b> If they have a tough family life or divorced parents, content about resilience, feeling misunderstood, or finding their own path connects.</li><li><b>Starting Their Own Family:</b> For those becoming parents, music about new beginnings, responsibility, or legacy speaks to their journey.</li></ul></div>
+<div class="wcard"><h3>Friends &amp; Relationships</h3><label class="blab" for="a-friends">Your One True Fan Is…</label><textarea class="ans" id="a-friends" data-k="Friends &amp;amp; Relationships" placeholder="Type your answer here"></textarea><div class="wm">Why This Matters</div><ul><li><b>Types of Friendships:</b> If they value loyalty but have been let down, content around betrayal or fake friends can resonate.</li><li><b>Relationship Goals and Struggles:</b> If they’re dating or facing commitment issues, music about love, trust, or indecision connects deeply.</li><li><b>Social Circle's Influence:</b> If they feel pressured by friends or society, content about independence, self-confidence, or standing out appeals.</li><li><b>Connection and Belonging:</b> For those seeking belonging, music about finding "your people" or feeling understood resonates emotionally.</li></ul></div>
+<div class="wcard"><h3>Favorite TV Shows and Movies</h3><label class="blab" for="a-tv">Your One True Fan Is…</label><textarea class="ans" id="a-tv" data-k="Favorite TV Shows and Movies" placeholder="Type your answer here"></textarea><div class="wm">Why This Matters</div><ul><li><b>Drama and Intensity:</b> If they love high-stakes dramas, content about emotional highs and lows or intense relationships will resonate.</li><li><b>Comedy and Lightheartedness:</b> For fans of comedies, music with humor, playfulness, or relatable everyday struggles can connect.</li><li><b>Action and Adventure:</b> If they enjoy action, content about taking risks, thrill-seeking, or overcoming challenges aligns with their excitement.</li><li><b>Romance and Heartbreak:</b> For romance lovers, music about love, heartbreak, or longing is likely to resonate deeply.</li><li><b>Sci-Fi and Fantasy:</b> If they’re into escapist genres, content about exploration, imagination, or “other worlds” appeals to their curiosity and sense of wonder.</li></ul></div>
+<div class="wcard"><h3>Hobbies</h3><label class="blab" for="a-hobbies">Your One True Fan Is…</label><textarea class="ans" id="a-hobbies" data-k="Hobbies" placeholder="Type your answer here"></textarea><div class="wm">Why This Matters</div><ul><li><b>Sports and Fitness:</b> If they love sports or the gym, content about discipline, pushing limits, or physical and mental strength will resonate.</li><li><b>Creative Hobbies:</b> For those into art, music, or writing, content about self-expression, creativity, or feeling understood connects deeply.</li><li><b>Outdoors and Adventure:</b> If they enjoy hiking, travel, or nature, content about freedom, exploration, or finding peace speaks to them.</li><li><b>Gaming:</b> For gamers, content about competition, escape, or building skills aligns with their interests.</li><li><b>Social Activities:</b> If they enjoy hanging out with friends, going out, or parties, content about fun, celebration, or shared experiences will feel relatable.</li></ul></div>
+<div class="wcard"><h3>Favorite Artists</h3><label class="blab" for="a-artists">Your One True Fan Is…</label><textarea class="ans" id="a-artists" data-k="Favorite Artists" placeholder="Type your answer here"></textarea><div class="wm">Why This Matters</div><ul><li><b>Influence and Inspiration:</b> Knowing their favorite artists helps you understand what sounds, styles, or messages they resonate with, so you can reflect similar vibes in your content.</li><li><b>Shared Aesthetic:</b> You can tap into the aesthetics, themes, or genres of their favorite artists, making your music feel familiar yet unique.</li><li><b>Community Connection:</b> Referencing popular artists creates a sense of belonging, as it aligns you with their music community and tastes.</li><li><b>Content Inspiration:</b> You can draw ideas from their favorite artists’ content (visuals, lyrics, messages) to craft content that speaks directly to their tastes and interests</li></ul></div>
+<div class="wcard"><h3>What is their name?</h3><label class="blab" for="a-name">Your One True Fan Is…</label><textarea class="ans" id="a-name" data-k="What is their name?" placeholder="Type your answer here"></textarea><div class="wm">Why This Matters</div><ul><li><b>Personalization:</b> Giving your OTF a name makes them feel like a real person, helping you create content that speaks directly to "them" rather than a vague audience.</li><li><b>Focus:</b> Naming your OTF keeps your target audience clear in your mind, making it easier to stay consistent and relevant in your messaging.</li><li><b>Emotional Connection:</b> You empathize and understand their struggles, goals, and personality, leading to content that resonates more deeply.</li><li><b>Clarity in Creation:</b> When creating, you can ask, "Would [avatar’s name] connect with this?" keeping your content focused on their interests and needs.</li></ul></div>
+<div class="wcard">
+  <div class="save"><button type="button" class="btn" id="copy">Copy My Answers</button><button type="button" class="ghost" id="clear">Clear My Answers</button></div>
+  <p class="save-note">Your answers stay on this device. Nothing is sent to us.</p>
+  <p class="save-msg" id="smsg" role="status" aria-live="polite"></p>
+</div>
+</div></div>
+</section>
+<section class="cta">
+  <div class="wrap">
+    <h2>You Know Who Your Fan Is. Now Build the System Around Them.</h2>
+    <p>This worksheet is the first thing artists in the Elite Artist Society work through. Inside, we turn it into the content, offers and email list that turn your One True Fan into someone who buys from you.</p>
+    <a class="btn" href="/apply/">Apply to Join the EAS</a>
+  </div>
+</section>
+<footer>
+  <div class="wrap"><a href="https://eliteartistsociety.com/" aria-label="Elite Artist Society"><img class="site-foot-logo" src="/img/logo.svg" alt="Elite Artist Society"></a>
+    <p class="fineprint">© 2026 Elite Artist Society · UrmetzBeatz Coaching LLC · All rights reserved</p>
+  </div>
+</footer>
+<script>
+(function(){
+var bar=document.getElementById('prog');
+function upd(){var h=document.documentElement,max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop||document.body.scrollTop)/max*100:0)+'%'}
+document.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
+var dots=document.querySelector('.dots'),secs=document.querySelectorAll('section.anchor');
+if(dots&&'IntersectionObserver' in window){var map={};secs.forEach(function(s){var a=document.createElement('a');a.href='#'+s.id;var h=s.querySelector('h2');a.setAttribute('aria-label',h?h.textContent.trim():s.id);dots.appendChild(a);map[s.id]=a});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){Object.keys(map).forEach(function(k){map[k].classList.toggle('on',k===e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){io.observe(s)})}
+})();
+</script>
+
+<!-- Tracking fires on the live domain only -->
+<script>
+(function(){
+  if (location.hostname !== 'eliteartistsociety.com' && location.hostname !== 'www.eliteartistsociety.com') return;
+
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+  (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','1730534501305028');
+  fbq('track','PageView');
+
+  var g=document.createElement('script');
+  g.async=true;
+  g.src='https://www.googletagmanager.com/gtag/js?id=G-DZWPXR1TV0';
+  document.head.appendChild(g);
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag=gtag;
+  gtag('js',new Date());
+  gtag('config','G-DZWPXR1TV0');
+})();
+</script>
+
+<script>
+(function(){
+var KEY='eas_otf_answers',data={};
+try{data=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){data={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+var boxes=[].slice.call(document.querySelectorAll('.ans'));
+boxes.forEach(function(b){if(data[b.id])b.value=data[b.id];b.addEventListener('input',function(){data[b.id]=b.value;save()})});
+var ageBtns=[].slice.call(document.querySelectorAll('.age button'));
+function setAge(v){ageBtns.forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.v===v))})}
+if(data.age)setAge(data.age);
+ageBtns.forEach(function(x){x.addEventListener('click',function(){data.age=data.age===x.dataset.v?'':x.dataset.v;setAge(data.age);save()})});
+var msg=document.getElementById('smsg');
+function text(){var out=['The One True Fan Playbook',''];
+  var p=document.getElementById('a-phrases');if(p&&p.value.trim())out.push('Exercise:',p.value.trim(),'');
+  document.querySelectorAll('.wcard h3').forEach(function(h){var c=h.parentNode,v='';
+    if(c.hasAttribute('data-age'))v=data.age||'';else{var t=c.querySelector('.ans');v=t?t.value.trim():''}
+    if(v)out.push(h.textContent+':',v,'')});
+  return out.join('\n').trim()}
+function fallback(t){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(a);return ok}
+document.getElementById('copy').addEventListener('click',function(){var t=text(),done=function(){msg.textContent='Copied. Paste your answers into your notes so you have them.'};
+  try{navigator.clipboard.writeText(t).then(done,function(){if(fallback(t))done()})}catch(e){if(fallback(t))done()}});
+document.getElementById('clear').addEventListener('click',function(){if(!window.confirm('Clear every answer on this page?'))return;
+  data={};try{localStorage.removeItem(KEY)}catch(e){}boxes.forEach(function(b){b.value=''});setAge('');msg.textContent=''});
+})();
+</script>
+</body>
+</html>
