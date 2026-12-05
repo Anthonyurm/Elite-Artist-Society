@@ -40,36 +40,81 @@ gtag('config','G-DZWPXR1TV0');
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-:root{--bg:#09090b;--surface:#111114;--surface-2:#16161b;--border:rgba(255,255,255,.08);--border-strong:rgba(255,255,255,.16);--text:#f4f4f5;--muted:#a1a1aa;--faint:#71717a;--cobalt:#1E5BFF;--sky:#7ca2ff;--mint:#22C55E;--amber:#F59E0B;--display:"Space Grotesk",sans-serif;--body:"Inter",sans-serif}
+:root{--bg:#07070a;--surface:#101014;--border:rgba(255,255,255,.08);--border-strong:rgba(255,255,255,.16);--text:#f4f4f5;--muted:#a1a1aa;--faint:#71717a;--cobalt:#1E5BFF;--sky:#7ca2ff;--violet:#7C3AED;--mint:#22C55E;--amber:#F59E0B;--display:"Space Grotesk",sans-serif;--body:"Inter",sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{color-scheme:dark}
 body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(70vw 70vw at 80% -10%,rgba(30,91,255,.22),transparent 60%),radial-gradient(60vw 60vw at 0% 10%,rgba(124,58,237,.16),transparent 60%)}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(80vw 60vh at 50% -5%,rgba(30,91,255,.28),transparent 65%),radial-gradient(60vw 50vh at 0% 35%,rgba(124,58,237,.14),transparent 60%),radial-gradient(60vw 50vh at 100% 70%,rgba(30,91,255,.10),transparent 60%)}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.35;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(#000,transparent 70%);mask-image:linear-gradient(#000,transparent 70%)}
 h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;text-wrap:balance}
 p{text-wrap:pretty}
-main{position:relative;z-index:1;width:100%;max-width:560px;margin:0 auto;padding:0 18px 24px}
-.top{text-align:center;padding:56px 0 8px}
-.top .mark{display:block;width:min(340px,86%);height:auto;margin:0 auto}
-.top p{color:var(--muted);margin-top:16px;font-size:1.0625rem}
-.lab{font-family:var(--display);font-weight:700;font-size:1.05rem;margin:36px 2px 12px}
-.card{display:block;position:relative;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px 22px 18px;color:inherit;text-decoration:none;transition:border-color .2s ease,transform .2s ease}
-.card+.card{margin-top:14px}
-.card:hover{border-color:var(--border-strong);transform:translateY(-2px)}
-.card.hero{border-color:rgba(30,91,255,.45);background:linear-gradient(180deg,rgba(30,91,255,.14),rgba(30,91,255,.03) 70%),var(--surface)}
-.tag{display:inline-block;font-family:var(--display);font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin-bottom:8px}
+main{position:relative;z-index:1;width:100%;max-width:520px;margin:0 auto;padding:0 18px 32px}
+
+.top{text-align:center;padding-top:0}
+.phones{position:relative;height:262px;margin:0 auto;max-width:400px;overflow:hidden;padding-top:10px}
+.phones img{position:absolute;bottom:-70px;width:41%;height:auto;border-radius:22px;border:5px solid #1c1c22;box-shadow:0 30px 60px -20px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.08)}
+.phones .p1{left:2%;transform:rotate(-11deg) translateY(18px);opacity:.85}
+.phones .p3{right:2%;transform:rotate(11deg) translateY(18px);opacity:.85}
+.phones .p2{left:50%;transform:translateX(-50%);width:46%;z-index:2;bottom:-110px}
+.phones::after{content:"";position:absolute;left:-18px;right:-18px;bottom:0;height:150px;z-index:3;background:linear-gradient(rgba(7,7,10,0),rgba(7,7,10,.85) 55%,var(--bg) 80%)}
+.word{position:relative;z-index:4;margin-top:-40px;font-size:clamp(2.6rem,13vw,4rem);line-height:.92;font-weight:700;text-transform:uppercase;letter-spacing:-.035em}
+.word span{display:block}
+.word .grad{background:linear-gradient(90deg,#fff 0%,#a9c1ff 55%,var(--cobalt) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tri{display:block;width:66px;height:20px;margin:16px auto 0}
+.top p{color:var(--muted);margin-top:12px;font-size:1.0625rem}
+
+.lab{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:700;font-size:.8125rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin:44px 2px 14px}
+.lab::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(245,158,11,.4),transparent)}
+
+.card{display:block;position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01)),var(--surface);border:1px solid var(--border);border-radius:22px;color:inherit;text-decoration:none;transition:border-color .25s ease,transform .25s ease,box-shadow .25s ease}
+.card+.card{margin-top:16px}
+.card:hover{border-color:var(--border-strong);transform:translateY(-3px);box-shadow:0 24px 50px -24px rgba(30,91,255,.45)}
+.card .body{padding:20px 22px 18px}
 .card h3{font-size:1.3rem;line-height:1.2}
 .card p{color:var(--muted);font-size:.9375rem;margin-top:8px}
-.go{display:inline-flex;align-items:center;gap:8px;margin-top:14px;min-height:44px;font-family:var(--display);font-weight:700;font-size:.875rem;letter-spacing:.06em;text-transform:uppercase;color:var(--sky)}
-.card.hero .go{color:#fff;background:linear-gradient(180deg,#3b71ff,var(--cobalt));border-radius:12px;padding:0 20px;box-shadow:0 10px 30px -10px rgba(30,91,255,.7)}
-.go svg{width:16px;height:16px}
-.yts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.yt{display:flex;flex-direction:column;gap:6px;color:inherit;text-decoration:none;min-width:0}
-.yt img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:1px solid var(--border);background:var(--surface)}
-.yt-t{font-size:.875rem;font-weight:600;line-height:1.35;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.yt-d{font-size:.8125rem;color:var(--faint)}
-.yt:hover .yt-t{color:var(--sky)}
-a:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:12px}
-@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--display);font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin-bottom:8px}
+.tag::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
+.go{display:inline-flex;align-items:center;gap:8px;margin-top:12px;min-height:44px;font-family:var(--display);font-weight:700;font-size:.875rem;letter-spacing:.06em;text-transform:uppercase;color:var(--sky)}
+.go svg{width:16px;height:16px;transition:transform .2s ease}
+.card:hover .go svg{transform:translateX(3px)}
+.media{position:relative;aspect-ratio:16/8;overflow:hidden;border-bottom:1px solid var(--border);background:#0b0b10}
+.media img{display:block}
+
+.card.hero{border:0;padding:1px;background:linear-gradient(140deg,rgba(124,162,255,.9),rgba(30,91,255,.35) 40%,rgba(124,58,237,.6));box-shadow:0 30px 70px -30px rgba(30,91,255,.8)}
+.card.hero .in{border-radius:21px;background:radial-gradient(120% 90% at 100% 0%,rgba(30,91,255,.28),transparent 60%),#0d0d14;padding:24px 22px 22px}
+.card.hero h3{font-size:1.55rem}
+.card.hero .go{color:#fff;background:linear-gradient(180deg,#3b71ff,var(--cobalt));border-radius:12px;padding:0 22px;margin-top:16px;box-shadow:0 10px 30px -10px rgba(30,91,255,.9),inset 0 1px 0 rgba(255,255,255,.25)}
+.stages{display:flex;align-items:flex-end;gap:6px;height:54px;margin-bottom:18px}
+.stages i{flex:1;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,rgba(124,162,255,.55),rgba(30,91,255,.12));border:1px solid rgba(124,162,255,.25)}
+.stages i:nth-child(1){height:22%}.stages i:nth-child(2){height:40%}.stages i:nth-child(3){height:58%;background:linear-gradient(180deg,var(--amber),rgba(245,158,11,.15));border-color:rgba(245,158,11,.5);box-shadow:0 0 24px rgba(245,158,11,.35)}.stages i:nth-child(4){height:78%}.stages i:nth-child(5){height:100%}
+
+.m-dash img{position:absolute;left:8%;top:14%;width:96%;height:auto;border-radius:10px 0 0 0;box-shadow:0 20px 40px -10px rgba(0,0,0,.8);border:1px solid rgba(255,255,255,.1)}
+.m-dash{background:radial-gradient(90% 120% at 0% 0%,rgba(30,91,255,.35),transparent 60%),#0b0b10}
+.m-pb{background:radial-gradient(80% 120% at 50% 100%,rgba(245,158,11,.18),transparent 60%),#0b0b10}
+.m-pb img{position:absolute;top:18%;width:30%;height:115%;object-fit:cover;object-position:top;border-radius:10px;border:1px solid rgba(255,255,255,.14);box-shadow:0 16px 30px -8px rgba(0,0,0,.9)}
+.m-pb .a{left:12%;transform:rotate(-8deg);top:24%}.m-pb .b{left:35%;top:12%;z-index:2}.m-pb .c{left:58%;transform:rotate(8deg);top:24%}
+.m-pb .lock{position:absolute;z-index:3;left:50%;top:38%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(9,9,11,.75);border:1px solid var(--border-strong)}
+.m-pb .lock svg{width:20px;height:20px}
+.m-yt img{width:100%;height:100%;object-fit:cover}
+.m-yt::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.55))}
+.m-res{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:10px}
+.m-res img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:38px;border-radius:12px;background:#ff0033;z-index:2;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.play::after{content:"";position:absolute;left:52%;top:50%;transform:translate(-40%,-50%);border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+
+.yts{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:18px;margin:0 -18px;padding:2px 18px 14px;scrollbar-width:none}
+.yts::-webkit-scrollbar{display:none}
+.yt{flex:0 0 72%;scroll-snap-align:start;display:flex;flex-direction:column;gap:10px;color:inherit;text-decoration:none;min-width:0}
+.yt-img{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--border)}
+.yt-img img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .3s ease}
+.yt .play{width:44px;height:31px;border-radius:10px;opacity:.9}
+.yt .play::after{border-left-width:12px;border-top-width:7px;border-bottom-width:7px}
+.yt:hover .yt-img img{transform:scale(1.04)}
+.yt-t{font-size:.9375rem;font-weight:600;line-height:1.35;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+a:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:14px}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.card,.go svg,.yt-img img{transition:none}.card:hover{transform:none}.rv{opacity:1;transform:none;transition:none}}
+@media(max-width:359px){.phones{height:250px}}
 </style>
 <link rel="stylesheet" href="/brand.css">
 <script>
@@ -103,70 +148,90 @@ a:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:12
 <body>
 <main>
   <div class="top">
-    <h1><img class="mark" src="/img/logo.svg" alt="Elite Artist Society" width="340" height="21"></h1>
+    <div class="phones" aria-hidden="true">
+      <img class="p1" src="/img/dashboard/post-phone.jpg" alt="" width="780" height="1280">
+      <img class="p2" src="/img/dashboard/offers-phone.jpg" alt="" width="780" height="1520">
+      <img class="p3" src="/img/dashboard/map-phone.jpg" alt="" width="780" height="1280">
+    </div>
+    <h1 class="word"><span>Elite Artist</span><span class="grad">Society</span></h1>
+    <svg class="tri" viewBox="0 0 66 20" aria-hidden="true"><path d="M2 2l15 8-15 8z" fill="#F59E0B"/><path d="M25 3.5l12.5 6.5L25 16.5z" fill="none" stroke="#F59E0B" stroke-width="2.4" stroke-linejoin="round"/><path d="M46 3.5l12.5 6.5L46 16.5z" fill="none" stroke="#F59E0B" stroke-width="2.4" stroke-linejoin="round"/></svg>
     <p>Build a fanbase you own.</p>
   </div>
 
-  <h2 class="lab">Start Here</h2>
-  <a class="card hero" href="https://quiz.eliteartistsociety.com/?utm_source=instagram&amp;utm_medium=link_in_bio">
+  <h2 class="lab rv">Start Here</h2>
+  <a class="card hero rv" href="https://quiz.eliteartistsociety.com/?utm_source=instagram&amp;utm_medium=link_in_bio"><div class="in">
+    <div class="stages" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     <span class="tag">Free</span>
     <h3>Find the One Constraint Holding Your Music Business Back</h3>
     <p>Get your personalized artist scaling plan by taking a short quiz to diagnose your situation.</p>
     <span class="go">Get My Plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </div></a>
+
+  <h2 class="lab rv">Join the Elite Artist Society</h2>
+  <a class="card rv" href="/?utm_source=instagram&amp;utm_medium=link_in_bio">
+    <div class="media m-dash" aria-hidden="true"><img src="/img/dashboard/post.jpg" alt="" width="1600" height="1000" loading="lazy"></div>
+    <div class="body">
+      <h3>Discover the system artists use to build community and sell out shows</h3>
+      <span class="go">Apply to Join The EAS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
   </a>
 
-  <h2 class="lab">Work With Us</h2>
-  <a class="card" href="/?utm_source=instagram&amp;utm_medium=link_in_bio">
-    <h3>The Elite Artist Society</h3>
-    <p>Discover the system artists use to build community and sell out shows.</p>
-    <span class="go">Apply to Join The EAS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  <h2 class="lab rv">Free Training</h2>
+  <a class="card rv" href="/playbooks/?utm_source=instagram&amp;utm_medium=link_in_bio">
+    <div class="media m-pb" aria-hidden="true"><img class="a" src="/img/playbooks/preview-connect.jpg" alt="" width="195" height="2967" loading="lazy"><img class="b" src="/img/playbooks/preview-otf.jpg" alt="" width="195" height="2967" loading="lazy"><img class="c" src="/img/playbooks/preview-types.jpg" alt="" width="195" height="2967" loading="lazy"><span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span></div>
+    <div class="body">
+      <span class="tag">Free</span>
+      <h3>Free Playbooks for Elite Artists</h3>
+      <p>The case studies and playbooks from inside the Elite Artist Society.</p>
+      <span class="go">Browse the Playbooks <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
+  </a>
+  <a class="card rv" href="https://www.youtube.com/@anthonyurmetz?sub_confirmation=1" target="_blank" rel="noopener">
+    <div class="media m-yt" aria-hidden="true"><img id="ytLead" src="https://i.ytimg.com/vi/D8LXDImp0vc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><i class="play"></i></div>
+    <div class="body">
+      <span class="tag">Free</span>
+      <h3>The YouTube Channel</h3>
+      <p>Find more value on my YouTube channel.</p>
+      <span class="go">Watch More on YouTube <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
+  </a>
+  <a class="card rv" href="/resources/?utm_source=instagram&amp;utm_medium=link_in_bio">
+    <div class="media m-res" aria-hidden="true"><img src="https://i.ytimg.com/vi/_bUCc_ZOnzY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><img src="https://i.ytimg.com/vi/XwXZBY_lPCI/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><img src="https://i.ytimg.com/vi/hRmM0O2yOQs/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><img src="https://i.ytimg.com/vi/Wbo_v83K118/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"></div>
+    <div class="body">
+      <span class="tag">Free</span>
+      <h3>Free Breakdowns for Artists</h3>
+      <p>Everything on this page is free, and it's the same stuff I teach the artists I work with one on one inside the Elite Artist Society.</p>
+      <span class="go">Watch the Breakdowns <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
   </a>
 
-  <h2 class="lab">Free Training</h2>
-  <a class="card" href="/playbooks/?utm_source=instagram&amp;utm_medium=link_in_bio">
-    <span class="tag">Free</span>
-    <h3>Free Playbooks for Elite Artists</h3>
-    <p>The case studies and playbooks from inside the Elite Artist Society.</p>
-    <span class="go">Browse the Playbooks <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-  </a>
-  <a class="card" href="https://www.youtube.com/@anthonyurmetz?sub_confirmation=1" target="_blank" rel="noopener">
-    <span class="tag">Free</span>
-    <h3>The YouTube Channel</h3>
-    <p>Find more value on my YouTube channel.</p>
-    <span class="go">Watch More on YouTube <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-  </a>
-  <a class="card" href="/resources/?utm_source=instagram&amp;utm_medium=link_in_bio">
-    <span class="tag">Free</span>
-    <h3>Free Breakdowns for Artists</h3>
-    <p>Everything on this page is free, and it's the same stuff I teach the artists I work with one on one inside the Elite Artist Society.</p>
-    <span class="go">Watch the Breakdowns <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-  </a>
-
-  <h2 class="lab">Latest on YouTube</h2>
-  <div class="yts" id="yts"><a class="yt" href="https://www.youtube.com/watch?v=D8LXDImp0vc&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/D8LXDImp0vc/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="yt-t">How to Find Your Target Audience as an Artist</span><span class="yt-d">November 24th</span></a><a class="yt" href="https://www.youtube.com/watch?v=OgMx5Tu0cJE&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/OgMx5Tu0cJE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="yt-t">EVERYTHING You Need To Know About Music Marketing Funnels</span><span class="yt-d">November 7th</span></a><a class="yt" href="https://www.youtube.com/watch?v=Wbo_v83K118&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Wbo_v83K118/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="yt-t">How This Artist “Blew Up” in 6 Months</span><span class="yt-d">May 15th</span></a><a class="yt" href="https://www.youtube.com/watch?v=HXaQ7nS-bUk&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/HXaQ7nS-bUk/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="yt-t">How to Make Money Off Music in 2026 (Not Streams)</span><span class="yt-d">October 24th, 2025</span></a><a class="yt" href="https://www.youtube.com/watch?v=_bUCc_ZOnzY&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/_bUCc_ZOnzY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="yt-t">How This Artist Made $50k Using this Fan Funnel</span><span class="yt-d">September 18th, 2025</span></a><a class="yt" href="https://www.youtube.com/watch?v=XwXZBY_lPCI&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/XwXZBY_lPCI/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="yt-t">Why Your Last Song Didn&#x27;t Perform (The 7 Posts You&#x27;re Missing)</span><span class="yt-d">June 26th, 2025</span></a></div>
+  <h2 class="lab rv">Latest on YouTube</h2>
+  <div class="yts" id="yts"><a class="yt" href="https://www.youtube.com/watch?v=D8LXDImp0vc&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><span class="yt-img"><img src="https://i.ytimg.com/vi/D8LXDImp0vc/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><i class="play" aria-hidden="true"></i></span><span class="yt-t">How to Find Your Target Audience as an Artist</span></a><a class="yt" href="https://www.youtube.com/watch?v=OgMx5Tu0cJE&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><span class="yt-img"><img src="https://i.ytimg.com/vi/OgMx5Tu0cJE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><i class="play" aria-hidden="true"></i></span><span class="yt-t">EVERYTHING You Need To Know About Music Marketing Funnels</span></a><a class="yt" href="https://www.youtube.com/watch?v=Wbo_v83K118&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><span class="yt-img"><img src="https://i.ytimg.com/vi/Wbo_v83K118/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><i class="play" aria-hidden="true"></i></span><span class="yt-t">How This Artist “Blew Up” in 6 Months</span></a><a class="yt" href="https://www.youtube.com/watch?v=HXaQ7nS-bUk&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><span class="yt-img"><img src="https://i.ytimg.com/vi/HXaQ7nS-bUk/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><i class="play" aria-hidden="true"></i></span><span class="yt-t">How to Make Money Off Music in 2026 (Not Streams)</span></a><a class="yt" href="https://www.youtube.com/watch?v=_bUCc_ZOnzY&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><span class="yt-img"><img src="https://i.ytimg.com/vi/_bUCc_ZOnzY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><i class="play" aria-hidden="true"></i></span><span class="yt-t">How This Artist Made $50k Using this Fan Funnel</span></a><a class="yt" href="https://www.youtube.com/watch?v=XwXZBY_lPCI&amp;utm_source=instagram&amp;utm_medium=link_in_bio" target="_blank" rel="noopener"><span class="yt-img"><img src="https://i.ytimg.com/vi/XwXZBY_lPCI/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><i class="play" aria-hidden="true"></i></span><span class="yt-t">Why Your Last Song Didn&#x27;t Perform (The 7 Posts You&#x27;re Missing)</span></a></div>
 </main>
 <footer class="site-foot"><div class="site-foot-in"><a href="/" aria-label="Elite Artist Society"><img class="site-foot-logo" src="/img/logo.svg" alt="Elite Artist Society"></a><p class="site-foot-line">© 2026 Elite Artist Society · UrmetzBeatz Coaching LLC · All rights reserved<span class="site-foot-links"><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span></p></div></footer>
 <script>
-// Latest on YouTube: the list above is what was current when the page was
-// published; /api/youtube (netlify/functions/youtube.mjs) swaps in the newest.
 (function(){
+  // Fade cards in as they scroll into view.
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)})}
+  else els.forEach(function(e){e.classList.add('in')});
+  // Latest on YouTube: the list above is what was current when the page was
+  // published; /api/youtube (netlify/functions/youtube.mjs) swaps in the newest.
   var box=document.getElementById('yts'); if(!box||!window.fetch) return;
-  var M=['January','February','March','April','May','June','July','August','September','October','November','December'];
-  function day(iso){var d=new Date(iso); if(isNaN(d)) return ''; var n=d.getUTCDate(),s=(n%100>10&&n%100<14)?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th');
-    return M[d.getUTCMonth()]+' '+n+s+(d.getUTCFullYear()===new Date().getFullYear()?'':', '+d.getUTCFullYear());}
   fetch('/api/youtube').then(function(r){return r.ok?r.json():null}).then(function(j){
     if(!j||!j.videos||!j.videos.length) return;
-    var frag=document.createDocumentFragment();
+    var frag=document.createDocumentFragment(),U='&utm_source=instagram&utm_medium=link_in_bio';
     j.videos.slice(0,6).forEach(function(v){
       if(!/^[A-Za-z0-9_-]{6,20}$/.test(v.id)) return;
-      var a=document.createElement('a');a.className='yt';a.target='_blank';a.rel='noopener';
-      a.href='https://www.youtube.com/watch?v='+v.id+'&utm_source=instagram&utm_medium=link_in_bio';
+      var a=document.createElement('a');a.className='yt';a.target='_blank';a.rel='noopener';a.href='https://www.youtube.com/watch?v='+v.id+U;
+      var w=document.createElement('span');w.className='yt-img';
       var i=document.createElement('img');i.src='https://i.ytimg.com/vi/'+v.id+'/mqdefault.jpg';i.alt='';i.width=320;i.height=180;i.loading='lazy';
+      var pl=document.createElement('i');pl.className='play';pl.setAttribute('aria-hidden','true');
+      w.appendChild(i);w.appendChild(pl);
       var t=document.createElement('span');t.className='yt-t';t.textContent=v.title;
-      var d=document.createElement('span');d.className='yt-d';d.textContent=day(v.published);
-      a.appendChild(i);a.appendChild(t);a.appendChild(d);frag.appendChild(a);
+      a.appendChild(w);a.appendChild(t);frag.appendChild(a);
     });
-    if(frag.childNodes.length){box.textContent='';box.appendChild(frag);}
+    if(frag.childNodes.length){box.textContent='';box.appendChild(frag);var L=document.getElementById('ytLead');if(L)L.src='https://i.ytimg.com/vi/'+j.videos[0].id+'/hqdefault.jpg';}
   }).catch(function(){});
 })();
 </script>
