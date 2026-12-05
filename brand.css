@@ -183,3 +183,27 @@ b,strong{font-weight:600;color:var(--text)}
   .t-grid:has(>.t-photo-card)>.t-card{grid-column:span 2}
   .t-grid>.t-photo-card:nth-child(4):nth-last-child(2){grid-column:2/span 2}
 }
+
+/* ---------- Playbooks link in the header (Anthony, December 5th 2026) ---------- */
+.site-nav{display:flex;align-items:center;gap:18px;flex:none}
+.site-link{display:inline-flex;align-items:center;min-height:44px;padding:0 2px;font-family:var(--body);font-size:var(--t-small);font-weight:500;color:var(--muted);text-decoration:none;transition:color .2s ease}
+.site-link:hover,.site-link[aria-current="page"]{color:var(--text);text-decoration:none}
+/* "Smaller Logo on Phones": logo, Playbooks and Apply on one line down to 320px wide */
+@media(max-width:479px){
+  .site-head-in,header .wrap.nav{gap:10px}
+  .site-head-in{padding:0 14px}
+  .site-logo img,header .logo-img{height:9.5px}
+  .site-nav{gap:10px}
+  .site-link{font-size:.875rem}
+  .site-nav .site-btn,.site-nav .btn{padding:9px 14px}
+}
+@media(max-width:359px){
+  .site-head-in{padding:0 12px}
+  .site-logo img,header .logo-img{height:8px}
+  .site-nav{gap:8px}
+  .site-link{font-size:.8125rem}
+  .site-nav .site-btn,.site-nav .btn{padding:8px 12px;font-size:.875rem}
+}
+/* The footer logo is 330px wide at its normal size; on narrow phones it now shrinks to fit. */
+.site-foot-logo{max-width:100%}
+@media(max-width:400px){.site-foot-logo{height:auto;width:min(330px,100%)}}
