@@ -35,6 +35,17 @@ form .btn{width:100%;margin-top:4px}
 .err{color:#f87171;font-size:.9375rem}
 .err:empty{display:none}
 .back{display:inline-block;margin-top:22px;color:var(--muted);font-size:.9375rem}
+.peek{position:relative;height:300px;overflow:hidden;border-radius:12px;border:1px solid var(--border-strong);background:var(--bg);margin-bottom:6px}
+.peek img{display:block;width:100%;height:auto;transform:translateY(0);animation:peek 48s ease-in-out 1s infinite alternate;will-change:transform}
+.peek::before,.peek::after{content:"";position:absolute;left:0;right:0;height:56px;z-index:1;pointer-events:none}
+.peek::before{top:0;background:linear-gradient(var(--surface),transparent)}
+.peek::after{bottom:0;background:linear-gradient(transparent,var(--surface))}
+.peek .lock{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:rgba(9,9,11,.72);border:1px solid var(--border-strong);color:var(--text)}
+.peek .lock svg{width:22px;height:22px}
+@keyframes peek{to{transform:translateY(calc(-100% + 300px))}}
+@media (prefers-reduced-motion:reduce){.peek img{animation:none}}
+form .note{color:var(--muted);font-size:.9375rem;text-align:center;margin:2px 0 4px}
+@media (max-width:479px){.peek{height:240px}@keyframes peek{to{transform:translateY(calc(-100% + 240px))}}form{padding:20px}}
 </style>
 <link rel="stylesheet" href="/brand.css">
 </head>
@@ -43,8 +54,10 @@ form .btn{width:100%;margin-top:4px}
 <main><div class="wrap"><div class="box">
   <span class="eyebrow">Free Playbook</span>
   <h1 id="t">Get the Playbook</h1>
-  <p class="sub">Enter your info below to unlock this playbook. I promise I will not spam your email with bullsh*t.</p>
+  <p class="sub" id="d"></p>
   <form id="f" novalidate="">
+    <div class="peek" aria-hidden="true"><img id="v" alt="" width="195" height="2967"><span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span></div>
+    <p class="note">Enter your info below to unlock this playbook. I promise I will not spam your email with bullsh*t.</p>
     <div><label for="n">First Name</label><input id="n" name="name" autocomplete="given-name" required=""></div>
     <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required=""></div>
     <div><label for="i">Instagram</label><input id="i" name="instagram" placeholder="@yourname" autocomplete="off" required=""></div>
@@ -56,11 +69,15 @@ form .btn{width:100%;margin-top:4px}
 <footer class="site-foot"><div class="site-foot-in"><a href="/" aria-label="Elite Artist Society"><img class="site-foot-logo" src="/img/logo.svg" alt="Elite Artist Society"></a><p class="site-foot-line">© 2026 Elite Artist Society · UrmetzBeatz Coaching LLC · All rights reserved<span class="site-foot-links"><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span></p></div></footer>
 <script>
 (function(){
-var MAP={"multiszn": {"t": "The Album Drop That Broke His Email", "u": "/multiszn-case-study/"}, "connect": {"t": "How to Connect With Fans Without Feeling Cringe", "u": "/connect/"}, "types": {"t": "The Three Types of Music Content", "u": "/types/"}, "otf": {"t": "The One True Fan Playbook", "u": "/one-true-fan/"}};
+var MAP={
+ "multiszn":{"t":"How We Collected 10k+ Fan Emails in 4 Weeks","d":"I documented everything here including our mistakes from Multiszn's seven day album launch last October.","u":"/multiszn-case-study/"},
+ "connect":{"t":"How to Connect With Fans Without Feeling Cringe","d":"How to turn your song lyrics into moments that bring in new fans like a magnet.","u":"/connect/"},
+ "types":{"t":"The Three Types of Music Content","d":"Every post on your profile has a job. Here are the three types of content every artist should be posting, with real examples of each.","u":"/types/"},
+ "otf":{"t":"The One True Fan Playbook","d":"Stop guessing who your audience is. Build your One True Fan profile in 15 minutes.","u":"/one-true-fan/"}};
 var ENDPOINT='https://assets.mailerlite.com/jsonp/2070932/forms/205792425534293326/subscribe';
 var p=new URLSearchParams(location.search).get('p'),pb=MAP[p];
 if(!pb){location.replace('/playbooks/');return}
-document.getElementById('t').textContent=pb.t;document.title=pb.t+' | Elite Artist Society';
+document.getElementById('t').textContent=pb.t;document.getElementById('d').textContent=pb.d;document.getElementById('v').src='/img/playbooks/preview-'+p+'.jpg';document.title=pb.t+' | Elite Artist Society';
 var KEY='eas_pb_'+p;
 try{if(localStorage.getItem(KEY)==='1'){location.replace(pb.u);return}}catch(e){}
 var f=document.getElementById('f'),err=document.getElementById('err'),go=document.getElementById('go');
