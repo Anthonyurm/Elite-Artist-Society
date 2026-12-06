@@ -207,3 +207,6 @@ b,strong{font-weight:600;color:var(--text)}
 /* The footer logo is 330px wide at its normal size; on narrow phones it now shrinks to fit. */
 .site-foot-logo{max-width:100%}
 @media(max-width:400px){.site-foot-logo{height:auto;width:min(330px,100%)}}
+
+/* Space between the last section and the footer (December 6th 2026). Pages that end without their own bottom space set --foot-gap. */
+footer.site-foot{margin-top:var(--foot-gap,0px)}
