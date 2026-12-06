@@ -121,7 +121,7 @@ form .note{color:var(--muted);font-size:.9375rem;text-align:center;margin:2px 0 
   <p class="sub" id="d"></p>
   <form id="f" novalidate="">
     <div class="peek" aria-hidden="true"><img id="v" alt="" width="195" height="2967"><span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span></div>
-    <p class="note">Enter your info below to unlock. I promise I will not spam your email with bullsh*t.</p>
+    <p class="note">Enter your info below to unlock this playbook.</p>
     <div><label for="n">First Name</label><input id="n" name="name" autocomplete="given-name" placeholder="Enter your first name" required=""></div>
     <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" placeholder="your@email.com" required=""></div>
     <div><label for="i">Instagram</label><input id="i" name="instagram" placeholder="@yourname" autocomplete="off" required=""></div>
@@ -168,13 +168,13 @@ form .note{color:var(--muted);font-size:.9375rem;text-align:center;margin:2px 0 
 (function(){
 var MAP={
  "multiszn":{"t":"How We Collected 10k+ Fan Emails in 4 Weeks","d":"I documented everything here including our mistakes from Multiszn's seven day album launch last October.","u":"/multiszn-case-study/"},
- "connect":{"t":"How to Connect With Fans Without Feeling Cringe","d":"How to turn your song lyrics into moments that bring in new fans like a magnet.","u":"/connect/"},
- "types":{"t":"The Three Types of Music Content","d":"Every post on your profile has a job. Here are the three types of content every artist should be posting, with real examples of each.","u":"/types/"},
+ "connect":{"t":"How to Connect With Fans Without Feeling Cringe","d":"How to turn your song lyrics into moments that attract fans like a magnet.","u":"/connect/"},
+ "types":{"t":"The Three Types of Music Content","d":"Here are the three types of content every artist should be posting, with real examples of each.","u":"/types/"},
  "otf":{"t":"The One True Fan Playbook","d":"Stop guessing who your audience is. Build your One True Fan profile in 15 minutes.","u":"/one-true-fan/"},
  "stages":{"t":"5 Stages of an Artist's Career","d":"Find your stage and the one constraint holding your music business back.","u":"/5-stages/"},
  "storyselling":{"t":"The StorySelling Email Framework","d":"The only three types of emails you’ll need to send to your list with real examples.","u":"/storyselling/"},
  "welcome":{"t":"Welcome New Fans Funnel","d":"Welcome every new follower in your DMs automatically with this ManyChat template.","u":"/welcome-new-fans/"},
- "picasso":{"t":"The Picasso Method","d":"Stop waiting for inspiration. Steal the blueprint behind what’s already working and make it yours.","u":"/picasso-method/"}};
+ "picasso":{"t":"The Picasso Method","d":"Never come up with your own content ideas again. Steal the blueprint behind what’s already working and make it yours.","u":"/picasso-method/"}};
 var ENDPOINT='https://assets.mailerlite.com/jsonp/2070932/forms/205792425534293326/subscribe';
 var p=new URLSearchParams(location.search).get('p'),pb=MAP[p];
 if(!pb){location.replace('/playbooks/');return}
