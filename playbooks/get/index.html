@@ -193,9 +193,15 @@ f.addEventListener('submit',function(ev){ev.preventDefault();err.textContent='';
   var d=new FormData();d.append('fields[email]',e);d.append('fields[name]',n);d.append('fields[instagram]',i);d.append('fields[lead_magnet]',pb.t);d.append('ml-submit','1');d.append('anticsrf','true');
   function lead(){try{if(window.fbq)fbq('track','Lead',{content_name:pb.t,content_category:'Playbook'});if(window.gtag)gtag('event','generate_lead',{lead_source:'playbook',playbook:p})}catch(x){}}
   function open(){lead();try{localStorage.setItem(KEY,'1');localStorage.setItem('eas_pb_me',JSON.stringify({n:n,e:e,i:i}))}catch(x){}setTimeout(function(){location.href=pb.u},350)}
-  fetch(ENDPOINT,{method:'POST',body:d}).then(function(r){return r.json()}).then(function(j){
+  function form(){fetch(ENDPOINT,{method:'POST',body:d}).then(function(r){return r.json()}).then(function(j){
     if(j&&j.success){open()}else if(known){open()}else{fail('That did not go through. Check your email and try again.')}
-  }).catch(function(){if(known){open()}else{fail('That did not go through. Wait a minute and try again.')}});
+  }).catch(function(){if(known){open()}else{fail('That did not go through. Wait a minute and try again.')}})}
+  // Our own sign up first (adds them to the Playbooks group through the MailerLite API); the MailerLite form is the fallback.
+  fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:e,name:n,instagram:i,lead_magnet:pb.t})}).then(function(r){
+    return r.json().catch(function(){return {}}).then(function(j){
+      if(j&&j.success){open()}else if(r.status===400&&j.error==='invalid'){if(known){open()}else{fail('That did not go through. Check your email and try again.')}}else{form()}
+    });
+  }).catch(form);
 });
 })();
 </script>
