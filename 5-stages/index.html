@@ -331,6 +331,14 @@ details.tg>summary:focus-visible{outline:2px solid var(--sky);outline-offset:-2p
 .checks input:checked+span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--st)}
 .checks span{color:var(--read);line-height:1.55}
 </style>
+<style id="ol-css">
+.oladder{list-style:none;margin:16px 0 18px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end}
+.oladder li{display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:14px;border-radius:12px;background:var(--surface-2);border:1px solid var(--border-strong);min-height:calc(76px + var(--i) * 34px);position:relative}
+.oladder li:last-child{border-color:var(--st);background:color-mix(in srgb,var(--st) 12%,var(--surface-2))}
+.ol-n{width:26px;height:26px;border-radius:99px;display:grid;place-items:center;background:var(--st);color:#09090b;font:700 .8125rem var(--display)}
+.ol-t{font-family:var(--display);font-weight:600;font-size:.9375rem;line-height:1.25;color:var(--text)}
+@media(max-width:480px){.oladder{grid-template-columns:1fr;align-items:stretch}.oladder li{min-height:0;flex-direction:row;align-items:center;justify-content:flex-start;margin-left:calc(var(--i) * 14px)}}
+</style>
 </head>
 <body>
 <div id="prog"></div><header class="site-head"><div class="site-head-in"><a class="site-logo" href="/" aria-label="Elite Artist Society"><img src="/img/logo.svg" alt="Elite Artist Society"></a><nav class="site-nav" aria-label="Site"><a class="site-link" href="/playbooks/">Playbooks</a><a class="site-btn" href="/apply/">Apply</a></nav></div></header>
@@ -394,7 +402,7 @@ details.tg>summary:focus-visible{outline:2px solid var(--sky);outline-offset:-2p
 </div>
 <div class="pcard st-win">
   <span class="blab">How Artists Win Here</span>
-  <p><b>Artists win in this stage by installing a simple, repeatable offer ladder:</b></p><div class="ladder" role="list"><span><span role="listitem">Early Access</span><i aria-hidden="true">→</i><span role="listitem">Free + Shipping CD</span><i aria-hidden="true">→</i><span role="listitem">Tickets</span></span></div><p>They nurture fans weekly with content and emails, then use this foundation to book and fill intentional local paid shows where fans come specifically for them.<br></p>
+  <p><b>Artists win in this stage by installing a simple, repeatable offer ladder:</b></p><ol class="oladder" aria-label="Offer ladder"><li style="--i:0"><span class="ol-n">1</span><span class="ol-t">Early Access</span></li><li style="--i:1"><span class="ol-n">2</span><span class="ol-t">Free + Shipping CD</span></li><li style="--i:2"><span class="ol-n">3</span><span class="ol-t">Tickets</span></li></ol><p>They nurture fans weekly with content and emails, then use this foundation to book and fill intentional local paid shows where fans come specifically for them.<br></p>
 </div>
 <div class="pcard st-grad">
   <span class="blab">To Graduate</span>
