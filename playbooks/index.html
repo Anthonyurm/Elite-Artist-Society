@@ -4,6 +4,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Playbooks for Elite Artists | Elite Artist Society</title>
 <meta name="robots" content="index, follow">
+<script>
+window.__EAS_TRACK = location.protocol.indexOf('http')===0 && !/localhost|127\./.test(location.hostname);
+</script>
+<!-- Meta Pixel -->
+<script>
+if(window.__EAS_TRACK){
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1730534501305028');
+fbq('track','PageView');
+}
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1730534501305028&ev=PageView&noscript=1"></noscript>
+<!-- Google Analytics 4 -->
+<script>
+if(window.__EAS_TRACK){
+var gs=document.createElement('script');gs.async=true;
+gs.src='https://www.googletagmanager.com/gtag/js?id=G-DZWPXR1TV0';
+document.head.appendChild(gs);
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+window.gtag=gtag;
+gtag('js',new Date());
+gtag('config','G-DZWPXR1TV0');
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -47,6 +76,33 @@ footer a{color:var(--faint)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <link rel="stylesheet" href="/brand.css">
+<script>
+(function () {
+  try {
+    var KEY = "eas_ig", DAYS = 30, ENDPOINT = "https://app.eliteartistsociety.com/api/owner/ingest/visit";
+    var now = Date.now();
+    var fromLink = new URLSearchParams(location.search).get("ig");
+    var stored = null;
+    try { stored = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) {}
+    if (fromLink && /^@?[A-Za-z0-9._]{1,60}$/.test(fromLink)) {
+      stored = { ig: fromLink.replace(/^@/, "").toLowerCase(), at: now, sent: {} };
+    }
+    if (!stored || !stored.ig || now - stored.at > DAYS * 86400000) return;
+    var path = location.pathname || "/";
+    var day = new Date().toISOString().slice(0, 10);
+    stored.sent = stored.sent || {};
+    if (stored.sent[path] === day) { localStorage.setItem(KEY, JSON.stringify(stored)); return; }
+    stored.sent[path] = day;
+    localStorage.setItem(KEY, JSON.stringify(stored));
+    var body = JSON.stringify({ ig: stored.ig, path: path, ref: document.referrer || null });
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(ENDPOINT, new Blob([body], { type: "text/plain" }));
+    } else {
+      fetch(ENDPOINT, { method: "POST", body: body, headers: { "content-type": "text/plain" }, keepalive: true, mode: "cors" }).catch(function () {});
+    }
+  } catch (e) {}
+})();
+</script>
 </head>
 <body>
 <header class="site-head"><div class="site-head-in"><a class="site-logo" href="/" aria-label="Elite Artist Society"><img src="/img/logo.svg" alt="Elite Artist Society"></a><nav class="site-nav" aria-label="Site"><a class="site-link" href="/">Home</a><a class="site-btn" href="/apply/">Apply</a></nav></div></header>
