@@ -69,6 +69,7 @@ section.tight{padding-top:var(--sec-tight)}
 .frame wistia-player{display:block;width:100%}
 /* Hold the video box at its final shape so the steps below do not jump while the player loads. */
 .frame[data-wistia]:not([data-wistia=""]){aspect-ratio:16/9}
+.frame[data-wistia="4d3est6mp0"]{background:#000 url(/img/scheduled/watch-first-poster.jpg) center/cover no-repeat}
 
 /* Disclosure tabs: prep steps and video boxes share one style */
 details{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);text-align:left;transition:border-color .2s ease}
@@ -136,6 +137,7 @@ footer .fine{max-width:62ch;margin:var(--sp-6) auto 0;font-size:13px;line-height
 
 
 </style>
+<link rel="preload" as="image" href="/img/scheduled/watch-first-poster.jpg" fetchpriority="high">
 <link rel="stylesheet" href="/brand.css">
 <script>
 (function () {
