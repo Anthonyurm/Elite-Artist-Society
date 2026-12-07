@@ -27,3 +27,9 @@
   X-Robots-Tag: noindex
 /scheduled/*
   X-Robots-Tag: noindex
+
+# Basic protections on every page
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()

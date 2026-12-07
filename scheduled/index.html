@@ -67,6 +67,8 @@ section.tight{padding-top:var(--sec-tight)}
 .frame{position:relative;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
 .frame.is-empty .empty{display:flex;align-items:center;justify-content:center;min-height:96px;padding:var(--sp-5);color:var(--subtle);font-size:16px}
 .frame wistia-player{display:block;width:100%}
+/* Hold the video box at its final shape so the steps below do not jump while the player loads. */
+.frame[data-wistia]:not([data-wistia=""]){aspect-ratio:16/9}
 
 /* Disclosure tabs: prep steps and video boxes share one style */
 details{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);text-align:left;transition:border-color .2s ease}
