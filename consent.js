@@ -37,10 +37,8 @@
     banner();
   }
   if(region==='ask'||region==='free') return decide(region);
-  // First visit: ask the site where this visitor is. If that fails, behave as before.
-  var done=false, t=setTimeout(function(){ if(!done){done=true;run();} },3000);
+  // First visit: ask the site where this visitor is, and wait for the answer. Only if the question itself fails, behave as before.
   fetch('/api/region').then(function(r){return r.json()}).then(function(j){
-    if(done) return; done=true; clearTimeout(t);
     var r=(j&&j.ask)?'ask':'free'; set('eas_region',r); decide(r);
-  }).catch(function(){ if(!done){done=true;clearTimeout(t);run();} });
+  }).catch(function(){ run(); });
 })();
