@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Book Your Call | Elite Artist Society</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="Book your strategy call with the Elite Artist Society.">
 <meta name="theme-color" content="#09090b">
 <meta name="robots" content="noindex">
@@ -139,5 +142,6 @@ window.addEventListener('message',function(e){
     <!-- Calendly inline widget end -->
   </div>
 </main>
+<script>document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="/apply"]');if(a&&window.gtag){try{gtag("event","apply_click",{link_text:(a.textContent||"").trim().slice(0,60),page_path:location.pathname})}catch(x){}}});</script>
 </body>
 </html>

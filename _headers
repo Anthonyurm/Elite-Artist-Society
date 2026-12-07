@@ -1,0 +1,29 @@
+# Gated pages stay out of search even if a page tag is dropped
+/playbooks/get/*
+  X-Robots-Tag: noindex
+/picasso-method/*
+  X-Robots-Tag: noindex
+/5-stages/*
+  X-Robots-Tag: noindex
+/storyselling/*
+  X-Robots-Tag: noindex
+/welcome-new-fans/*
+  X-Robots-Tag: noindex
+/one-true-fan/*
+  X-Robots-Tag: noindex
+/connect/*
+  X-Robots-Tag: noindex
+/types/*
+  X-Robots-Tag: noindex
+/multiszn-case-study/*
+  X-Robots-Tag: noindex
+/links/*
+  X-Robots-Tag: noindex
+/resources/*
+  X-Robots-Tag: noindex
+/apply/*
+  X-Robots-Tag: noindex
+/book/*
+  X-Robots-Tag: noindex
+/scheduled/*
+  X-Robots-Tag: noindex

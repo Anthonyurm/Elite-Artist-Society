@@ -1,6 +1,6 @@
 # Elite Artist Society
 
-> Elite Artist Society (EAS) is a six month coaching program for independent music artists, run by UrmetzBeatz Coaching LLC in Georgia. Founded in 2024 by Anthony Urmetz, EAS has coached more than 100 artists on turning attention into owned fans and direct income through email lists, fan communities and direct to fan offers.
+> Elite Artist Society (EAS) is a six month coaching program for independent music artists, run by UrmetzBeatz Coaching LLC in Georgia. Founded in 2024 by Anthony Urmetz, EAS has served more than 300 artists on turning attention into owned fans and direct income through email lists, fan communities and direct to fan offers.
 
 ## About the Founder
 
@@ -9,9 +9,7 @@ Anthony Urmetz is the founder of Elite Artist Society. He has been a music produ
 ## Pages
 
 - [Home](https://eliteartistsociety.com/): what EAS is, who it is for, client results and FAQ
-- [MultiSzn case study](https://eliteartistsociety.com/multiszn-case-study/): how one EAS artist ran his album drop
-- [How to connect with fans](https://eliteartistsociety.com/connect/)
-- [The three types of music content](https://eliteartistsociety.com/types/)
+- [Free Playbooks for Elite Artists](https://eliteartistsociety.com/playbooks/): the case studies and playbooks from inside the Elite Artist Society
 - [Artist pages](https://eliteartistsociety.com/artist-pages/)
 - [Privacy policy](https://eliteartistsociety.com/privacy/)
 - [Terms of service](https://eliteartistsociety.com/terms/)

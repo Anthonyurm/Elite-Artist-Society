@@ -3,6 +3,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Get the Playbook | Elite Artist Society</title>
+<meta name="theme-color" content="#09090b">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="robots" content="noindex">
 <script>
 window.__EAS_TRACK = location.protocol.indexOf('http')===0 && !/localhost|127\./.test(location.hostname);
@@ -131,7 +135,8 @@ form .note{color:var(--muted);font-size:.9375rem;text-align:center;margin:2px 0 
     <p class="note">Enter your info below to unlock this playbook.</p>
     <div><label for="n">First Name</label><input id="n" name="name" autocomplete="given-name" placeholder="Enter your first name" required=""></div>
     <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" placeholder="your@email.com" required=""></div>
-    <div><label for="i">Instagram</label><input id="i" name="instagram" placeholder="@yourname" autocomplete="off" required=""></div>
+    <div><label for="i">Instagram</label><input id="i" name="instagram" placeholder="@yourname" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" required=""></div>
+    <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label for="w">Leave this empty</label><input id="w" name="eas_hold" tabindex="-1" autocomplete="off"></div>
     <p class="err" id="err" role="alert"></p>
     <button class="btn" type="submit" id="go">Get Instant Access</button>
     <p class="consent">By submitting, you agree to receive emails from Elite Artist Society. Unsubscribe anytime. <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>
@@ -197,13 +202,13 @@ f.addEventListener('submit',function(ev){ev.preventDefault();err.textContent='';
   if(!n||!i||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){err.textContent='Enter your first name, a real email and your Instagram.';return}
   go.disabled=true;go.textContent='Opening...';
   var d=new FormData();d.append('fields[email]',e);d.append('fields[name]',n);d.append('fields[instagram]',i);d.append('fields[lead_magnet]',pb.t);d.append('ml-submit','1');d.append('anticsrf','true');
-  function lead(){try{if(window.fbq)fbq('track','Lead',{content_name:pb.t,content_category:'Playbook'});if(window.gtag)gtag('event','generate_lead',{lead_source:'playbook',playbook:p})}catch(x){}}
+  function lead(){try{if(window.gtag)gtag('event','generate_lead',{lead_source:'playbook',playbook:p})}catch(x){}}
   function open(){lead();try{localStorage.setItem(KEY,'1');localStorage.setItem('eas_pb_me',JSON.stringify({n:n,e:e,i:i}))}catch(x){}setTimeout(function(){location.href=pb.u},350)}
   function form(){fetch(ENDPOINT,{method:'POST',body:d}).then(function(r){return r.json()}).then(function(j){
     if(j&&j.success){open()}else if(known){open()}else{fail('That did not go through. Check your email and try again.')}
   }).catch(function(){if(known){open()}else{fail('That did not go through. Wait a minute and try again.')}})}
   // Our own sign up first (adds them to the Playbooks group through the MailerLite API); the MailerLite form is the fallback.
-  fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:e,name:n,instagram:i,lead_magnet:pb.t})}).then(function(r){
+  fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:e,name:n,instagram:i,lead_magnet:pb.t,website:f.elements.eas_hold.value})}).then(function(r){
     return r.json().catch(function(){return {}}).then(function(j){
       if(j&&j.success){open()}else if(r.status===400&&j.error==='invalid'){if(known){open()}else{fail('That did not go through. Check your email and try again.')}}else{form()}
     });
@@ -213,4 +218,5 @@ f.addEventListener('submit',function(ev){ev.preventDefault();err.textContent='';
 </script>
 
 
+<script>document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="/apply"]');if(a&&window.gtag){try{gtag("event","apply_click",{link_text:(a.textContent||"").trim().slice(0,60),page_path:location.pathname})}catch(x){}}});</script>
 </body></html>

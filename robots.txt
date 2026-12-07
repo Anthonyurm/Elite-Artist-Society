@@ -1,4 +1,27 @@
 User-agent: *
 Allow: /
 
+# AI crawlers: welcome on the public pages, kept out of the gated playbooks
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
+Disallow: /playbooks/get/
+Disallow: /picasso-method/
+Disallow: /5-stages/
+Disallow: /storyselling/
+Disallow: /welcome-new-fans/
+Disallow: /one-true-fan/
+Disallow: /connect/
+Disallow: /types/
+Disallow: /multiszn-case-study/
+
 Sitemap: https://eliteartistsociety.com/sitemap.xml
