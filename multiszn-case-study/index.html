@@ -24,7 +24,8 @@
      Hostname gated. Nothing fires on localhost, Netlify preview
      URLs, or a file opened straight from your desktop.
      ============================================================ -->
-<script>
+<script src="/consent.js"></script>
+<script type="text/plain" data-eas-track>
 (function(){
   var LIVE_HOSTS = ['eliteartistsociety.com','www.eliteartistsociety.com'];
   if (LIVE_HOSTS.indexOf(window.location.hostname) === -1) return;

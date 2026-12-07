@@ -418,7 +418,8 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 </script>
 
 <!-- Tracking fires on the live domain only -->
-<script>
+<script src="/consent.js"></script>
+<script type="text/plain" data-eas-track>
 (function(){
   if (location.hostname !== 'eliteartistsociety.com' && location.hostname !== 'www.eliteartistsociety.com') return;
 
